@@ -870,7 +870,7 @@ window.CONTENT = window.CONTENT || {};
     nameEn: 'Pulseless Electrical Activity (PEA)',
     aka: ['PEA', 'Pulseless Electrical Activity'],
     category: 'other',
-    summary: 'PEA הוא מצב שבו מופיעה תמונה חשמלית מכל סוג באק"ג, אך אין דופק. זהו מצב Non Shockable, ולכן מטפלים ב-CPR.',
+    summary: 'PEA הוא מצב שבו מופיעה תמונה חשמלית מכל סוג באק"ג, אך אין דופק. זהו מצב Non Shockable (לא ניתן להלם), והטיפול הוא CPR.',
     criteria: {
       other: 'כל צורה של אק"ג, אך אין דופק'
     },

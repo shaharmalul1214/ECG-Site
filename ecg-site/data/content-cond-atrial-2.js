@@ -184,7 +184,7 @@ window.CONTENT = window.CONTENT || {};
       {
         kind: 'notes', title: 'הערות',
         items: [
-          { t: 'Theophylline – למטופלים אחרי השתלת לב, אוטם תחתון (MI תחתון) ופגיעה בחוט השדרה.', src: ['ecg2-atrial:p11'] }
+          { t: 'Theophylline – למטופלים אחרי השתלת לב, אוטם תחתון (MI תחתון) ופגיעה בחוט השדרה. (בחומר הקורס אין הסבר להקשר)', src: ['ecg2-atrial:p11'] }
         ]
       }
     ],
@@ -237,7 +237,7 @@ window.CONTENT = window.CONTENT || {};
         items: [
           { t: 'טיפול בסיבה ונוזלים.', src: ['ecg2-atrial:p11'] },
           { t: 'אטרופין לוריד (Atropine IV), קיצוב חיצוני וקטכולאמינים (Catecholamines).', src: ['ecg2-atrial:p11'] },
-          { t: 'Theophylline למטופלים אחרי השתלת לב, MI תחתון ופגיעה בחוט השדרה.', src: ['ecg2-atrial:p11'] },
+          { t: 'Theophylline למטופלים אחרי השתלת לב, MI תחתון ופגיעה בחוט השדרה. (בחומר הקורס אין הסבר להקשר)', src: ['ecg2-atrial:p11'] },
           { t: 'למטופלים שמקבלים חוסמי בטא יכול לעזור Glucagon להעלאת הדופק.', src: ['ecg2-atrial:p11', 'ecg2-atrial:p10'] },
           { t: 'קוצב לב.', src: ['ecg2-atrial:p11'] },
           { t: 'קוצבים עוריים (Transcutaneous) הם זמניים בלבד ועלולים להיות כואבים.', src: ['ecg4-pacemakers-blocks:p17'] },

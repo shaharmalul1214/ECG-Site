@@ -38,7 +38,7 @@ window.CONTENT = window.CONTENT || {};
       }
     ],
     teacherNotes: [
-      { t: 'לזכור: טווח ה-INR של Coumadin הוא 2-3.', src: ['ecg2-atrial:p37'] }
+      { t: 'לזכור: טווח ה-INR של Coumadin הוא 2-3.', src: ['ecg2-atrial:p37', 'ecg2-atrial:p39'] }
     ],
     related: {
       conditions: ['afib'],
@@ -396,7 +396,7 @@ window.CONTENT = window.CONTENT || {};
     nameEn: 'Theophylline (and aminophylline)',
     aka: ['Theophylline', 'Aminophylline', 'אמינופילין', 'תיאופילין'],
     category: 'other',
-    summary: 'Aminophylline נמנית בין הגורמים לטכיקרדיה, ו-Theophylline משמשת בטיפול בברדיקרדיה. שתי התרופות מופסקות 24–48 שעות לפני מבחן מאמץ.',
+    summary: 'Aminophylline נמנית בין הגורמים לטכיקרדיה, ו-Theophylline מופיעה בחומר הקורס בין הטיפולים בברדיקרדיה, ללא הסבר להקשר. התרופות Aminophylline, Theophylline ו-Dipyridamole מופסקות 24–48 שעות לפני מבחן מאמץ.',
     sections: [
       {
         kind: 'side-effects', title: 'גורם לטכיקרדיה',
@@ -407,7 +407,7 @@ window.CONTENT = window.CONTENT || {};
       {
         kind: 'indications', title: 'טיפול בברדיקרדיה',
         items: [
-          { t: 'Theophylline ניתנת למטופלים אחרי השתלת לב, MI תחתון ופגיעה בחוט השדרה.', src: ['ecg2-atrial:p11'] }
+          { t: 'Theophylline ניתנת למטופלים אחרי השתלת לב, MI תחתון ופגיעה בחוט השדרה. (בחומר הקורס אין הסבר להקשר)', src: ['ecg2-atrial:p11'] }
         ]
       },
       {
@@ -469,7 +469,7 @@ window.CONTENT = window.CONTENT || {};
         items: [
           { t: 'שכיבה 2–6 שעות אחרי צנתור. שימוש בסוגרים ומדבקות מיוחדות מקצר את השכיבה ל-2–3 שעות, עד שעוברת השפעת תרופות ההרגעה.', src: ['hemodynamics-tests:p53'] },
           { t: 'המטופל יכול להסתובב במיטה.', src: ['hemodynamics-tests:p53'] },
-          { t: 'חיבור למוניטור; תגובות שנמנות: Hypotension, Bradycardia ובחילות.', src: ['hemodynamics-tests:p53'] },
+          { t: 'חיבור למוניטור; תגובות שנמנות: Hypotension, Bradycardia ובחילות (בחומר הקורס הן אינן מקושרות במפורש לתרופה).', src: ['hemodynamics-tests:p53'] },
           { t: 'אם כואב – נוגדי כאב.', src: ['hemodynamics-tests:p53'] }
         ]
       }

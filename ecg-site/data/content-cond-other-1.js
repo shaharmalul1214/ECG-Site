@@ -440,7 +440,7 @@ window.CONTENT = window.CONTENT || {};
       }
     ],
     teacherNotes: [
-      { t: 'לזכור בעל פה: Amiodarone היא תרופה אנטי-אריתמית מסוג Class III.', src: ['ecg3-ventricular:p25'] }
+      { t: 'לזכור בעל פה: טבלת התרופות האנטי-אריתמיות Class I–IV, ובכללה Amiodarone כתרופה מסוג Class III. כמו כן: Dronedarone אין לתת למטופלים עם HF.', src: ['ecg3-ventricular:p25'] }
     ],
     related: {
       conditions: ['pvc', 'vt', 'afib', 'aflutter', 'sinus-tachy', 'mi', 'hypertension', 'valvular-disease', 'cardiomyopathy', 'pulmonary-edema', 'cardiogenic-shock', 'pacemaker-complications', 'acs', 'anterior-mi', 'hypertensive-crisis', 'stroke', 'pulmonary-embolism'],
@@ -553,7 +553,7 @@ window.CONTENT = window.CONTENT || {};
         items: [
           { t: 'Asystole – סיבות כוללות **tamponade (cardiac)**, לצד tension pneumothorax, Toxins, Trauma, thrombus (coronary or pulmonary) ו-Hypoxia ועוד.', src: ['ecg3-ventricular:p27'] },
           { t: 'Pulsus Paradoxus הוא ירידת לחץ דם סיסטולי ב-10 mmHg לפחות בזמן Inspirium. הוא נקשר ל-Pericarditis, ל-**Tamponada** וליתר לחץ תוך ריאתי.', src: ['hemodynamics-tests:p9'] },
-          { t: 'Dressler syndrome: פגיעה בשריר הלב שגורמת לדם להימצא בשק הפריקרדיום יכולה לגרום לפריקרדיטיס. Dressler syndrome מופיע גם בהקשר של Cardiac Tamponada.', src: ['cad6-coronary:p31'] }
+          { t: 'Dressler syndrome: פגיעה בשריר הלב שגורמת לדם להימצא בשק הפריקרדיום יכולה לגרום לפריקרדיטיס. בחומר הקורס מופיעה גם הערה על Cardiac Tamponada לצד Dressler syndrome, ללא פירוט הקשר.', src: ['cad6-coronary:p31'] }
         ]
       },
       {

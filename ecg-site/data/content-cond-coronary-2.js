@@ -250,7 +250,7 @@ window.CONTENT = window.CONTENT || {};
     category: 'coronary',
     summary: 'גל Q עמוק (פתולוגי) באק"ג מסמן נמק (Zone of necrosis) של שריר הלב לאחר אוטם. גל Q תקין הוא קטן – פחות מ-25% מגובה גל R.',
     criteria: {
-      qrs: 'Q תקין: פחות מ-0.04 מ"מ, ופחות מ-25% מהאמפליטודה של גל R. Q פתולוגי: גל Q עמוק',
+      qrs: 'Q תקין: פחות מ-0.04 שניות (בחומר הקורס מצוין "מ"מ", ככל הנראה בטעות), ופחות מ-25% מהאמפליטודה של גל R. Q פתולוגי: גל Q עמוק',
       other: 'Q פתולוגי = Zone of necrosis; מופיע לאחר האירוע'
     },
     criteriaSrc: ['ecg1-basics:p14', 'cad6-coronary:p25', 'cad6-coronary:p26'],
@@ -265,7 +265,7 @@ window.CONTENT = window.CONTENT || {};
       {
         kind: 'ecg', title: 'באק"ג',
         items: [
-          { t: 'Q תקין: פחות מ-0.04 מ"מ ופחות מ-25% מהאמפליטודה (גובה) של גל R.', src: ['ecg1-basics:p14'] },
+          { t: 'Q תקין: פחות מ-0.04 שניות (בחומר הקורס מצוין "מ"מ", ככל הנראה בטעות) ופחות מ-25% מהאמפליטודה (גובה) של גל R.', src: ['ecg1-basics:p14'] },
           { t: 'Q פתולוגי מופיע באזור הנמק (Zone of necrosis – Abnormal Q).', src: ['cad6-coronary:p25'] },
           { t: 'בזוגות Before / After מופיע Q לאחר האירוע (After), ובזוג התחתון ה-Q עמוק.', src: ['cad6-coronary:p26'] }
         ]
@@ -398,7 +398,7 @@ window.CONTENT = window.CONTENT || {};
       {
         kind: 'treatment', title: 'טיפול (ברדיקרדיה)',
         items: [
-          { t: 'בטיפול בברדיקרדיה: Theophylline למטופלים אחרי השתלת לב, MI תחתון ופגיעה בחוט השדרה.', src: ['ecg2-atrial:p9', 'ecg2-atrial:p11'] }
+          { t: 'בטיפול בברדיקרדיה: Theophylline למטופלים אחרי השתלת לב, MI תחתון ופגיעה בחוט השדרה. (בחומר הקורס אין הסבר להקשר)', src: ['ecg2-atrial:p9', 'ecg2-atrial:p11'] }
         ]
       }
     ],

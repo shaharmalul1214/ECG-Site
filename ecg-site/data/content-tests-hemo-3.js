@@ -255,7 +255,7 @@ window.CONTENT = window.CONTENT || {};
         kind: 'findings',
         title: 'איך פועל המנגנון?',
         items: [
-          { t: '**עליית לחץ דם** → עלייה בהפרשת חומרים (NP) → העברת מסר ל-CNS → הפעלה פאראסימפתטית.', src: ['hemodynamics-tests:p16'] },
+          { t: '**עליית לחץ דם** → עלייה בהפרשת חומרים (NP; בחומר הקורס מצוין לצד זה גם ANP, ולא ברור אם זה אותו חומר) → העברת מסר ל-CNS → הפעלה פאראסימפתטית.', src: ['hemodynamics-tests:p16'] },
           { t: '**ירידת לחץ דם** → ירידה בהפרשת חומרים → העברת מסר ל-CNS → הפעלה סימפתטית.', src: ['hemodynamics-tests:p16'] },
           { t: 'ירידת לחץ דם מפעילה גם ADH ו-RAAS.', src: ['hemodynamics-tests:p16'] }
         ]

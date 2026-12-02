@@ -140,7 +140,8 @@ window.CONTENT = window.CONTENT || {};
         title: 'אוטם אחורי – Posterior',
         items: [
           { t: 'אוטם אחורי – Posterior: ב-V1 – V3 מופיע גל R גבוה וצניחת מקטע ST.', src: ['cad6-coronary:p28'] },
-          { t: 'הלידים V1–V3 הם האזור Posterior.', src: ['cad6-coronary:p28'] }
+          { t: 'הלידים V1–V3 הם האזור Posterior.', src: ['cad6-coronary:p28'] },
+          { t: 'שאלת מבחן: אוטם אחורי (בחומר הקורס מופיעה גם הערה חלקית על "מטופל עם עליית ST").', src: ['cad6-coronary:p28'] }
         ]
       },
       {

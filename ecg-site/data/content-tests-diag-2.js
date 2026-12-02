@@ -74,7 +74,7 @@ window.CONTENT = window.CONTENT || {};
       ] },
       { kind: 'types', title: 'סוגי הדמיה שמופיעים בהקשר של הדמיה גרעינית', items: [
         { t: 'Myocardial Perfusion Imaging (MPI) – הדמיית perfusion שריר הלב.', src: ['hemodynamics-tests:p33'] },
-        { t: 'multiple-gated acquisition (MUGA) – סריקת החדרים המסונכרנת.', src: ['hemodynamics-tests:p33'] },
+        { t: 'multiple-gated acquisition (MUGA) – מתואר בנפרד בעמוד MUGA.', src: ['hemodynamics-tests:p33'] },
         { t: 'Computed Tomography – CT לב.', src: ['hemodynamics-tests:p33'] },
         { t: 'Positron Emission Tomography (PET) – PET לב.', src: ['hemodynamics-tests:p33'] },
         { t: 'Magnetic Resonance Angiography (MRA) – MRA לב.', src: ['hemodynamics-tests:p33'] }

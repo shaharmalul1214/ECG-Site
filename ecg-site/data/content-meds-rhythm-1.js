@@ -7,7 +7,7 @@ window.CONTENT = window.CONTENT || {};
     aka: ['Class I', 'Class II', 'Class III', 'Class IV', 'אנטיאריתמיות', 'תרופות אנטיאריתמיות', 'DOAC'],
     category: 'antiarrhythmic',
     drugClass: 'Class I–IV',
-    summary: 'התרופות האנטיאריתמיות מחולקות ל-Class I–IV ול-DOAC. לכל קבוצה יש פעילות משלה, הפרעות קצב שהיא משמשת למניעתן, ודוגמאות לתרופות בה.',
+    summary: 'התרופות האנטיאריתמיות מחולקות ל-Class I–IV; בטבלת הקורס מופיעה גם שורה של DOAC (נוגדי קרישה חדשים). לכל קבוצה יש פעילות משלה, הפרעות קצב שהיא משמשת למניעתן, ודוגמאות לתרופות בה.',
     sections: [
       {
         kind: 'mechanism', title: 'פעילות לפי קבוצה',
@@ -483,7 +483,7 @@ window.CONTENT = window.CONTENT || {};
         items: [
           { t: 'המטרה העיקרית בטיפול ב-SVT היא הקלת סימפטומים.', src: ['ecg2-atrial:p20', 'ecg2-atrial:p23'] },
           { t: 'לפני התרופה מבצעים: עיסוי Carotids (יש סיכוי שליחת Emboli), לאצור נשימה, שטיפת פנים במים קרים ותנועה דמוי הקאה.', src: ['ecg2-atrial:p23'] },
-          { t: 'אם הדברים הקודמים אינם יעילים, נותנים Adenosine (יעילות של 100%).', src: ['ecg2-atrial:p23'] },
+          { t: 'אם הדברים הקודמים אינם יעילים, נותנים Adenosine (לפי הקורס: יעילות של 100%).', src: ['ecg2-atrial:p23'] },
           { t: 'אם המטופל לא מגיב לתרופות, אפשר לבצע Cardioversion.', src: ['ecg2-atrial:p23'] }
         ]
       },

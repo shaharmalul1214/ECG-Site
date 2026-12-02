@@ -513,7 +513,7 @@ window.CONTENT = window.CONTENT || {};
     aka: ['Clopidogrel', 'Plavix', 'קלופידוגרל'],
     category: 'antiplatelet',
     drugClass: 'תיאנופירידין (Thienopyridine)',
-    summary: 'תיאנופירידין. חולים שעברו השתלת Stent בעורקים כלליים חייבים לקבל אותו בנוסף לטיפול ההמשך שמתחיל ב-Coumadin (INR בין 2 ל-3).',
+    summary: 'תיאנופירידין. חולים שעברו השתלת Stent בעורקים כלליים חייבים לקבל אותו; ההנחיה מופיעה ברשימת הטיפול ההמשכי שמתחילה ב-Coumadin (INR בין 2 ל-3).',
     sections: [
       {
         kind: 'indications', title: 'מתי נותנים',
