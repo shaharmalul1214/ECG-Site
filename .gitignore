@@ -2,11 +2,5 @@
 __pycache__/
 *.pyc
 
-# build output (regenerate with: python3 tools/build_single_file.py)
-dist/
-
-# working files: page renders, transcripts, agent reports
-_work/
-
-# source presentations
-*.pdf
+# over GitHub's 100 MB per-file limit: published as a Release download instead
+dist/ECG-LeeOr.zip
