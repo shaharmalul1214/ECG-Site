@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# build output (regenerate with: python3 tools/build_single_file.py)
+dist/
+
+# working files: page renders, transcripts, agent reports
+_work/
+
+# source presentations
+*.pdf

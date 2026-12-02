@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>הלב של לי אור · לומדים אק״ג</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-logo" id="brandLogo" title="הלב של לי אור">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2-5 3 10 3-7 2 2h6"/></svg>
+      </span>
+      <span class="brand-text"><b>הלב של לי אור</b><small>לומדים אק״ג</small></span>
+    </a>
+    <nav class="nav" aria-label="ניווט ראשי">
+      <a href="#/" data-sec="/">בית</a>
+      <a href="#/basics" data-sec="/basics">יסודות ופענוח</a>
+      <a href="#/conditions" data-sec="/conditions">מחלות והפרעות</a>
+      <a href="#/treatments" data-sec="/treatments">שיטות טיפול</a>
+      <a href="#/medications" data-sec="/medications">תרופות</a>
+      <a href="#/tests" data-sec="/tests">בדיקות</a>
+      <a href="#/game" data-sec="/game">🎮 משחק</a>
+      <a href="#/fun" data-sec="/fun">🎈 פינת כיף</a>
+      <a href="#/flashcards" data-sec="/flashcards">כרטיסיות</a>
+    </nav>
+    <a class="nav-search" href="#/search" data-sec="/search" aria-label="חיפוש" title="חיפוש">🔎</a>
+    <div class="header-monitor" id="monitor" aria-hidden="true"></div>
+  </div>
+</header>
+
+<main id="app"><div class="empty">טוען…</div></main>
+
+<footer>
+  <span class="made" title="הדופק: לא סדיר מאז שהכרנו">נבנה באהבה ע״י שחר <span class="pulse">💓</span></span>
+  · <a href="#/about">אודות ומקורות</a>
+  <noscript><p>כדי שהאתר יעבוד צריך לאפשר JavaScript בדפדפן.</p></noscript>
+</footer>
+
+<!-- engine -->
+<script src="js/core/dom.js"></script>
+<script src="js/core/store.js"></script>
+<script src="js/core/router.js"></script>
+<script src="js/ecg/synth.js"></script>
+<script src="js/ecg/rhythms.js"></script>
+<script src="js/ecg/render.js"></script>
+<script src="js/ecg/real.js"></script>
+<!-- content (from the course slides) -->
+<!--CONTENT-START-->
+<script src="data/content-basics-1.js"></script>
+<script src="data/content-basics-2.js"></script>
+<script src="data/content-basics-3.js"></script>
+<script src="data/content-cond-atrial-1.js"></script>
+<script src="data/content-cond-atrial-2.js"></script>
+<script src="data/content-cond-blocks.js"></script>
+<script src="data/content-cond-coronary-1.js"></script>
+<script src="data/content-cond-coronary-2.js"></script>
+<script src="data/content-cond-coronary-3.js"></script>
+<script src="data/content-cond-electrolytes.js"></script>
+<script src="data/content-cond-other-1.js"></script>
+<script src="data/content-cond-other-2.js"></script>
+<script src="data/content-cond-ventricular.js"></script>
+<script src="data/content-treat-coronary-1.js"></script>
+<script src="data/content-treat-coronary-2.js"></script>
+<script src="data/content-treat-rhythm-1.js"></script>
+<script src="data/content-treat-rhythm-2.js"></script>
+<script src="data/content-treat-rhythm-3.js"></script>
+<script src="data/content-meds-coronary-1.js"></script>
+<script src="data/content-meds-coronary-2.js"></script>
+<script src="data/content-meds-coronary-3.js"></script>
+<script src="data/content-meds-rhythm-1.js"></script>
+<script src="data/content-meds-rhythm-2.js"></script>
+<script src="data/content-meds-rhythm-3.js"></script>
+<script src="data/content-tests-diag-1.js"></script>
+<script src="data/content-tests-diag-2.js"></script>
+<script src="data/content-tests-diag-3.js"></script>
+<script src="data/content-tests-diag-4.js"></script>
+<script src="data/content-tests-hemo-1.js"></script>
+<script src="data/content-tests-hemo-2.js"></script>
+<script src="data/content-tests-hemo-3.js"></script>
+<script src="data/content-glossary.js"></script>
+<!--CONTENT-END-->
+<script src="data/real-ecgs.js"></script>
+<!-- app -->
+<script src="js/app.js"></script>
+<script src="js/pages/learn.js"></script>
+<script src="js/pages/basics.js"></script>
+<script src="js/pages/game.js"></script>
+<script src="js/pages/fun.js"></script>
+<script src="js/fun/blocks.js"></script>
+<script src="js/fun/run.js"></script>
+<script src="js/fun/swipe.js"></script>
+<script src="js/fun/clicker.js"></script>
+<script src="js/fun/shock.js"></script>
+<script src="js/fun/hangman.js"></script>
+<script src="js/fun/whack.js"></script>
+<script src="js/pages/home.js"></script>
+<script src="js/easter.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

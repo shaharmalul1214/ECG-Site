@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><title>ECG lab (dev only)</title>
+<style>
+body{font-family:Heebo,Arial,sans-serif;margin:12px;background:#fff;color:#111}
+h2{font-size:15px;margin:14px 0 4px} .row{display:flex;gap:10px;flex-wrap:wrap} .ecg-strip{display:inline-block}
+.ecg-svg.paper{color:#1d1d2b;background:#fff6f5} .ecg-svg.monitor{color:#38f59a;background:#04140c} .t{font-size:11px;color:#555;direction:ltr}
+.caliper-readout{font-size:12px}
+</style></head><body>
+<div id="out"></div>
+<script src="js/core/dom.js"></script><script src="js/ecg/synth.js"></script><script src="js/ecg/rhythms.js"></script><script src="js/ecg/render.js"></script><script src="js/ecg/real.js"></script><script src="../_work/real-ecgs.candidates.js"></script><script>window.R1 = window.REAL_ECGS || [];</script><script src="../_work/real-ecgs.candidates2.js"></script><script>window.R2 = window.REAL_ECGS || []; window.REAL_ECGS = [];</script><script src="../_work/real-ecgs.candidates3.js"></script><script>window.R3 = window.REAL_ECGS || []; window.REAL_ECGS = R1.concat(R2, R3);</script>
+<script>
+(function(){
+  var q = {}; location.hash.slice(1).split('&').forEach(function(kv){var i=kv.indexOf('='); if(i>0) q[kv.slice(0,i)]=decodeURIComponent(kv.slice(i+1));});
+  var out = document.getElementById('out');
+  if (q.real) {  // real-recording QA: #real=1&labels=AFIB,AFLT
+    var labs = q.labels ? q.labels.split(',') : null, ids = q.ids ? q.ids.split(',') : null;
+    var pool = q.round === '1' ? R1 : q.round === '2' ? R2 : q.round === '3' ? R3 : window.REAL_ECGS;
+    (pool || []).filter(function (r) { return (!labs || labs.indexOf(r.labels[0]) >= 0) && (!ids || ids.indexOf(r.id) >= 0); }).forEach(function (r) {
+      var s = ECG_REAL.spec(r);
+      out.appendChild(U.h('h2', null, r.id + ' | ' + r.labels.join(',') + ' | ' + r.title));
+      out.appendChild(U.h('div.t', null, r.record + ' | codes ' + JSON.stringify(r.codes || {})));
+      if (q.zl) {  // zoomed look at chosen leads (first seconds only): #real=1&zl=II,V1&zdur=5
+        q.zl.split(',').filter(function (L) { return r.leads[L]; }).forEach(function (L) { out.appendChild(ECG.strip(s, { pxPerMm: +(q.zpx || 6), lead: L, duration: +(q.zdur || 5) })); });
+      }
+      out.appendChild(ECG.strip(s, { pxPerMm: +(q.px || 2.4), lead: r.mainLead }));
+      if (Object.keys(r.leads).length >= 12) out.appendChild(ECG.twelve(s, { pxPerMm: 2.2 }));
+    });
+    return;
+  }
+  var keys = q.keys ? q.keys.split(',') : Object.keys(ECG.gen);
+  var seeds = (q.seeds || '11,23').split(',').map(Number);
+  var ov = q.ov ? {p:1,pr:1,qrs:1,st:1,t:1,qt:1,marks:1} : null;
+  keys.forEach(function(k){
+    var meta = ECG.genMeta[k];
+    out.appendChild(U.h('h2', null, k + ' — ' + meta.he + ' / ' + meta.en));
+    seeds.forEach(function(sd){
+      var s = ECG.make(k, sd, q.variant ? {variant:q.variant} : {});
+      out.appendChild(U.h('div.t', null, 'seed ' + sd + (s.variant ? ' variant ' + s.variant : '') + ' truth ' + JSON.stringify(s.truth)));
+      out.appendChild(meta.twelve ? ECG.twelve(s, {pxPerMm: +(q.px||3)}) : ECG.strip(s, {pxPerMm: +(q.px||3), overlays: ov}));
+    });
+  });
+  if (q.love) out.appendChild(ECG.loveStrip({}));
+})();
+</script></body></html>
