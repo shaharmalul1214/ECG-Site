@@ -1,0 +1,43 @@
+# text layer of: קוצבים  אקג 4  blocks_8aab73cfb9d906a753ac7743b2de8585.pdf
+[p1] הולכה וקוצבים בעיות | , RN, MN | אינה נשר
+[p2] 58a 22MeN K8) 13M2N inEi Na YSRN Au | Atrioventricular (AV) | -הפרעות הולכה ב | Node | 337 5- | 1st Degree AV Block | _ | 2nd Degree AV Block, Type I | 2nd Degree AV Block, Type II | 3rd Degree AV Block | _ | 337 8 - | >ao | תרגילים קוצבים BLOCKS
+[p3] AV Block | A.V | -הפרעת הולכה המתקיימת כשהולכת הגירוי החשמלי מהעליות דרך ה | ). | חסומה ( | מופחתת או מופסקת | Node | • | : | גורמים לדוגמא | • | AUBlOcK dA 17593N/IRE disI'G'alIaNe | איסכמיה או אוטם של | , חוסמי ביתא | , חוסמי תעלות סידן | digitalis , | –תרופות | .מיוקרדיטיס | , מחלת מסתמים | , שריר הלב
+[p4] AV-Block I | AV-Block II | QRS ללא | P קיים | AV-Block III | complete AU Block | MONE 'BIGTI RTH 33] PO | PIRI 58 SH&G | ארוך | 0 | [PR] | . 2 × 58 0.PRT | = QRS | 338 D8 332 | Mobitz 1 | Wenkenbach | “ | “ | -SIR1 175 , QRS119 , | T2KNN, THAT, 175 | מתארך ] | [ PR | 175 02 88 yuaa | Mobitz 2 [ PR | קבוע | ] | ↓ QRS yN 18a1'Ictora &ia | Bra DIND M31 Gia I | · | QRS -לא גורם ל | P
+[p5] 1st | Degree AV Block | QRS | ? PR | P | כ תקין | "מבנה ומשך בד | QRS | • | QRS בא לפני כל | מבנה תקין | , | 0.20 מעל | שניות | P גל | • | • | • | PR מרווח | 1:1 | : P | • | QRS יחס | אל | A.V Node- | הפרעת הולכה בה כל גירוי חשמלי הנוצר בעליה עובר דרך ה | • | .החדרים אך בקצב איטי מהתקין
+[p6] 2nd | Degree AV Block – type 1 | QRS QRS | QRS | QRS QRS | P | P | P P | P | P | P | A.V Node | " δ | λ TP ' | ∅ ってル八小 | -הפרעת הולכה בה כל גירוי חשמלי הנוצר בעליה עובר דרך ה | • | .חוץ מגירוי אחד | אל החדר | , גדל בין פעימה לפעימה | PR מקטע | ) | ( | משך מעבר ההולכה בין העלייה לחדר | ) | ( | QRS היעדר קומפלקס | עד לקבלת חסימה מוחלטת | • | Mobitz 1 | או | • | Wenckebach חסימה זו נקראת גם חסימה מסוג
+[p7] 2nd | Degree AV Block – type 1 | P | QRS QRS | QRS | QRS QRS | P | P P | P | P | P | כ תקין | "מבנה ומשך בד | QRS | • | ולבד | QRS מופיע לפני כל | P גל | • | QRS | מתארך בכל פעימה עד | שאחריו אין | P שיופיע גל | • | PR מרווח | ' | וכו , | 5:4 , | 4:3 , | 3:2 | : P | • | QRS יחס
+[p8] 2nd | Degree AV Block – type 2 | QRS QRS QRS QRS QRS | P P P P | P P בודד | 15 | 3 MSKO i3y) | .של הולכה חשמלית | • | פתאומית הפרעת הולכה המאופיינת בחסימה | ). | Mobitz type I | -בשונה מ ( | של הגירוים המועברים באופן תקין הינו קבוע | PR -משך ה | • | . P -לאחר גל ה | • | QRS אחת למספר פעימות ההולכה נחסמת ובעקבות זאת לא נקבל | . מחייבת השתלת קוצב | –הפרעת הולכה מסכנת חיים | • | P℃=* やK③⑤*
+[p9] 2nd | Degree AV Block – type 2 | QRS QRS QRS QRS QRS | P P P P | P P בודד | כ תקין | "מבנה ומשך בד | QRS | • | או לבד | QRS מופיע לפני כל | P גל | • | אשר אחריהם | P קבוע בקרב גלי | QRS מופיע גל | • | PR מרווח | ' | וכו | 5:1 , | , | 4:1 , | 3:1 , | 2:1 | : P | • | QRS יחס | QRS EINHCB UNK S P ei QRS 8 JOG
+[p10] A.V | 3rd | Degree AV Block | הפרעת הולכה בה אף גירוי חשמלי מהעליה אינו עובר בהולכה דרך ה | .לחדרים | Node | • | Complete AV Block. | –חסם מלא בין העליות לחדרים | • | .מחייב הכנסת קוצב | !!!!!! | סכנת חיים | PR Dia | complete 5 2 & n SKI YNPR* | Au Block | •
+[p11] 3rd | Degree AV Block | R לגלי | P אין קשר בין גלי | קיצוב | • | רחב , מבנה ומשך לא תקין | QRS | • | תלוי באזור המקצב | P גל | • | אינו סדיר | • | PR מרווח | QRS מקומפלקסים של | P יותר גלי | : P | • | QRS יחס
+[p12] AV-Block I | ארוך | [PR] | Mobitz 1 | Wenkenbach | מתארך ] | [ PR | AV-Block II | Mobitz 2 [ PR | קבוע | ] | QRS ללא | P קיים | AV-Block III | QRS -לא גורם ל | P
+[p13] M31G lag | BBB – Bundle | Branch Block
+[p14] aITylla ayNE AMai GlaN& /INI YAND 'RIENERICD MNON | 8) 237 235 2018 RYNENI JER 23M TLa 3018 ayli | QRS 2 x δ 고 | BJC ISIIa N | I'NBBAMNIOR= Un | , | Va 2'8 GadBG3N MNOr= V5 | VG 28 | , | as Pygadm Carlagmi d | 1788 'la 8233
+[p15] =8'3317 | 38 337/4C N1a7T pis | & '22d Kind Ol8 & 11318 | '1'2 j1318, | , | 2 ゴヨ ☆0* V | sensing Pacing | (=O 1 | . 331ji 8 x | ↑小 つす 、 | い小… ⑧ | &MANIIc/3324 Ky1I] 2) 732 M18 Glad& &R 0312 xK | B8T3T RRSN II& 43 3318 I2I | ICD CRT | pinan & B1116 psjoG- Nce x313 | * E NY1D0 IC | Campinate AU | MCりりやとや
+[p16] קוצבים | זמניים | במצבי חרום אצל מטופלים | Atropine . | -שלא מגיבים ל | במצבים הפיכים | כטיפול מגשר עד | ההשתלה של הקוצב | הקבוע | מכניסים דרך וריד לעלייה | ). | או גם וגם | ( | או חדר | endocardial and | epicardial | יכולים להיות סינכרוני | לפעילות לבבים | " | מקשיב | (" | ולא סינכרוני , | ) | של המטופל | • | • | • | • | •
+[p17] קוצבים עוריים | ( Transcutaneous | זמני בלבד | •) | יכול להיות כאוב | • | אלקטרודות | 2 | • | כפות ( | ) | חיצוניות | שמעבירות גירוי חשמלי | כ " בד ( | דרך עור המטופל | א " מד | ) | שומר על קצב במקרים של | • | ברדיקרדיה קיצונית
+[p18] קוצב זמני
+[p19] קבועים / קוצבים זמניים | ( sensing | ) | וקליטת גירוי | ( pacing | ) | בעלת יכולת העברת גירוי | • | ות / אלקטרודה | חוזק | ( | pacing | • | – ) גירוי חשמלי | mA -נמדד ב | -ב | sensing – | mV
+[p20] קוצבים קבועים אז | והיום
+[p21] קוצבים קבועים | במצבים בלתי הפיכים | • | אין תגובה לתרופות | • | , כולל אלקטרודות וגוף הקוצב | • | שניהם מושתלים בגוף המטופל | מבודדים מלחות וחום של גוף | • | יש מסננים אשר מגנים | • | מהשפעה של רוב מכשירים | ביתיים | שנים | 10 -סלולה טובה לכ | • | מעקב פעם בתקופות מוגדרות | • | חודשים6 ( | מראש
+[p22] השתלת קוצב לב
+[p23] מושתל קוצב
+[p24] 
+[p25] קוצב חדרי וקוצב עליתי חדרי
+[p26] 
+[p27] CRT | סינכרון מחדש של | התכווצות החדרים | .(cardiac | resynchronization | therapy - CRT)
+[p28] cardiac resynchronization therapy (CRT)
+[p29] ICD | = implantable | cardioverter | defibrillator | י מטופל "מופעל אוטומטי או ע | שנים | 9 -תקפה כ | –סלולה | מטפלים ביחד עם תרופות | מקטין שכיחות | ( | אנטיאריטמיות | ) | מכות | לפעמים יש שילוב עם קוצב רגיל | כמו בקוצב | = | קוד | • | • | • | • | •
+[p30] ICD | = implantable cardioverter | defibrillator | : | למטופלים | • | עם הפרעות קצב מסכנות חיים | • | 35% -ל | EF -המלווה בירידה ב | MI לאחר | • | או פחות | nonischemic dilated | עם | • | cardiomyopathy | Atrial Fibrillation | • | The wearable automatic cardioverter | defibrillator vest
+[p31] סיבוכים של קוצב קבוע וזמני | תזוזה של האלקטרודה | • | זיהומים | • | דימומים והמטומות | Mla'nid B2 MaITT 21M 2 8 a λλ | Hemathorax/Pneumothorax/ Tamponada | • | • | הפרעות קצב | • | aft agana 91111 jadnos 3177 4 | ( Phrenic nerve | ) | התכווצויות של שריר החזה | • | , שיהוקים | אי ספיקת לב | • | תסמונת קוצב | • | • | Twiddler תסמונת | כאשר מטופל מזיז את הקוצב וגורם לשבירת אלקטרודות : | 辺 l"C | RIYER NE JASIR& MAILG 1812d
+[p32] נתונים הנדרשים לאומדן פעילות קוצב לב | מודל וסוג של המכשיר | • | לפנות : | ללמד מטופל | לרופא | אם מרגיש קושי , | , | סחרחורת | , | בנשימה | כאבים בחזה | , | התעלפות | ושיהוקים זמן ממושך | תאריך הכנסה | • | Sensing -ו | • | Pacing גבולות | AV -תכנון זמן המתנה ב | • | : non sensing, | ) | ? | ( | ג לזיהוי תפקוד הקוצב והפרעות קצב | אומדן סיעודי | "מעקב מוניטור ואק | ? ( | ) | non pacing | סימנים חיוניים | • | • | / השגחה על מקום ההשתלה | החדרה | • | שעות לפחות | 24 | -אשפוז לאחר השתלת קוצב קבוע
+[p33] Kang faid inde i | ) גירוי חלש ( | Loss of Capture | . [ I ) ) | QBg ↓ p 73 p | SPIKE= 2D18 33171 & /N'8 | , סלולה לא תקינה | תזוזה של ליד , | , | עוצמה חלשה | איסכמיה | SPIKERI EIG BSIPD DIYNGS GER GISA SG JB SPIKE INa
+[p34] loss of sensing :Undersensing Pacemaker | ) | לא רגיש לכיווץ של לב | ( | SPIKE 12ME DYOBR &
+[p35] loss of sensing:Oversensing Pacemaker | ארטיפקט לכל | , רגישות יתר לכל פעילות של לב | ) | ( | Spikepla Jak P e | &'M 125 3319 | Sensing a 18a | P3」 ☆ ⑤ アで 3
+[p36] )אין קיצוב ( | Loss of Pacing
+[p37] התערבות סיעודית | י הגבלה תנועה "מניעת תזוזה של האלקטרודה ע | • | / טיפול במקום ההשתלה | ההחדרה כמקובל | • | טיפול בחרדה | • | : | הדרכת החולה ומשפחתו | • | פעילות , מבנה , מטרה | –הקוצב | – | ולמי , מתי , על מה לדווח | : | זיהוי בעיות בפעילות הקוצב | &IJ 38 / 108 MIGNI &. DI | החלמה של פצע הניתוח | – | – | מערכות הזעקה ברכב | MRI בדיקת | , | , בשדה התעופה | , בעבודה | : | , בבית | שדות מגנטיים | pleo P 7 | RJJIR Na pRIx a3 | נטילת תרופות | , ביקורות רופא | : | , הוצאת תפרים | מעקב והענות לטיפול | – | – | תמיד לשאת כרטיס קוצב | – | מעקב | – | ללמד את המטופל למדוד דופק פעם ביום תמיד באותה שעה או אם מרגישים משהו | לא תקין | EIFSCR ZINN DOED PROD TERIAGERNaarfage | NJR BMB 188 35 jNA 1ASR ala | למנוע לחץ על גוף הקוצב | ↑ 13D] 5'703 JZR XJd | – | –
+[p38] sPike | PT | 3 ) P 13 P
+[p39] 「 spilse= QBs
+[p40] & spike | 13R: 'NC QRS1 1. f0. (p8 R1e) (d) M180"p" 2
+[p41] ..... ?זוכרים
+[p42] 

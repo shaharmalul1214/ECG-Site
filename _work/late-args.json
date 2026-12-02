@@ -1,0 +1,147 @@
+{
+ "A": {
+  "crossFile": false,
+  "owners": [
+   {
+    "key": "cond-coronary-1",
+    "file": "content-cond-coronary-1.js",
+    "scope": "the registry \"conditions\" entries listed here, and ONLY these (10): angina (תעוקת חזה (Angina pectoris)); angina-new-onset (תעוקת חזה חדשה); angina-refractory (תעוקת חזה עקשנית (Refractory)); angina-stable (תעוקת חזה יציבה); angina-unstable (תעוקת חזה לא יציבה); angina-variant (תעוקת חזה וריאנטית (פרינצמטל)); silent-ischemia (איסכמיה שקטה); acs (תסמונת כלילית חריפה (ACS)); nstemi (NSTEMI – אוטם ללא עליית ST); stemi (STEMI – אוטם עם עליית ST). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"cond-coronary\" are written in parallel by other agents in content-cond-coronary-*.js; you may link to them in related."
+   },
+   {
+    "key": "cond-other-1",
+    "file": "content-cond-other-1.js",
+    "scope": "the registry \"conditions\" entries listed here, and ONLY these (10): hypertensive-crisis (משבר יתר לחץ דם); hypertension (יתר לחץ דם (HTN)); hypotension (לחץ דם נמוך (Hypotension)); stroke (שבץ מוחי (CVA) / TIA); pulmonary-edema (בצקת ריאות); heart-failure (אי ספיקת לב (HF)); cardiomyopathy (קרדיומיופתיה (מורחבת לא איסכמית)); cardiac-tamponade (טמפונדה לבבית); pneumothorax (פנאומותורקס / חזה אוויר); valvular-disease (מחלות מסתמים). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"cond-other\" are written in parallel by other agents in content-cond-other-*.js; you may link to them in related."
+   },
+   {
+    "key": "cond-coronary-3",
+    "file": "content-cond-coronary-3.js",
+    "scope": "the registry \"conditions\" entries listed here, and ONLY these (9): chest-pain (כאב / אי נוחות בבית החזה); atherosclerosis (טרשת עורקים); diabetes (סוכרת); dyslipidemia (דיסליפידמיה / כולסטרול גבוה); metabolic-syndrome (תסמונת מטבולית); smoking (עישון); pericarditis (פריקרדיטיס); dressler-syndrome (תסמונת Dressler); cardiogenic-shock (הלם קרדיוגני). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"cond-coronary\" are written in parallel by other agents in content-cond-coronary-*.js; you may link to them in related."
+   },
+   {
+    "key": "tests-diag-2",
+    "file": "content-tests-diag-2.js",
+    "scope": "the registry \"tests\" entries listed here, and ONLY these (9): tee (אקו לב דרך הוושט (TEE)); radionuclide-imaging (הדמיה גרעינית (Nuclear cardiac imaging)); cardiac-ct (CT לב); mpi (הדמיית perfusion שריר הלב (MPI)); mra (MRA לב); muga (MUGA (סריקת חדרים מסונכרנת)); pet (PET לב); cardiac-catheterization (צנתור לב); left-heart-catheterization (צנתור שמאלי). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"tests\" are written in parallel by other agents in content-tests-diag-*.js; you may link to them in related."
+   },
+   {
+    "key": "cond-atrial-1",
+    "file": "content-cond-atrial-1.js",
+    "scope": "the registry \"conditions\" entries listed here, and ONLY these (8): aflutter (רפרוף עליות (Atrial Flutter)); caf (פרפור עליות כרוני / קבוע (CAF)); paf (פרפור עליות פרוקסיזמלי (PAF)); raf (פרפור עליות מהיר (RAF)); afib (פרפור עליות); pac (פעימה עלייתית מוקדמת (PAC)); accessory-pathways (מסלולים עוקפים); svt (טכיקרדיה על-חדרית (SVT / AVNRT)). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"cond-atrial\" are written in parallel by other agents in content-cond-atrial-*.js; you may link to them in related."
+   },
+   {
+    "key": "meds-coronary-1",
+    "file": "content-meds-coronary-1.js",
+    "scope": "the registry \"medications\" entries listed here, and ONLY these (8): nsaids (NSAIDs (נוגדי דלקת שאינם סטרואידים)); morphine (מורפין); analgesics (נוגדי כאב (Analgesics)); heparin (הפרין); thienopyridines (תיאנופירידינים (נוגדי טסיות)); gp-iib-iiia-inhibitors (מעכבי GP IIb/IIIa); aspirin (אספירין (חומצה אצטילסליצילית)); clopidogrel (קלופידוגרל (Plavix)). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"meds-coronary\" are written in parallel by other agents in content-meds-coronary-*.js; you may link to them in related."
+   },
+   {
+    "key": "meds-rhythm-1",
+    "file": "content-meds-rhythm-1.js",
+    "scope": "the registry \"medications\" entries listed here, and ONLY these (8): adenosine (אדנוזין); antiarrhythmic-classes (תרופות להפרעות קצב (טבלת Class I-IV)); amiodarone (אמיודרון (פרוקור)); procainamide (פרוקאינאמיד (פרונסטיל)); sotalol (סוטלול); class-i-antiarrhythmics (Class I – מייצבי קרום); class-iii-antiarrhythmics (Class III – מאריכי רה-פולריזציה); dronedarone (דרונדרון). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"meds-rhythm\" are written in parallel by other agents in content-meds-rhythm-*.js; you may link to them in related."
+   },
+   {
+    "key": "tests-diag-4",
+    "file": "content-tests-diag-4.js",
+    "scope": "the registry \"tests\" entries listed here, and ONLY these (8): homocysteine (הומוציסטאין); lipid-profile (שומנים בדם (כולסטרול, LDL, HDL, טריגליצרידים)); myoglobin (מיוגלובין); troponin (טרופונין T ו-I); renal-function (תפקודי כליות (BUN, קריאטינין)); chest-pain-assessment (אומדן כאב בחזה (אנמנזה)); age-related-cv-changes (שינויים לבביים-כלי דם הקשורים לגיל); sex-differences-cad (הבדלי מין במחלת לב). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"tests\" are written in parallel by other agents in content-tests-diag-*.js; you may link to them in related."
+   },
+   {
+    "key": "tests-hemo-2",
+    "file": "content-tests-hemo-2.js",
+    "scope": "the registry \"tests\" entries listed here, and ONLY these (8): pulsus-paradoxus (פולסוס פרדוקסוס); beta-adrenergic-receptors (קולטני בטא אדרנרגיים (β1 / β2)); chronotropic-effect (השפעה כרונוטרופית); dromotropic-effect (השפעה דרומוטרופית); inotropic-effect (השפעה אינוטרופית); pulse-deficit (גירעון דופק); afterload (אפטרלואד (Afterload)); preload (פרילואד (Preload)). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"tests\" are written in parallel by other agents in content-tests-hemo-*.js; you may link to them in related."
+   },
+   {
+    "key": "treat-rhythm-2",
+    "file": "content-treat-rhythm-2.js",
+    "scope": "the registry \"treatments\" entries listed here, and ONLY these (8): precordial-thump (חבטת בית חזה); nursing-care-arrhythmia (טיפול סיעודי במטופל עם הפרעות קצב); pacemaker-assessment (אומדן סיעודי של מטופל עם קוצב); pacemaker-patient-teaching (הדרכת מטופל ומשפחה (קוצב)); transcutaneous-pacing (קיצוב חיצוני (Transcutaneous pacing)); pacing-sensing (קיצוב (pacing) וחישה (sensing)); temporary-pacemaker (קוצב זמני (transvenous)); av-sequential-pacing (קיצוב עלייתי-חדרי (A-V Sequential)). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"treat-rhythm\" are written in parallel by other agents in content-treat-rhythm-*.js; you may link to them in related."
+   },
+   {
+    "key": "glossary",
+    "file": "content-glossary.js",
+    "scope": "ONLY CONTENT.glossary (this file has no entities, so ignore the entity-specific instructions about sections, criteria, ecg and quiz). Collect the terms that the slides explicitly define or explain (e.g. in ecg1-basics, hemodynamics-tests and wherever the lecturer writes a definition): { he, en (only if the slide gives the English term), def (short, exactly what the slides say), src }. Sort alphabetically by he. Skip disease/drug/treatment names that already have their own registry entry unless the slide defines them as a term. File shape: window.CONTENT = window.CONTENT || {}; (CONTENT.glossary = CONTENT.glossary || []).push({...}, ...);"
+   },
+   {
+    "key": "treat-coronary-1",
+    "file": "content-treat-coronary-1.js",
+    "scope": "the registry \"treatments\" entries listed here, and ONLY these (7): acs-immediate-care (טיפול מיידי באירוע כלילי חריף (ACS)); nursing-care-acs (טיפול סיעודי במטופל עם ACS); lifestyle-education-acs (הדרכה לאורח חיים ופעילות לאחר ACS / MI); nursing-problems-teaching (בעיות סיעודיות ותחומי הדרכה למטופל לבבי); nursing-before-catheterization (טיפול סיעודי לפני צנתור); nursing-after-catheterization (טיפול סיעודי אחרי צנתור והדרכה לשחרור); pci (צנתור טרנסלומינלי / PCI). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"treat-coronary\" are written in parallel by other agents in content-treat-coronary-*.js; you may link to them in related."
+   },
+   {
+    "key": "treat-coronary-2",
+    "file": "content-treat-coronary-2.js",
+    "scope": "the registry \"treatments\" entries listed here, and ONLY these (6): thrombolysis (טיפול טרומבוליטי (המסת קריש)); cabg (ניתוח עוקף עורקים כליליים (CABG)); revascularization (פתיחת הסתימות (Revascularization / PCI)); lifestyle-modification (שינוי אורח חיים (גורמי סיכון)); oxygen-therapy (טיפול בחמצן); cardiac-rehabilitation (שיקום לב). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"treat-coronary\" are written in parallel by other agents in content-treat-coronary-*.js; you may link to them in related."
+   }
+  ]
+ },
+ "B": {
+  "crossFile": false,
+  "owners": [
+   {
+    "key": "cond-coronary-2",
+    "file": "content-cond-coronary-2.js",
+    "scope": "the registry \"conditions\" entries listed here, and ONLY these (10): old-mi (אוטם ישן (צלקת MI)); anterior-mi (אוטם קדמי); inferior-mi (אוטם תחתון); lateral-mi (אוטם צדדי); posterior-mi (אוטם אחורי); anterolateral-mi (אוטם קדמי-צדדי נרחב); pathological-q (גל Q פתולוגי); ischemia (איסכמיה); mi (אוטם שריר הלב (MI)); cad (מחלות עורקים כליליים (CAD)). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"cond-coronary\" are written in parallel by other agents in content-cond-coronary-*.js; you may link to them in related."
+   },
+   {
+    "key": "cond-other-2",
+    "file": "content-cond-other-2.js",
+    "scope": "the registry \"conditions\" entries listed here, and ONLY these (10): renal-failure (אי ספיקת כליות); hypovolemia (היפוולמיה); orthostatic-hypotension (ירידה בלחץ דם תנוחתי); shock (הלם); edema (בצקות); palpitations (דפיקות לב); vasovagal-reaction (תגובה וואגלית); congenital-heart-defects (מומי לב מולדים); bleeding-hematoma (דימום / המטומה במקום ההחדרה); pulmonary-embolism (תסחיף ריאתי (PE)). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"cond-other\" are written in parallel by other agents in content-cond-other-*.js; you may link to them in related."
+   },
+   {
+    "key": "tests-diag-1",
+    "file": "content-tests-diag-1.js",
+    "scope": "the registry \"tests\" entries listed here, and ONLY these (9): ecg (אלקטרוקרדיוגרם (אק״ג) 12 לידים); telemetry (טלמטריה); holter-monitor (הולטר (Holter)); cardiac-monitor (מוניטור לבבי); exercise-stress-test (מבחן מאמץ); chest-xray (צילום חזה); fluoroscopy (צילום סרטון (פלואורוסקופיה)); pharmacological-stress-test (אקו-סטרס תרופתי); tte (אקו לב דרך החזה (TTE)). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"tests\" are written in parallel by other agents in content-tests-diag-*.js; you may link to them in related."
+   },
+   {
+    "key": "tests-diag-3",
+    "file": "content-tests-diag-3.js",
+    "scope": "the registry \"tests\" entries listed here, and ONLY these (9): right-heart-catheterization (צנתור ימני); eps (בדיקה אלקטרופיזיולוגית (EPS)); fasting-glucose (סוכר בדם בצום); inr (INR (International Normalized Ratio)); potassium-level (רמת אשלגן (K) בדם); laboratory-tests (בדיקות מעבדה – מטרות); bnp (BNP – נאטריורטי מוח (B-type)); ck-mb (CK-MB (קריאטין קינאז)); crp (CRP (חלבון C ריאקטיבי)). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"tests\" are written in parallel by other agents in content-tests-diag-*.js; you may link to them in related."
+   },
+   {
+    "key": "cond-atrial-2",
+    "file": "content-cond-atrial-2.js",
+    "scope": "the registry \"conditions\" entries listed here, and ONLY these (8): dysrhythmia (הפרעת קצב (דיסריתמיה)); tachyarrhythmia (הפרעת קצב מהירה); bradycardia (ברדיקרדיה); sinus-arrhythmia (ארית'מיה סינוסלית); pots (תסמונת טכיקרדיה אורתוסטטית (POTS)); nsr (קצב סינוס תקין); sinus-brady (ברדיקרדיה סינוסית); sinus-tachy (טכיקרדיה סינוסית). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"cond-atrial\" are written in parallel by other agents in content-cond-atrial-*.js; you may link to them in related."
+   },
+   {
+    "key": "meds-coronary-2",
+    "file": "content-meds-coronary-2.js",
+    "scope": "the registry \"medications\" entries listed here, and ONLY these (8): ace-inhibitors (מעכבי ACE / חוסמי קולטני אנגיוטנסין II (ARB)); diuretics (משתנים (דיאורטיקה)); statins (סטטינים); nitroglycerin (ניטרוגליצרין); nitrates (ניטרטים); colchicine (קולכיצין); pde5-inhibitors (מעכבי PDE5 (לדוגמה ויאגרה)); dipyridamole (דיפירידמול). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"meds-coronary\" are written in parallel by other agents in content-meds-coronary-*.js; you may link to them in related."
+   },
+   {
+    "key": "meds-rhythm-2",
+    "file": "content-meds-rhythm-2.js",
+    "scope": "the registry \"medications\" entries listed here, and ONLY these (8): warfarin (וורפרין (Coumadin)); anticoagulants (נוגדי קרישה); doac (DOAC – אנטיקואגולנטים חדשים); magnesium (מגנזיום IV); theophylline (תיאופילין (ואמינופילין)); glucagon (גלוקגון); atropine (אטרופין); sedatives (תרופות הרגעה). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"meds-rhythm\" are written in parallel by other agents in content-meds-rhythm-*.js; you may link to them in related."
+   },
+   {
+    "key": "tests-hemo-1",
+    "file": "content-tests-hemo-1.js",
+    "scope": "the registry \"tests\" entries listed here, and ONLY these (8): oxygen-supply-demand (איזון אספקת חמצן וצריכתו בשריר הלב); blood-pressure-measurement (מדידת לחץ דם); atrial-kick (דחיפת העליות (Atrial kick)); vital-signs (מעקב סימנים חיוניים (ס.ח.)); heart-valves (מסתמי הלב); cardiac-cycle (מחזור הלב – סיסטולה ודיאסטולה); map (לחץ דם ממוצע (MAP)); normal-chamber-pressures (לחצים תקינים בחדרי הלב ובכלי הדם הגדולים). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"tests\" are written in parallel by other agents in content-tests-hemo-*.js; you may link to them in related."
+   },
+   {
+    "key": "treat-rhythm-1",
+    "file": "content-treat-rhythm-1.js",
+    "scope": "the registry \"treatments\" entries listed here, and ONLY these (8): ablation (אבלציה (צריבה)); maze (ניתוח מבוך (Maze)); icd (דפיברילטור מושתל (ICD)); permanent-pacemaker (קוצב קבוע); crt (סינכרון מחדש של התכווצות החדרים (CRT)); cardioversion (קרדיוורסיה); defibrillation (דפיברילציה / הפעלת דפיברילטור); vagal-maneuvers (תמרוני גירוי עצב הוואגוס). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"treat-rhythm\" are written in parallel by other agents in content-treat-rhythm-*.js; you may link to them in related."
+   },
+   {
+    "key": "treat-rhythm-3",
+    "file": "content-treat-rhythm-3.js",
+    "scope": "the registry \"treatments\" entries listed here, and ONLY these (8): ventricular-pacing (קיצוב חדרי); atrial-pacing (קיצוב עלייתי); cpr (החייאה (CPR)); fluid-intake (נוזלים (IV ודרך הפה)); treat-underlying-cause (טיפול בסיבה); electrolyte-correction (תיקון אלקטרוליטים); icu-care-after-vf (טיפול נמרץ ומעקב לאחר VF); therapeutic-hypothermia (היפותרמיה טיפולית). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"treat-rhythm\" are written in parallel by other agents in content-treat-rhythm-*.js; you may link to them in related."
+   },
+   {
+    "key": "meds-rhythm-3",
+    "file": "content-meds-rhythm-3.js",
+    "scope": "the registry \"medications\" entries listed here, and ONLY these (7): digoxin (דיגוקסין (דיגיטליס)); beta-blockers (חוסמי בטא (Class II)); calcium-channel-blockers (חוסמי תעלות סידן (Class IV)); catecholamines (קטכולאמינים); isoproterenol (איזופרוטרנול IV); epinephrine (אפינפרין (אדרנלין)); vasopressin (וזופרסין (תרופות וזופרסוריות)). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"meds-rhythm\" are written in parallel by other agents in content-meds-rhythm-*.js; you may link to them in related."
+   },
+   {
+    "key": "tests-hemo-3",
+    "file": "content-tests-hemo-3.js",
+    "scope": "the registry \"tests\" entries listed here, and ONLY these (7): cardiac-output (תפוקת לב (CO)); ejection-fraction (שבר פליטה (EF)); stroke-volume (נפח פעימה (SV)); baroreceptor-reflex (מנגנון הברורספטורים (פיצוי ללחץ דם)); pulse-pressure (לחץ דופק (Pulse pressure)); hemodynamic-monitoring (ניטור המודינמי); cvp (לחץ ורידי מרכזי (CVP)). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"tests\" are written in parallel by other agents in content-tests-hemo-*.js; you may link to them in related."
+   },
+   {
+    "key": "meds-coronary-3",
+    "file": "content-meds-coronary-3.js",
+    "scope": "the registry \"medications\" entries listed here, and ONLY these (6): radioisotopes (רדיואיזוטופים (רדיו-טרייסרים)); antihistamines (אנטיהיסטמינים (premedication לחומר ניגוד)); corticosteroids (סטרואידים (premedication לחומר ניגוד)); iodinated-contrast (חומר ניגוד (יודי)); thrombolytics (תרופות טרומבוליטיות (פיברינוליטיות)); dobutamine (דובוטמין). Also cover any \"folded\" registry items whose target is one of these ids. The other entries of owner \"meds-coronary\" are written in parallel by other agents in content-meds-coronary-*.js; you may link to them in related."
+   },
+   {
+    "key": "basics-3",
+    "file": "content-basics-3.js",
+    "scope": "ONLY the registry \"basics\" lesson mi-ecg-changes (a NEW lesson, order 14 — the other 14 lessons already exist in content-basics-1.js / content-basics-2.js; do not repeat them, link to them where useful). Use the lesson shape from the schema (CONTENT.basics) and the pages listed in its registry entry (cad6-coronary ST elevation/depression, reciprocal change, T inversion, abnormal Q, J point, MI zones, coronary territories and lead groups, and the quiz / sample 12-lead pages). Include the lecturer's quiz slides as lesson quiz questions with the answers she marked, and ECG widgets/generator keys only where the course describes the pattern."
+   }
+  ]
+ }
+}

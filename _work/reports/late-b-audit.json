@@ -1,0 +1,659 @@
+{
+ "owners": [
+  {
+   "owner": "cond-coronary-2",
+   "file": "content-cond-coronary-2.js",
+   "audit": {
+    "entities": 10,
+    "items_checked": 253,
+    "fixed": [
+     "mi summary: 'בתאי השריר' changed to the printed 'בתאים של רקמות' (cad6 p5).",
+     "mi ECG: the J point item now uses the printed wording (cad6 p25). The uncertain handwriting 'נקודה שבה מסתיים QRS' was dropped.",
+     "mi complications: removed the unprinted '(re-infarction)' gloss (cad6 p30).",
+     "mi notes: the '40%?' note no longer says 'אינו ודאי בשקף'; it says the printed '?' is there (cad6 p30).",
+     "old-mi: nameEn 'Old MI (healed MI)' changed to 'Old MI' ('healed' is not on the slides). Notes item trimmed to what p59/p26 support.",
+     "anterior-mi: aka trimmed ('LAD', 'Anterior Wall MI' and 'אוטם קידמי' removed; 'MI קידמי' added from cad6 p27). Criteria 'עליית ST באוטם חד' changed to the printed 'שינוי באק\"ג' (cad6 p60). The Anterior-Lateral strip reading is labelled as visual (cad6 p65). Quiz 2 explanation now says the V1-V4 + I,aVL,V5,V6 answer belongs to the anterolateral slide, and src adds cad6 p63.",
+     "inferior-mi: criteria 'st' changed to 'שינוי באק\"ג' (cad6 p61). The visual ST-elevation reading on the strip (cad6 p64, transcriber marked it uncertain) was removed. causes and treatment items gained ecg2 p9 as bradycardia context.",
+     "lateral-mi: criteria changed from 'עליית ST באוטם חד' to 'שינוי באק\"ג' (cad6 p62). aka trimmed to 'Lateral Wall M.I.' and 'Lateral'.",
+     "anterolateral-mi: criteria changed the same way (cad6 p63). The V2-V4 strip reading is labelled as visual (cad6 p65). aka trimmed.",
+     "posterior-mi: aka trimmed to the printed 'Posterior' and 'אוטם אחורי' (cad6 p27). 'Posterior Wall MI' and 'Posterior MI' removed.",
+     "ischemia criteria 'st': 'ירידה של מקטע ST' only changed to the printed 'עליה או ירידה' (ecg1 p19), with the ST depression definition added (cad6 p29).",
+     "ischemia mechanism: the invented 'Inadequate coronary blood flow' was replaced by the printed 'Inadequate blood flow' (Heart muscle), src extended to cad6 p46 (cad6 p44-46).",
+     "ischemia notes: removed the meta parenthetical '(קריאה ודאית חלקית)' from the p5 handwriting note.",
+     "cad teacher note (cad6 p3): 'מעל הכותרת' changed to 'בסמוך לכותרת', because the transcript places the note under the title.",
+     "cad quiz 2 explanation: 'גיל ומין' changed to the printed 'גיל' (p14). Smoking, diabetes and obesity are now described as shown in the risk-factor diagram, not as a non-correctable group.",
+     "cad symptoms (hemodynamics p18): 'בדרך כלל' changed to the printed 'בד\"כ'."
+    ],
+    "removed": [
+     "inferior-mi criteria 'other': the visual ST-elevation reading in II, III, aVF (cad6 p64; transcriber-marked uncertain).",
+     "inferior-mi ECG: the visual ST-elevation sentence (same reason).",
+     "mi complications: '(re-infarction)' gloss (not printed).",
+     "ischemia mechanism: 'Inadequate coronary blood flow' (not printed in that form).",
+     "ischemia notes: the meta-comment '(קריאה ודאית חלקית)'.",
+     "mi ECG: the J point definition from uncertain handwriting 'נקודה שבה מסתיים QRS' (cad6 p25)."
+    ],
+    "discrepancies": [
+     "cad6 p30 vs p31: the printed 'MI חוזר (Dressler Syndrome)' does not match the p31 definition of Dressler syndrome (pericarditis 2-10 weeks after AMI). Covered by a 'שימי לב' item in mi (src p30, p31).",
+     "cad6 p34 vs p35: the protocol lists O (oxygen), while p35 says to give no oxygen when there is no hypoxemia. Covered by a 'שימי לב' item in mi (src p34, p35).",
+     "cad6 p5: the printed sentence '50% חסימה....' is incomplete; the handwriting continues it. Covered by a 'שימי לב' item in ischemia (src p5).",
+     "cad6 p30: the printed '40%?' in the Cardiogenic Shock line has a question mark. Covered by a 'שימי לב' item in mi (src p30).",
+     "ecg1 p14: the Q limit is printed as '0.04 מ\"מ' while the QRS width is '0.10 אורך' without a clear unit. Covered by a 'שימי לב' item in pathological-q (src ecg1-basics:p14).",
+     "cad6 p17: the BP stage ranges overlap at 140-90 ('High BP stage 1 less 140-90' and 'stage 2 more 140-90'). Covered by a 'שימי לב' item in cad (src p17).",
+     "Outside these entries, not verified by me: the Dressler NSAID conflict (cad6 p31 vs p54) and the Tirobifan / Lixiana-Edoxaban naming, which belong to their owners."
+    ],
+    "unclear_handwriting": [
+     "cad6 p21: 'אין עליות ST' under NSTEMI is marked [?]. Kept, because the meaning is clear from context (NSTEMI = no ST elevation).",
+     "cad6 p5: 'הסימה' is marked [?] as the reading of 'חסימה'. The phrase 'חסימה מלאה וכמעט מלאה' is kept in the ischemia note and in the ischemia teacher note.",
+     "cad6 p27: 'הכי מסוכן' next to LAD has a [?] on the wording ('הכ' מסוכן' or 'הכי מסוכן'). Kept as a teacher note in anterior-mi (meaning is clear).",
+     "cad6 p25: 'נקודה שבה מסתיים QRS' has a [?]. Removed; the J point item now uses the printed wording.",
+     "cad6 p64 and p65 (strip readings): all ST-related readings are transcriber-marked uncertain or visual. Removed for inferior-mi; kept only as labelled visual readings for anterolateral-mi and anterior-mi.",
+     "cad6 p30: the printed 'ל.ד. מתכת ל-90 או פחות' word order is unclear in the transcript. The cardiogenic-shock line keeps the reading '90 או פחות' as printed."
+    ],
+    "valid": true,
+    "doubts": [
+     "anterior-mi ecg.real 'STEMI-ANT' is kept per the registry. The course has no strip labelled anterior; the only supporting strip is labelled Anterior-Lateral (cad6 p65, ST elevation V2-V4). Reviewer should confirm.",
+     "inferior-mi ecg.real 'STEMI-INF' and ecg.gen 'stemi-inferior' rest on the printed quiz statement (cad6 p61: II, III, aVF). The strip reading was removed as uncertain, so the real-label match is weaker than the registry suggests.",
+     "old-mi ecg.gen 'old-mi' has no variant. The course does not name a territory for old MI, so the generator's random territory is consistent with the slides, but it is a choice.",
+     "ecg2 p11: the printed 'Theophylline למטופלים אחרי השתלת לב, MI תחתון ופגיעה בחוט השדרה' is kept as printed. The transcriber doubts it. No other slide contradicts it, so no 'שימי לב' item was added. The inferior-mi treatment item cites it.",
+     "ischemia: the registry folded item 'Inadequate coronary blood flow (image label)' is covered by the mechanism item, which now uses the printed 'Inadequate blood flow'.",
+     "mi types: the 'STEMI (עם עליית ST)' / 'NSTEMI (ללא עליית ST)' wording is partly from handwriting (cad6 p21, with [?] on the NSTEMI line). Kept because the meaning is clear.",
+     "The quiz for anterior-mi (question 2) and the others use only printed options. The marked answers match the slide circles (cad6 p58-p63), and distractors are clearly wrong per the slides."
+    ]
+   }
+  },
+  {
+   "owner": "cond-other-2",
+   "file": "content-cond-other-2.js",
+   "audit": {
+    "entities": 10,
+    "items_checked": 118,
+    "fixed": [
+     "hypovolemia/shock causes (tachycardia list, ecg2-atrial p7): src changed to ecg2-atrial:p6-p7, because p7 has no heading and the list sits under the p6 'Sinus Tachycardia' slide.",
+     "shock quiz Q2 src changed to ecg2-atrial:p6-p7 for the same reason.",
+     "orthostatic-hypotension summary: 'כסיכון בעת הקימה מהמיטה' rephrased to 'בהקשר של הקימה מהמיטה' (the slide marks the bleeding/dizziness/orthostatic items with ?? and does not call them risks).",
+     "orthostatic-hypotension teacher note (p16 bottom): 'שינוי ל.ד. בשכיבה ובעמידה' rephrased to 'שינוי בלחץ הדם בשכיבה ובעמידה (ניסוח כתב היד לא ודאי)'. The image confirms the phrase but the first word is hard to read.",
+     "orthostatic-hypotension teacher note on 'מתחת 20 = סיסטולי': the location corrected to 'בתחתית-מרכז השקף (עם חץ)'. The note was placed next to Pulse Pressure, but on the slide it is near BODY CAPILLARIES.",
+     "vasovagal-reaction: nameEn 'Vasovagal reaction (vagal stimulation)' changed to 'Vasovagal reaction'. The English 'vagal stimulation' is not printed on any slide. Causes item 'גירוי ואגלי (vagal stimulation)' stripped of the English gloss.",
+     "vasovagal-reaction causes (bradycardia list, ecg2 p9-p10) and quiz Q3 src changed to ecg2-atrial:p9-p10 (p10 has no heading; p9 is the Sinus Bradycardia slide). Quiz Q3 explanation also cites p6-p7 for Anemia/Stress/Caffeine.",
+     "bleeding-hematoma nursing item: 'שכיבה במיטה 2-6 שעות, ולא לכופף את הרגל' now carries the printed quote '(כך מודפס: \"לא לכפל\")' (image p46 confirms the printed typo).",
+     "bleeding-hematoma post-cath lying item: 'לחץ יד' changed to 'יד (כך מודפס)'. The slide prints only 'יד' (image p53 confirms).",
+     "pulmonary-embolism: printed spelling 'pulmonary emboly' (ecg2 p36, image-confirmed in transcript) kept in the item, teacher note and quiz option Q3, with '(כך מודפס)' marker, instead of the corrected 'pulmonary embolism'."
+    ],
+    "removed": [
+     "orthostatic-hypotension teacher note: 'מתחת 10 מ\"מ כספית = דיאסטולי' removed. The handwriting is marked [?] on the last word, and 'דיאסטולי' was an inference from the pair rather than readable text.",
+     "vasovagal-reaction: English gloss '(vagal stimulation)' removed from the item and from nameEn, since the slides print only Hebrew 'גירוי ואגלי' / 'גרוי ואגאלי'."
+    ],
+    "discrepancies": [
+     "cad6-coronary p40 vs handwriting on the same page: printed 'יעילות האספירין היא למשך 8 ימים' vs handwritten 'דרוש להפסיק לפני ניתוח, לפחות שבוע' (image confirms 'לפחות שבוע'). Kept with the 'שימי לב:' item in bleeding-hematoma.",
+     "hemodynamics-tests p16 (printed slide number 15 on the page; file name p016 used as the src key). The 'מתחת 10 מ\"מ = דיאסטולי' handwriting is a second source of uncertainty.",
+     "hemodynamics-tests p46: printed 'לא לכפל את הרגל' is a typo for 'לא לכופף' (p53 says 'להתכופף'). Kept the printed form in the item, with the correction in parentheses and the note.",
+     "Out of scope but noted: cad6-coronary p43 prints 'Lixiana (Rivaroxaban) Xarelto (Apixaban) Eliquis ו- (Edoxaban)', while the picture labels Lixiana as Edoxaban and Xarelto as Rivaroxaban. Not used in my entries.",
+     "Out of scope but noted: ecg2-atrial p36 prints '(אם קריש נוצר בלב ימני), אי ספיקת לב, מוות' without attributing it to PE. Not used in my pulmonary-embolism entry."
+    ],
+    "unclear_handwriting": [
+     "hemodynamics-tests p16: 'מתחת 10 מ\"מ כספית = דיאסטולי' (last word uncertain) - removed.",
+     "hemodynamics-tests p16: 'שינוי ... בשכיבה ובעמידה' (first word uncertain) - kept only as 'שינוי בלחץ הדם בשכיבה ובעמידה' with the uncertainty marked.",
+     "hemodynamics-tests p53: 'להיות מחובר [?]מוניטור 24-48 שעות' (ל/מ before מוניטור uncertain) - kept; meaning is clear from the printed 'חיבור למוניטור' and the image.",
+     "hemodynamics-tests p58: 'מטופלים קשים, הלם והיפוולמיה' (loose handwriting, mostly readable) - kept; the image shows the words.",
+     "cad6-coronary p45: 'שיש שהוכח' / 'שיש שחוזה' above the green box - not used.",
+     "cad6-coronary p44: 'סכנה = דימום' (readable in the image) - kept in the thrombolytic teacher note."
+    ],
+    "valid": true,
+    "doubts": [
+     "vasovagal-reaction nameEn 'Vasovagal reaction' is a translation, not printed English on any slide (the slides print only Hebrew: תגובה וזו-וגלית / גירוי ואגלי). Confirm acceptable or leave the English empty.",
+     "vasovagal-reaction causes src ecg2-atrial:p9-p10 and hypovolemia/shock causes src ecg2-atrial:p6-p7: the list pages (p10, p7) have no heading of their own. The bradycardia/tachycardia attribution relies on the preceding titled slide (p9 Sinus Bradycardia, p6 Sinus Tachycardia).",
+     "edema p55 'כאב במקום הכנסת הצנתר': scope ambiguous (applies to all symptoms or only bruising/pain). Kept as printed. The registry note reads it as insertion-site edema.",
+     "bleeding-hematoma thrombolytic contraindication: image p45 shows 'מוחלטת.' written next to the 'התוויות נגד:' header. Kept as '(בכתב יד ליד הכותרת: \"מוחלטת\")' and not applied to every item.",
+     "Thin entries as the slides allow: shock (only mentions), congenital-heart-defects (diagnostic tests only), palpitations and edema (mention-level).",
+     "Quiz distractors are sometimes excluded by slide lists rather than explicitly marked wrong. Examples: palpitations Q2 (EPS list excludes bradycardia/anemia/chest pain) and PE Q1 ('Hypotension ו-Bradycardia' is a real post-cath vasovagal sign on p53, but not on the right-cath complication list). Both acceptable but worth a glance.",
+     "Handwriting checked against transcripts for all cited pages. Slide images were opened only for cad6 p40, cad6 p45, hemodynamics p16 and hemodynamics p53, and they confirmed the 'לפחות שבוע', 'מוחלטת', 'מתחת 20 = סיסטולי', and 'להיות מחובר למוניטור 24-48 שעות' readings. The other handwriting-based notes were not image-checked."
+    ]
+   }
+  },
+  {
+   "owner": "tests-diag-1",
+   "file": "content-tests-diag-1.js",
+   "audit": {
+    "entities": 9,
+    "items_checked": 136,
+    "fixed": [
+     "ecg purpose item: 'בכאב חזה' changed to the slide's own context 'ב-NSTEMI/STEMI' (cad6 p25).",
+     "holter summary and definition: removed 'נייד' and 'שהמטופל נושא על גופו' (not on the slide text; only in image); equipment items marked as image-based (ecg2 p44).",
+     "chest-xray summary: 'בית החזה' changed to 'החזה'; 'בדיקת אספקת הדם' changed to the printed 'אספקת דם לריאות' (hemo p23).",
+     "chest-xray quiz Q3: 'לא נלמדים בקורס' / 'נלמדים רק בעל פה' distractors replaced with options that the slide clearly contradicts (hemo p23 red box).",
+     "cardiac-monitor teacher note (ecg3 p17): 'Cardioversion' replaced with the handwritten 'Cardivsion (כך בכתב היד)'; the transcriber's middle-word guesses removed.",
+     "cardiac-monitor teacher note (hemo p53): anchor corrected; the handwriting sits under the 'לאחר צנתור' bullet, not next to the 24-48 line (verified on image).",
+     "cardiac-monitor procedure: thrombolysis item trimmed to 'חיבור למוניטור'; the printed 'למנוע אומדן רציף של ל.ד.' is kept verbatim as a folded item (registry folded into cardiac-monitor) with a שימי לב note (cad6 p46).",
+     "cardiac-monitor procedure: ACS item rewritten to 'בטיפול מידי (המשך שקף טיפול ACS)' with src cad6 p32+p33, since p33 itself does not print 'ACS'; quiz Q3 question reworded to match ('מטופל שמדווח על כאב').",
+     "cardiac-monitor summary: 'ניטור רציף' (not on slide) removed.",
+     "fluoroscopy definition: 'בתוך הלב' removed (image shows catheter inside a vessel only); handwriting item shortened to the printed-word note (verified on image hemo p23).",
+     "TTE quiz Q2 distractors: 'דורשת צום של 6 שעות' and 'מחייבת הכנסת צינור לוושט' (not stated on slides) replaced by options the slide contradicts (איכות משופרת עם עצם/שריר; לא מאפשרת לראות גודל וצורה)."
+    ],
+    "removed": [
+     "ecg: none beyond what the editor already removed; no unsupported ecg statement found on re-check.",
+     "holter-monitor summary claim 'מכשיר נייד ... שהמטופל נושא על גופו' (outside the slide text).",
+     "cardiac-monitor summary claim 'ניטור רציף של הקצב' (not on slide).",
+     "fluoroscopy claim 'צנתר בתוך הלב' (image shows catheter in vessel only).",
+     "TTE quiz distractor 'דורשת צום של 6 שעות' (no slide support, not clearly wrong)."
+    ],
+    "discrepancies": [
+     "cad6-coronary p46: printed 'למנוע אומדן רציף של ל.ד.' (verb 'to prevent' conflicts with the nursing sense). Kept verbatim with a שימי לב note in cardiac-monitor; the cad6 owner should decide how to present it.",
+     "hemodynamics-tests p23 vs p23 image: the printed goal reads 'קבועת גודל ומיקום של לב' (typo); content uses the correct 'קביעת' without an annotation. Transcript of p23 contradicts itself on this word.",
+     "hemodynamics-tests p23 and ecg4-pacemakers-blocks p24: THORAX PA is printed on ecg4 p24, not hemo p23; the chest-xray definition cites both pages."
+    ],
+    "unclear_handwriting": [
+     "ecg3-ventricular p17: middle words of the three VT lines are unreadable (only Amiodarone / Cardivsion / Defibrillator used).",
+     "cad6-coronary p46: handwritten lines near 'למנוע אומדן רציף' and 'חיבור למוניטור' unreadable; not used.",
+     "hemodynamics-tests p24: handwritten 'להפסיק תרופות שיכולות להשפיע על תוצאות הבדיקה' legible on image; the 'כ-24 שעות' and 'מה יכולים להדגיש' lines not used.",
+     "ecg1-basics p7 'לד אוגמנטד' and ecg1-basics p31 'ז'130': not used.",
+     "hemodynamics-tests p23 handwriting 'צילום רנטגן שאנו תמונה מהירות' unreadable; not used."
+    ],
+    "valid": true,
+    "doubts": [
+     "hemo p53 handwriting '24-48 שעות' verified on the image: it sits under the 'לאחר צנתור' bullet. The cardiac-monitor quiz Q2 relies on this handwriting only; the course's own printed 24-48 appears in the same slide's 'לא לשכב על הגפה' bullet, so the teacher-note link is solid.",
+     "ecg3 p17: 'Cardivsion' is printed verbatim as handwriting; content keeps the spelling with a note rather than correcting it.",
+     "ecg2 p44 Holter: device details (4 electrodes, 5 cables, belt recorder) come from the image, not printed text; marked '(בתמונה)'.",
+     "chest-xray and ecg4 p24: the pacemaker generator reading is from the image (verified visually) and is consistent with the slide's 'THORAX PA' label.",
+     "Registry folded items targeting these 9 ids: adenosine, regadenoson, ICU ischemic changes, ICU arrhythmia monitoring, continuous BP estimation (thrombolysis) are all now covered or cited.",
+     "validate.sh prints VALID with 0 errors; 51 warnings are all related IDs owned by other files (expected). Forbidden strings check passed."
+    ]
+   }
+  },
+  {
+   "owner": "tests-diag-3",
+   "file": "content-tests-diag-3.js",
+   "audit": {
+    "entities": 9,
+    "items_checked": 150,
+    "fixed": [
+     "inr: nameHe/nameEn changed from 'INR (International Normalized Ratio)' to 'INR' (expansion is not on any slide)",
+     "potassium-level: teacher note now says the printed sentence sits under the K-level list on ecg5 p3 (wording only, src unchanged)",
+     "ck-mb: quiz explanation garbled 'Mu/BB/MB' rewritten to 'MB מתוך הרשימה MM / BB / MB' (hemodynamics p22)",
+     "bnp: quiz Q1 distractor '50 pg/mL' (not on any slide) replaced with '2–6 ס\"מ מים' (CVP, hemodynamics p58); explanation now cites p68, p69, p70, p58 for the other values",
+     "bnp: quiz Q3 explanation now states that the other options are not listed on p68",
+     "crp: summary wording changed to the slide's hedge: 'אם CRP גבוה – יש סיכוי מוגבר' (hemodynamics p69)",
+     "crp: quiz Q2 distractor 'עד 6 cmH2O' (unit not on slide) replaced with '2–6 ס\"מ מים' (CVP normal range, hemodynamics p58); explanation and src extended to p58, p68, p70",
+     "eps: complications item 'סיבוכים כמו בצנתור (מתואר בצנתור לב)' trimmed to 'סיבוכים כמו בצנתור' (the cardiac-catheter reference was an inference)",
+     "right-heart-catheterization: PE item reworded to 'PE (בשקף p47 מסומן \"בצנתור ימני\")' (wording only)"
+    ],
+    "removed": [
+     "potassium-level teacherNote 'כתב יד ליד K>10 mEq/L: \"אין כיווץ ואין הרפיה\"' (src ecg5-electrolytes:p2): the handwriting carries [?] for כיווץ vs כיוון, so the meaning is not unambiguous",
+     "bnp quiz distractor '50 pg/mL' (src hemodynamics-tests:p68): not on any slide",
+     "crp quiz distractor '6 cmH2O' (src hemodynamics-tests:p69): the unit and value are not on p69; the slide's CVP value is 2-6 ס\"מ מים on p58",
+     "eps complications suffix '(מתואר בצנתור לב)' (src hemodynamics-tests:p56): not stated on p56"
+    ],
+    "discrepancies": [
+     "ecg5-electrolytes p2 (handwritten 3.5–5.3) vs ecg5-electrolytes p3 (printed 3.5–4.5 mEq): both kept, with a שימי לב item in potassium-level",
+     "hemodynamics-tests p22 (box: 'מיוגלובין ו-CK לא היום כבר לא מומלצים לבדיקה') vs cad6-coronary p22 (Myoglobin and CK-MB listed as ACS biomarkers): both kept, with שימי לב items in laboratory-tests and ck-mb",
+     "hemodynamics-tests p22 (CRP < 1 mg/dl) vs hemodynamics-tests p69 (hs-CRP up to 3 mg/L): both kept, with a שימי לב item in crp",
+     "hemodynamics-tests p22 (BNP listed without a threshold) vs hemodynamics-tests p68 (above 100 pg/mL = HF): both kept, with a שימי לב item in bnp",
+     "ecg2-atrial p37 (printed INR ~3; handwritten 2-3 INR) vs ecg2-atrial p39 (printed INR between 2 and 3): both kept, with a שימי לב item in inr",
+     "hemodynamics-tests p47 (complications list, Stroke/MI marked 'בצנתור שמאלי', starburst 'יכול להיות ימני ושמאלי') vs hemodynamics-tests p48 (right-side complications): both kept, with a שימי לב item in right-heart-catheterization",
+     "hemodynamics-tests p47 line 'PE, גירוי ואגלי (בצנתור ימני)': the second part is legible but its meaning is unclear, so only 'PE' is listed, with a note"
+    ],
+    "unclear_handwriting": [
+     "ecg5-electrolytes p2: 'אין כיווץ ואין הרפיה' (כיווץ vs כיוון): removed from potassium-level",
+     "hemodynamics-tests p22: CK-MB handwriting under BB ('שריר / מוח') and under MB ('בסיסה'): not used; only the clear 'שריר' under MM is kept",
+     "ecg2-atrial p37: 'כדורים רגילים' and the marks under 'אנטיקואגולציה': not used; '2-3 INR' kept as clear",
+     "hemodynamics-tests p22: the CRP handwriting 'מופרש בכבד' and '= סיכון' and the BNP handwriting: not used",
+     "ecg5-electrolytes p2 and p3: the 8.0/9.0 and 2.8–1.7 strip wording was checked against the PNG images and kept"
+    ],
+    "valid": true,
+    "doubts": [
+     "inr: the registry's nameHe/nameEn carry the expansion 'International Normalized Ratio', which is not on any slide. The file now uses 'INR'. The registry entry should be updated to match, or the expansion should be explicitly allowed.",
+     "bnp quiz Q3 distractors 'Hypokalemia ו-Hyperkalemia', 'Pneumothorax בלבד', 'דלקת קרום המוח' are not on hemodynamics p68. The explanation now says so, but they are not strictly 'clearly wrong per the slides'. Replace them if the strict rule applies.",
+     "inr quiz Q3 distractor 'להפסיק כל טיפול' is not stated on ecg2 p39 either way. It is treated as clearly wrong because the slide offers a switch to Aspirin rather than stopping treatment.",
+     "ck-mb quiz Q2 and the CK-MB graph timings (peak about day 1, back to reference about day 4–6) are visual readings of the cad6 p22 graph. The file marks them 'בקירוב' and I checked the PNG, which supports them.",
+     "Strip keys (hyperk, hypok) are not set on tests entries, because the schema limits `ecg` to conditions.",
+     "Quiz answers and distractors checked for internal consistency; all cited pages were opened in the transcripts. Image checks: ecg5 p2, ecg5 p3, hemodynamics p22, hemodynamics p47, cad6 p22. The validator prints VALID with 0 errors; only cross-file related warnings (75) remain."
+    ]
+   }
+  },
+  {
+   "owner": "cond-atrial-2",
+   "file": "content-cond-atrial-2.js",
+   "audit": {
+    "entities": 8,
+    "items_checked": 130,
+    "fixed": [
+     "nsr teacherNote: removed the unsupported '(קצב סינוס)' gloss and placed the handwriting where it appears (top-right corner, ecg5-electrolytes:p9, verified on image).",
+     "nsr quiz q3 explain: the sentence about <60 brady and >100 tachy now cites ecg2-atrial:p6 and p9 as well (added src).",
+     "sinus-tachy notes: removed the 'בלבד' overstatement and the inference 'כלומר לא תמיד ברור לזיהוי'; the ecg3 p28 item now says the slide is about pulseless rhythms (slow PEA on the lower strip).",
+     "sinus-tachy and sinus-brady criteriaSrc: added ecg2-atrial:p16, the only page that prints the PR range with the unit 'שניות'.",
+     "sinus-brady teacherNote: removed the unsupported '(קצב)' gloss; the handwriting now reads 'הכל תקין', 'חוץ מ...', 'מתחת ל-60' (verified on image).",
+     "sinus-brady: added a notes section with a 'שימי לב:' item on the printed Theophylline line (ecg2-atrial:p11), which looks wrong as a bradycardia treatment and is not explained by the slide.",
+     "Glucagon/beta-blocker treatment line (sinus-brady and bradycardia): added ecg2-atrial:p10 as a source, since the printed 'חוסמי בתא' is read as 'חוסמי בטא' from p10.",
+     "bradycardia summary: 'מחייבים טיפול מיידי' softened to the slide wording 'נחשבים בדרך כלל למצבים הדורשים טיפול מיידי' (ecg2-atrial:p4).",
+     "bradycardia definition: removed the interpretive clause 'הצורה שבה הקצב האיטי מקורו ב-S.A Node' and kept the printed listing (ecg2-atrial:p5, p9).",
+     "bradycardia CT note: 'מומלץ' changed to the slide's 'חשוב' (hemodynamics-tests:p37).",
+     "bradycardia: added the same Theophylline 'שימי לב:' note to the notes section.",
+     "bradycardia teacherNote: removed the gloss '(צבע עור)' and placed the note as printed, above 'התערבות אחות' (ecg2-atrial:p4).",
+     "bradycardia quiz q3 explain: added ecg2-atrial:p10 as a source for the Amiodarone-as-cause claim."
+    ],
+    "removed": [
+     "No whole claims removed. Only glosses not in the slides were dropped: '(קצב סינוס)' in the nsr teacher note, '(קצב)' in the sinus-brady teacher note, and '(צבע עור)' in the bradycardia teacher note. The sinus-tachy 'כלומר לא תמיד ברור לזיהוי' inference was also removed."
+    ],
+    "discrepancies": [
+     "שימי לב (ecg3-ventricular:p28 vs ecg2-atrial:p6): 'Sinus tachycardia without a pulse' against rate-above-100-only definition. Kept in sinus-tachy notes with both pages.",
+     "ecg2-atrial:p11: Theophylline listed as bradycardia treatment 'for patients after heart transplant, inferior MI, spinal cord injury'. The slide does not explain the link. Kept as printed with 'שימי לב:' notes in sinus-brady and bradycardia.",
+     "Registry conflict (not in file): the registry dysrhythmia note says 'symptoms requiring immediate treatment' are folded into dysrhythmia, but the folded list puts them under bradycardia. The file follows the folded list (bradycardia).",
+     "Printed slide numbers vs PDF page numbers: ecg3-ventricular:p28 prints as slide 29, and hemodynamics-tests:p16 prints as slide 15. The content uses PDF page numbers ('שקף 28') for cross-references, which matches the src convention but may not match the printed numbers students see."
+    ],
+    "unclear_handwriting": [
+     "ecg2-atrial:p4: 'כחול/חיוור' is placed above 'התערבות אחות' (right side) and may refer to the shared nursing item for both brady and tachy. Kept in bradycardia notes only.",
+     "ecg2-atrial:p6: the first handwritten line 'הכל תקין חוץ מ...' is truncated in the photo. Only 'מעל 100' is quoted. Image check shows 'מעל 100' clearly.",
+     "ecg2-atrial:p9: the middle line ('קצב'/'מאתו') is unreadable and omitted. The third line 'מתחת ל-60' is clear on the image and kept.",
+     "ecg5-electrolytes:p9: 'סדיר, פחות – 100' is marked [?] in the transcript, but the image shows it clearly and the meaning is unambiguous. Kept as the rate criterion for NSR. The 'קצב סינוס' line above the strip is ambiguous and not used.",
+     "ecg2-atrial:p12: the handwritten 'תרופה' note is kept. Its meaning is unambiguous even though singular/plural is uncertain."
+    ],
+    "valid": true,
+    "doubts": [
+     "Spelling normalisations of printed typos are accepted: 'קטכולאמינים' (printed כטחולאמינים/כטכולאמינים), 'גירוי ואגאלי' (printed גרוי), 'Amiodarone' (printed amiodaron), and 'טעם מתכתי' (printed מתחתי, ecg hemodynamics-tests:p37). The reviewer may prefer the printed forms.",
+     "'חוסמי בטא' in the glucagon line depends on reading the printed 'חוסמי בתא' as a typo, supported by ecg2-atrial:p10.",
+     "POTS quiz q1 distractor 'לשתות בכמויות גדולות לפני עמידה' is not explicitly contradicted by the slide. It is a weak distractor, though the answer is clear.",
+     "Quiz answers: all checked. Distractors that name items listed on other slides (for example היפוטירואידיזם, קפאין, Amiodarone) are shown as brady or tachy items on the cited slides, so they are defensibly wrong for the question asked.",
+     "ecg.gen / ecg.real: nsr (NORM), sinus-tachy (STACH), sinus-brady (SBRAD), sinus-arrhythmia (SARRH) are described by the course for these conditions. Bradycardia, tachyarrhythmia, dysrhythmia and POTS have no gen/real, which is consistent with the course describing them only as groups."
+    ]
+   }
+  },
+  {
+   "owner": "meds-coronary-2",
+   "file": "content-meds-coronary-2.js",
+   "audit": {
+    "entities": 8,
+    "items_checked": 75,
+    "fixed": [
+     "statins summary: removed the outside-knowledge claim that statins are cholesterol-lowering drugs; now states only what the slides show (statins at ACS p34; cholesterol-lowering drugs without a drug name at p14/p19)",
+     "nitrates summary: 'כדוגמה המרכזית' replaced with 'שם התרופה היחיד מהקבוצה' (only nitroglycerin is named on the slides)",
+     "dipyridamole drugClass: removed the English gloss '(Pharmacological stress agent)' that does not appear on the slides; now 'אקו-סטרס תרופתי'",
+     "nitroglycerin indications (p45): '(קריטריון לטיפול טרומבוליטי)' interpretive gloss replaced by the box's wording ('בשקף טיפול טרומבוליטי, בתיבה \"מתחילים ש:\"')",
+     "Verified against slide images: cad6 p31 'שאלה למבחן' (legible, yellow box near Colchicine/Steroids/NSAIDs), cad6 p37 teacher notes 'פותח כלי דם וורידים', 'מינון גבוה יותר שם לעורקים', 'הרחבה של כלי דם' (all legible; kept)"
+    ],
+    "removed": [],
+    "discrepancies": [
+     "cad6 p19 vs hemodynamics p22 lipid norms (LDL, HDL, triglycerides): already flagged in a 'שימי לב' notes item in statins with both srcs; confirmed the values match the transcripts",
+     "cad6 p34 aspirin 600 mg (printed) vs cad6 p33 handwritten '300 מ\"ג' is outside this file's scope (aspirin owner); not touched"
+    ],
+    "unclear_handwriting": [
+     "cad6 p2 (skipped in nitroglycerin note, unchanged)",
+     "cad6 p23 'תרופה/תריפה' and 'שאונצת/שאינה' (not used)",
+     "cad6 p33 'ניטרטים/ניטריטים' handwriting (printed text says nitrates; not used as a separate fact)",
+     "cad6 p34 handwritten notes beside N and A (nursing/BP and aspirin wording unreadable; not used)",
+     "cad6 p36 'הניתנה למטופלים גם אם לא...' and 'ניתנים בכמות נמוכה' (not used)",
+     "cad6 p37 bottom-left and bottom-centre handwriting ('הלב ישאר ריק', 'התכווצות/התרחבות') not used; only the three legible notes are kept",
+     "cad6 p45 handwriting ('שיש שהוכח', '6 ש' – 20 ד'') not used",
+     "cad6 p47 handwriting ('לחץ דם נמוך לפני ניתן', '(הסולר)') not used"
+    ],
+    "valid": true,
+    "doubts": [
+     "Statins is still a folded target for 'Cholesterol-lowering drugs' (registry); the slides do not explicitly link those drugs to statins, so the file now keeps the two concepts separate in the summary. The curator should confirm that folding is intended.",
+     "Nitrates entity repeats the nitroglycerin mechanism and contraindication items; intentional per the editor's report, but it is duplicated text.",
+     "Nitroglycerin quiz Q3 ('איזו תרופה לא משלבים') relies on p38 (Viagra) as the only stated contraindication; the distractors (aspirin, oxygen, morphine) are part of the same ACS protocol on p34, so they are clearly not contraindicated per the slides.",
+     "Nitroglycerin nursing item 'לשים לב: פה לח, רוק לא בולעים...' keeps the printed instruction wording (impersonal infinitive), not a discrepancy note.",
+     "Validator prints VALID with 41 warnings, all 'related ID not found' for IDs that exist in the registry under the correct category and live in other owners' files (expected)."
+    ]
+   }
+  },
+  {
+   "owner": "meds-rhythm-2",
+   "file": "content-meds-rhythm-2.js",
+   "audit": {
+    "entities": 8,
+    "items_checked": 88,
+    "fixed": [
+     "warfarin summary: removed the implied 'המשך הטיפול' wording and now points to the treatment slide (ecg2-atrial p39)",
+     "warfarin quiz 2: question reworded to 'במשך כמה זמן ניתנת אנטיקואגולציה לפני ביצוע...' to match ecg2-atrial p37 (3 weeks of anticoagulation before the procedures)",
+     "DOAC teacher note: the 'לזכור בעל פה' note now says it is written above the table and that the DOAC row appears in the table (ecg3-ventricular p25); it no longer implies the note marks the row",
+     "DOAC cad6 p43 discrepancy note: rewritten to match the printed text ('Lixiana' placed before '(Rivaroxaban) Xarelto', '(Edoxaban)' after Eliquis) and the image labels (Edoxaban = LIXIANA, Rivaroxaban = XARELTO)",
+     "glucagon quiz explanation (ecg2-atrial p11): 'כטחולאמינים' changed to 'כטכולאמינים (כך מודפס)', the spelling printed on p11 (p7 prints 'כטחולאמינים')",
+     "theophylline quiz 2 question: 'לצד קטכולאמינים' changed to 'לצד כטחולאמינים (כך מודפס)' as printed on ecg2-atrial p7",
+     "sedatives nursing item (hemodynamics-tests p53): the 2-6 hours lying rule is kept separate from the 'עד שעוברת השפעת תרופות ההרגעה' clause, which the slide attaches to the 2-3 hour shortening",
+     "sedatives quiz 2: answer changed from 'כ-2–6 שעות, עד שעוברת...' to the slide's '2–6 שעות'; explanation now gives the shortening to 2–3 hours as a separate fact"
+    ],
+    "removed": [
+     "No claim was removed in this pass. The editor's earlier removals (INR 'highlighted aim', DOAC 'alternative to classic anticoagulants', DOAC 'after atrial fibrillation', 'קומדין' alias, duplicate INR item, inr/tee on DOAC) were checked and are not present in the file."
+    ],
+    "discrepancies": [
+     "שימי לב (warfarin, ecg2-atrial p37 vs p39): INR printed as '~3' on p37 and 'בין 2 ל-3' on p39; handwritten '2-3 INR' on p37. Kept with a notes item.",
+     "שימי לב (anticoagulants, ecg3-ventricular p33 vs ecg2-atrial p37): anticoagulation before cardioversion printed as 'שבועיים' on p33 and '3 שבועות' on p37. Kept with a notes item.",
+     "שימי לב (DOAC, cad6-coronary p43 vs ecg3-ventricular p25 and the p43 images): the Lixiana/Rivaroxaban/Edoxaban labels conflict on p43; p25 lists dabigatran, rivaroxaban, apixaban, or edoxaban without Lixiana. Kept with a notes item.",
+     "שימי לב (atropine, ecg2-atrial p7 vs p11): atropine is listed as a tachycardia cause on p7 and as a bradycardia treatment on p11; the slides do not explain the link. Kept with a notes item.",
+     "שימי לב (glucagon, ecg2-atrial p11 vs p10): 'חוסמי בתא' printed on p11 vs 'חוסמי בטא' on p10. Kept with a notes item.",
+     "שימי לב (theophylline, ecg2-atrial p7 vs p11): aminophylline as a tachycardia cause (p7) and theophylline as a treatment after heart transplant, inferior MI and spinal injury (p11), which the slide does not put in context. Kept with a notes item."
+    ],
+    "unclear_handwriting": [
+     "ecg2-atrial p37: 'יש לפסוק' (inside the orange box), the 'כדורים/כדירים רגילים' line, the bottom-left handwriting, and the small mark near אנטיקואגולציה; not used",
+     "ecg2-atrial p39: the handwriting next to item 5 (Propafenone line) and the handwriting above item 7; not used",
+     "ecg2-atrial p10: handwriting next to 'גרוי ואגאלי' and 'לחץ תוך גולגולתי'; not used",
+     "ecg2-atrial p26: the top-right handwriting ('אחרי גל ... השמטה' / 'אחרי אדנוזין'); not used",
+     "ecg3-ventricular p20: purple dot under 'IV Magnesium' (a marking, not text); not used",
+     "cad6-coronary p43: the three handwritten lines under the image ('למטופלים שניתן לבלוע...') and 'הלקחן רק Xa'; not used",
+     "cad6-coronary p34: handwriting on the ACS slide, including 'נוגדי שומן' and the TPA lines; not used",
+     "hemodynamics-tests p53: handwriting 'להיות מחובר [ל/מ]מוניטור 24-48 שעות'; the 'ל/מ' letter is read from context as 'למוניטור' and used in the sedatives teacher note"
+    ],
+    "valid": true,
+    "doubts": [
+     "Sedatives teacher note relies on the context reading of the unclear 'ל/מ' letter on hemodynamics-tests p53. The note is about post-catheterization monitoring, not the drug itself, so its relevance to the sedatives entity is weak.",
+     "Sedatives nursing item quotes the slide's 'יד או שימוש בסוגרים' as 'שימוש בסוגרים' (the 'יד' fragment is dropped). Worth confirming with the slide image.",
+     "Atropine indication adds the English gloss '(IV atropine)' next to 'אטרופין לוריד' on ecg2-atrial p11. The slide does not print 'IV atropine'. The gloss is left in place; remove it if the strict rule is to keep only printed English.",
+     "Anticoagulants 'side-effects' section labels the bleeding teaching item (ecg2-atrial p39) as a side effect. The slide only says to teach patients to report bleeding, so the section kind is an interpretation. It is kept, not changed.",
+     "Magnesium related treatments link 'temporary-pacemaker', and glucagon links 'temporary-pacemaker' and 'permanent-pacemaker'. The slides say only 'קוצב' / 'קוצב לב' without a type. These are navigation links only, not claims, and were left in place.",
+     "Warfarin quiz 4 and anticoagulants quiz 3 use Amiodarone/Sotalol as distractors. Both appear on ecg2-atrial p39 in another treatment list, so they are not wholly unrelated to the slide, though they are not replacement or starting therapies.",
+     "Validator prints VALID. The 57 WARN lines are all related-ID links that live in other owners' files; all related IDs in this file exist in registry.json."
+    ]
+   }
+  },
+  {
+   "owner": "tests-hemo-1",
+   "file": "content-tests-hemo-1.js",
+   "audit": {
+    "entities": 8,
+    "items_checked": 105,
+    "fixed": [
+     "heart-valves: the Semilunar = Pulmonic/Aortic item now cites hemodynamics-tests p5, p6 and p8 (p8 gives the handwritten 'Semilunar – מסתמים בין חדרים-עורקים'). The p5 diagram labels support the pairing.",
+     "atrial-kick summary reworded to the slide wording: 'פוש כוח' at the end of atrial contraction and ventricular filling, at the end of ventricular diastole. Replaces 'הכיווץ של העליות... שדוחף' and 'מהווה' with 'כולל'.",
+     "normal-chamber-pressures summary: removed 'תקינים' (p5 has no normal/title label) and added 'ללא כותרת'.",
+     "normal-chamber-pressures notes 'שימי לב': 'מסומנים Pulmonary veins כמחוברים ל-Left atrium' changed to 'מופיעים בתרשים Pulmonary veins לצד Left atrium' (p5 shows the labels, not a stated connection).",
+     "vital-signs definition section renamed from 'מה כולל האומדן הסיעודי' to 'מה כולל האומדן', and the summary's matching phrase changed. The p8 list sits under the 'אבחון / אנמנזה מדויקת' heading, not a nursing heading."
+    ],
+    "removed": [],
+    "discrepancies": [
+     "blood-pressure-measurement, 'שימי לב' (cad6 p17): 140-90 appears under both 'High BP stage 1 less' and 'High BP stage 2 more'. Kept as printed. Verified against the slide.",
+     "oxygen-supply-demand, 'שימי לב' (cad6 p5): printed '50% חסימה....' vs handwritten 'חסימה מלאה וכמעט מלאה'. Verified on the transcript; kept, though the entity topic is supply/demand rather than occlusion.",
+     "normal-chamber-pressures, 'שימי לב' (hemodynamics p4 vs p5): handwritten 'Pulmonary artery' as the arterial source of the left heart, while p5 shows Pulmonary veins at Left atrium. Kept as a discrepancy note with both pages."
+    ],
+    "unclear_handwriting": [
+     "hemodynamics-tests p4: 'משלחים את הדם' continuation, MAP handwriting beyond 'הספקת דם', and the note under 60-70 (not used)",
+     "hemodynamics-tests p7: bottom blue panel (not used; the used statement comes from the clear first lines)",
+     "hemodynamics-tests p13: whole grey Preload/Afterload handwriting box (not used; only printed Preload/Afterload definitions used)",
+     "hemodynamics-tests p9: 'בזמן הכנסת אוויר' handwriting (not used)",
+     "cad6-coronary p47: 'רק אם יש צורך (מתחת ל-90)' handwriting (not used; printed 'חמצן 2 l/min' used)",
+     "cad6-coronary p17: printed speech bubble 'ממה מושפע לחץ דם?' has no answer on the slide (not used)",
+     "hemodynamics-tests p8: handwritten 'לחץ בעורקים' is marked [?] by the transcriber but is unambiguous from the printed question. Used in heart-valves quiz 2 and cardiac-cycle notes."
+    ],
+    "valid": true,
+    "doubts": [
+     "Section kinds not in the schema's tests list are kept: mechanism, types, diagnosis, treatment, nursing, nursing-during. The renderer's KIND_ICON supports them and each is unique per entity, but a strict schema pass would rename them. The validator does not check kinds against the list.",
+     "heart-valves: the AV grouping (Tricuspid, Mitral) and the Semilunar grouping (Pulmonic, Aortic) are not stated in words on any single slide. They rest on the p5 diagram labels, p7 ('AV = מסתמים בין העליות לחדרים') and p8 ('Semilunar – מסתמים בין חדרים–עורקים'). Heart-valves quiz 3 depends on this reading.",
+     "blood-pressure-measurement: 'Hypertensive crisis – higher than 180/120' keeps the normalised spelling. The slide prints 'higher then'.",
+     "Related IDs owned by other files (e.g. preload, afterload, ischemia, nitrates, cardioversion) are still warnings, as expected. The validator printed VALID with 39 such warnings."
+    ]
+   }
+  },
+  {
+   "owner": "treat-rhythm-1",
+   "file": "content-treat-rhythm-1.js",
+   "audit": {
+    "entities": 8,
+    "items_checked": 150,
+    "fixed": [
+     "vagal-maneuvers: removed the added gloss '(עצירת נשימה)' after 'לאצור נשימה' (ecg2 p23 has no such gloss).",
+     "ablation notes: the INR discrepancy note now refers to 'the Cardioversion/Ablation treatment slide' and 'the next treatment slide' instead of printed-looking slide numbers 37/39 (printed numbers are 38/40).",
+     "maze indications: replaced the unsupported 'בהפרעות קצב חדריות' with the slide's own heading 'טיפולים נוספים' (ecg3 p37-p38).",
+     "maze notes: the contradiction note now names the two slides by topic, not by number, and cites both pages.",
+     "icd notes: battery line now shows the printed 'סלולה' with 'ייתכן סוללה' (ecg4 p29 prints 'סלולה', [?] reads 'סוללה').",
+     "permanent-pacemaker indications: 'ברדיקרדיה עם סימפטומים' (not in the slide) replaced by the slide's own heading 'סימפטומים הדורשים טיפול' (ecg2 p11).",
+     "permanent-pacemaker quiz explanation: quotes the printed 'סלולה טובה לכ-10 שנים' instead of 'סוללה'.",
+     "cardioversion nursing-before: removed the English glosses '(Suction)' and '(crash cart)' that are not on the slide (ecg3 p33 prints סקשן, עגלת החייאה).",
+     "cardioversion: removed the teacher note on ecg2 p24 ('נדרש תיאום מתאים'), which rests on handwriting marked [?] as uncertain.",
+     "cardioversion notes: slide numbers 33/37/39 in the Hebrew text replaced by slide topics; both pages still cited.",
+     "defibrillation summary: 'בטיפול מיידי בכאב חזה' replaced by 'בטיפול המידי הכולל בשקף מחלות כליליות, לפי הערכה המודינמית' (cad6 p33 does not say 'כאב חזה' in that line).",
+     "defibrillation definition: removed the interpretation 'ככל הנראה: כשאין דופק' for the printed typo 'דופק לא נמוש'; the note now says the slide does not explain the wording.",
+     "defibrillation indications: removed 'לאחר דיווח על כאב' (not in the cad6 p33 bullet); kept the slide wording 'טיפול מידי כולל' with 'מידי' as printed.",
+     "defibrillation teacher notes: removed the ecg2 p24 note '1 – Cardioversion / 2 – דפיברילציה', because the word 'דפיברילציה' is marked [?] in the transcript."
+    ],
+    "removed": [
+     "defibrillation teacher note on ecg2 p24 ('1 – Cardioversion / 2 – דפיברילציה'): the transcript marks the reading as uncertain.",
+     "cardioversion teacher note on ecg2 p24 ('נדרש תיאום מתאים'): the handwriting is marked uncertain; the meaning is not clear enough to keep."
+    ],
+    "discrepancies": [
+     "ecg2-atrial p37 (printed 38) vs p39 (printed 40): INR ~3 with handwriting '2-3 INR' vs Coumadin INR between 2 and 3. Kept as a 'שימי לב' note in ablation and cardioversion.",
+     "ecg3-ventricular p33 (48 h -> anticoagulation for 2 weeks) vs ecg2-atrial p37 (Warfarin for 3 weeks before the procedures). Kept as a 'שימי לב' note in cardioversion.",
+     "ecg3-ventricular p37 (Maze: fibrotic tissue from atrial incisions) vs ecg2-atrial p39 (Maze: 'טפרים' placed in the heart). Kept as a 'שימי לב' note in maze.",
+     "ecg4-pacemakers-blocks p29: printed 'סלולה' with handwritten/uncertain 'סוללה'. Kept as printed in the ICD and pacemaker notes, with 'ייתכן סוללה'.",
+     "ecg4-pacemakers-blocks p21 vs p29: pacemaker battle life ~10 years vs ICD ~9 years. Both kept, each on its own device."
+    ],
+    "unclear_handwriting": [
+     "ecg2-atrial p24 (both handwritten notes on Cardioversion/defibrillation numbering): removed.",
+     "ecg2-atrial p37 (handwriting under the INR line, '2-3 INR' and 'כדורים/כדירים רגילים'): '2-3 INR' is kept in the cardioversion note; the second part is left out.",
+     "ecg2-atrial p23, p8, p10 and ecg2-atrial p39 (handwriting marked [?]): not used.",
+     "ecg3-ventricular p17 (handwriting with '[?]' in the middle words): only the legible words 'VT במוניטור', 'Cardivsion'/'Cardioversion' and 'Defibrillator' are kept, marked as partial.",
+     "ecg3-ventricular p16 and p18: handwriting marked [?] ('אולטופי', 'דפיבריליטור'): not used.",
+     "ecg4-pacemakers-blocks p18, p21, p31, p37 (handwriting marked [?]): not used except the legible phrase 'אם יש המטומה לפנות' (partial), 'מניעת הרמה בדברים כבדים' and 'פעם בחצי שנה' (legible)."
+    ],
+    "valid": true,
+    "doubts": [
+     "ecg2-atrial p23: 'Adenosine (100% יעילות)' is kept as printed. It may be an overstatement, but the slide says it; flagged, not changed.",
+     "ecg2-atrial p37: 'על ידי גלי קול' is kept as printed (possible typo), with a note.",
+     "ecg3-ventricular p34: the printed wording 'דופק לא נמוש' and the metric '1 דק' – 90%; 12 דק' – 2-5%' are kept as printed, with a note that the slide does not define them.",
+     "Cardioversion quiz distractor 'Dysrhythmia של פחות מ-48 שעות' is not explicitly ruled out by the slide. It is listed as a distractor, but the slide does not clearly mark it as wrong. Consider replacing.",
+     "Permanent pacemaker quiz distractor 'כ-9 שנים' is the ICD battery figure from ecg4 p29. It is not explicitly wrong for the pacemaker, so it may be ambiguous.",
+     "Permanent pacemaker 'types' includes the 'VVI' code from ecg4 p18, which is the temporary pacemaker (PACE 101). It is labelled as such, but it sits under the permanent-pacemaker section. A cross-reference to temporary-pacemaker would be cleaner.",
+     "Ablation and Maze teacher notes and the Maze procedure claim 'בחלק מהמקרים מחייב שימוש בקוצב קבוע' are supported. The Maze 'נוצרת רקמה פיברוטית' claim is a single-slide statement.",
+     "The quiz on the ECG strip (ecg2 p37 Ablation Q1 distractor 'מתן Digoxin 48 שעות לפני') is a stated slide rule for cardioversion, not ablation. It is marked wrong for ablation, which is a reasonable inference, but it is an inference.",
+     "Registry folded items for this scope are covered: myocardial perforation, oxygen 100%, suction/crash cart, sinus-rhythm goal, TEE/left atrial clot, wearable vest, VVI code, vagal as a bradycardia cause, and the implantation procedure."
+    ]
+   }
+  },
+  {
+   "owner": "treat-rhythm-3",
+   "file": "content-treat-rhythm-3.js",
+   "audit": {
+    "entities": 8,
+    "items_checked": 105,
+    "fixed": [
+     "cpr: PEA item and explanation now use the slide wording (\"כל צורות אק\"ג\", \"אין דופק\"); the defibrillation section is retitled \"דפיברילציה (Defibrillation)\" (the old title \"במהלך ההחייאה\" is not on ecg3 p34); \"בין המכות מזריקים\" matches the slide.",
+     "cpr: removed the meta parentheticals \"(כפי שמודפס בשקף, ללא הסבר נוסף)\" and \"(כפי שמודפס)\"; added a notes item saying the slide does not explain the 90% / 2–5% figures.",
+     "cpr: the p34 typo note no longer guesses the intended word (\"ככל הנראה כתיב של לא נמצא\"); it keeps the printed text and says the slide does not give the condition.",
+     "ventricular-pacing: removed the teacher note \"SPIKE = סימן שהקוצב הופעל\" (ecg4 p33), because the handwriting has [?] alternatives (הופעל / הופיע / סומן).",
+     "ventricular-pacing: the p38/p39 note now flags that the word between \"spike\" and \"= QRS\" on p39 is unclear.",
+     "fluid-intake: the bradycardia lines are cited to ecg2 p9-p11 and labelled as the Sinus Bradycardia slides; the summary and quiz follow the same wording.",
+     "treat-underlying-cause: the summary no longer generalises \"בהפרעות קצב\"; it states only what p19 shows (\"בסיבה!!!\" first; handwriting \"קודם כל\").",
+     "treat-underlying-cause: the Sinus Tachycardia line is cited to ecg2 p6-p8 (p8 has no title; p6 is the Sinus Tachycardia header); the Sinus Bradycardia lines are cited to p9-p11.",
+     "treat-underlying-cause: the teacher note now says the handwriting is \"ליד הכותרת\" (beside the title), not \"מעליה\" (above it), as p19 shows.",
+     "electrolyte-correction quiz: replaced the distractor \"היפרקלמיה\" with \"אטרופין\". The slide's general \"הפרעה במאזן אלקטרוליטים\" could make hyperkalaemia a defensible answer; atropine is not on the PVC-cause list (ecg3 p4). Explanation updated.",
+     "icu-care-after-vf: \"אומדן מערכת העצבים (הערכה נוירולוגית)\" is now \"אומדן מע' עצבים\" as printed; the outside gloss is removed."
+    ],
+    "removed": [
+     "cpr notes: guessed correction of \"נמוש\" to \"לא נמצא\" (not supported by the slide).",
+     "ventricular-pacing teacher note \"SPIKE = סימן שהקוצב הופעל\" (ecg4 p33): the handwriting is uncertain ([?] alternatives).",
+     "icu-care-after-vf: outside gloss \"(הערכה נוירולוגית)\".",
+     "Meta parentheticals \"(כפי שמודפס בשקף, ללא הסבר נוסף)\" and \"(כפי שמודפס)\" in cpr defibrillation items.",
+     "electrolyte-correction quiz distractor \"היפרקלמיה\" (replaced by \"אטרופין\"; it could be defensible under the slide's general wording)."
+    ],
+    "discrepancies": [
+     "ecg3-ventricular:p34 \"במקרים שדופק לא נמוש\" is a printed typo. Kept as printed with a שימי לב note; the condition is not explained on the slide.",
+     "ecg2-atrial:p19 prints \"נאלם\" where \"נעלם\" is meant. The content uses \"נעלם\" with a שימי לב note citing p19 (single page; typo, not a slide-to-slide conflict).",
+     "ecg4-pacemakers-blocks:p38 vs p39: p39 handwriting writes \"spike\" and \"= QRS\", while p38 shows the spike before the QRS and no equals sign. Kept with a שימי לב note citing both pages.",
+     "ecg2-atrial:p11 prints \"Theophylline ... אחרי השתלת לב\", which may be a bradycardia misplacement. Not used in these entries; flagged for the bradycardia owner."
+    ],
+    "unclear_handwriting": [
+     "ecg3-ventricular:p24: \"[?: החזרת / הזנת] תהליכים מטבוליים\" (omitted).",
+     "ecg3-ventricular:p26 and p28: handwriting lines (omitted; only the legible \"מנסים להפעיל את הלב\" and \"עיסוי ודפיבריליציה\" are used).",
+     "ecg4-pacemakers-blocks:p33: red handwriting mostly unclear (omitted); \"P = עליות\" kept as unambiguous from context.",
+     "ecg4-pacemakers-blocks:p39: the word between \"spike\" and \"= QRS\" is unclear (omitted; flagged in note).",
+     "ecg2-atrial:p19: \"למשך פרק [?]\" (omitted)."
+    ],
+    "valid": true,
+    "doubts": [
+     "fluid-intake nameHe is \"נוזלים\", but the registry name is \"נוזלים (IV ודרך הפה)\". No IV fluid appears on the cited slides (p8, p11), so the shorter name was kept.",
+     "treat-underlying-cause and fluid-intake: the Sinus Tachycardia and Sinus Bradycardia labels rest on the deck sequence (p6/p9 headers), not on the cited page itself. The label is now in the text with a p6-p8 or p9-p11 range, so the basis is visible.",
+     "icu-care-after-vf: the abbreviation \"ס.ח.\" is expanded to \"סימנים חיוניים\" (a standard reading), and \"ת.קרישה\" is kept as printed. Judge whether the expansion is acceptable.",
+     "electrolyte-correction is thin: ecg5 has no treatment text, and the entry rests on ecg3 p4 and p12 only.",
+     "The atrial and ventricular diagram claims (tip in right atrium / right ventricle) were checked against the p26 image: the tips sit in the right-side chambers. The image does not label the chambers, so the claim is a visual reading.",
+     "The atrial teacher note \"P = עליות\" (p33) is marked [?] in the transcript. It was kept because the meaning is unambiguous from the ECG context.",
+     "Quiz distractors that depend on slide-grouping rather than explicit denial (e.g. caffeine and digoxin as not electrolyte disorders, cpr/icu distractors) are defensible but rely on the slide's own list structure."
+    ]
+   }
+  },
+  {
+   "owner": "meds-rhythm-3",
+   "file": "content-meds-rhythm-3.js",
+   "audit": {
+    "entities": 7,
+    "items_checked": 126,
+    "fixed": [
+     "digoxin nursing: removed handwritten 'לבדוק אם מקבל דיגוקסין?' (transcript flags 'לבדוק' vs 'להביא' as ambiguous)",
+     "digoxin side-effects: moved the 'קבלת Morphine או Digoxin' line (ecg2-atrial:p12) out of side-effects into notes, with the unclear relation stated",
+     "beta-blockers mechanism: removed the Beta1/Beta2 handwritten item (hemodynamics-tests:p12); transcript marks most of that box as uncertain",
+     "beta-blockers: moved the Glucagon item (ecg2-atrial:p11) from side-effects to indications (it is a treatment, not a side-effect)",
+     "beta-blockers: rewrote the alpha-blocker item and the CT item (hemodynamics-tests:p37) to match slide wording; CT line now sits under the printed 'חשוב: רגישות' heading",
+     "CCB quiz 'Adenosine + ?' question: replaced the Cardioversion distractor (slide allows cardioversion if no response, so it is not clearly wrong) with Amiodarone; explanation of the Class IV quiz reworded to 'not listed in the מצבים column' (VF/VT/Asystole/Torsade are not linked to Class IV on p25)",
+     "catecholamines: normalised the printed-spelling bracket '(כך מודפס)' out of the indication item and quiz explanations; the spelling discrepancy stays in notes (ecg2-atrial:p7 vs p11)",
+     "catecholamines quiz 2 explanation: removed the claim that beta-blockers/CCB/amiodarone are 'not in the treatment list' in a way the slide contradicts (p11 mentions beta-blocker patients under Glucagon); now states they are not treatments on that slide and appear as bradycardia-suppressing drugs on p10",
+     "catecholamines quiz 1: explanation now names the context (Sinus Tachycardia slide, ecg2-atrial:p6-p7)"
+    ],
+    "removed": [
+     "digoxin nursing item 'לבדוק אם מקבל דיגוקסין?' (src ecg5-electrolytes:p5) - ambiguous handwriting",
+     "beta-blockers mechanism item 'קולטן Beta1 – הלב; קולטן Beta2 – הריאות' (src hemodynamics-tests:p12) - handwritten lines flagged uncertain",
+     "CCB quiz distractor 'Cardioversion' (not clearly wrong per ecg2-atrial:p23)"
+    ],
+    "discrepancies": [
+     "ecg2-atrial:p23 says not to give Digoxin in the attack (starts late) vs ecg2-atrial:p31 listing Digoxin as flutter treatment; kept both with a שימי לב note in digoxin notes",
+     "ecg2-atrial:p7 prints 'כטחולאמינים' vs ecg2-atrial:p11 'כטכולאמינים' (vs intended 'קטכולאמינים'); kept in catecholamines notes",
+     "ecg3-ventricular:p25 / ecg2-atrial:p11 / hemodynamics-tests:p26 print 'חוסמי קולטני בתא' / 'חוסמי בתא' for 'חוסמי בטא'; kept in beta-blockers notes",
+     "cad6-coronary:p39 'במתן IV חשוב לעקוב אחרי ...?' has no continuation on the slide; kept in notes",
+     "Cross-owner (not edited here): ecg3-ventricular:p33 anticoagulation 'שבועיים' vs ecg2-atrial:p37 'במשך 3 שבועות' with 'INR ~3' and handwritten '2-3 INR'; ecg2-atrial:p40 'INR בין 2 ל-3'"
+    ],
+    "unclear_handwriting": [
+     "ecg5-electrolytes:p5 'זמין' (last word of 'יהיה ... בדם' flagged [?] as זמין/זמנה) - kept as the meaning is clear from context, but the transcript flags it; ecg5-electrolytes:p5 'בהיפוקלמיה' (flagged as possibly two words) - kept, meaning unambiguous",
+     "ecg5-electrolytes:p5 'לבדוק' vs 'להביא' (line under the left ECG) - removed",
+     "hemodynamics-tests:p12 'Beta1 לפי בית לב', 'Beta2 ריאות' and the grey box lines (β1/β2 effects, 'בטא בלוקרים', 'פירוקסין' vs 'ביזוקסין') - Beta1/Beta2 item removed; the negative-chronotrope 'מוריד ... בטא-בלוקרס' line kept with drug name omitted",
+     "hemodynamics-tests:p12 'אוברנלין/אדרנלין' flagged - kept as 'אדרנלין' (unambiguous, grey box also says אנדרנלין)",
+     "ecg2-atrial:p11 'חוסמי בתא' in the Glucagon line - read as 'חוסמי בטא' (noted in notes)"
+    ],
+    "valid": true,
+    "doubts": [
+     "Catecholamines entity has drugClass 'קטכולאמינים' repeating the name (registry says 'Catecholamine class'); left as is because the slides name the class only. Isoproterenol and epinephrine have no drugClass (not stated on slides).",
+     "Catecholamines 'side-effects' section is titled 'כגורם לטכיקרדיה' (causes list on the Sinus Tachycardia slide ecg2-atrial:p6-p7), which is a cause-of-tachycardia list rather than a drug side-effect; kept with the section title as the slide frames it.",
+     "'ת.ל.' is expanded as 'תופעות לוואי' in digoxin and beta-blocker items and in one quiz explanation; the expansion is taken from how the same abbreviation is used with the side-effect list on cad6-coronary:p39 and cad6-coronary:p29.",
+     "Digoxin notes item: the p23 vs p31 contradiction is stated with both citations; the final sentence 'השקפים אינם מסבירים את ההבדל' is an assessment kept from the original draft.",
+     "Vasopressin summary says 'מופיעות ... בטיפול החייאתי' - the slides show CPR context on Asystole and defibrillation; the word 'החייאתי' is a light paraphrase.",
+     "Epinephrine quiz explanation keeps the printed definition 'Chronotropic = שינוי מהירות התכווצות הלב' (hemodynamics-tests:p12) - supported by the slide, not outside knowledge.",
+     "Related IDs in all 7 entries that point to other owners' files still show as warnings (96 warnings, all 'not found (as ...)'); no related ID was removed by this audit except the earlier 'verapamil' link noted by the editor."
+    ]
+   }
+  },
+  {
+   "owner": "tests-hemo-3",
+   "file": "content-tests-hemo-3.js",
+   "audit": {
+    "entities": 7,
+    "items_checked": 95,
+    "fixed": [
+     "cardiac-output findings (p17): aging item now reads 'פגיעה בסגירת המסתמים' and states the CO decrease separately (was 'ירידה בסגירת המסתמים').",
+     "cardiac-output quiz 3: replaced distractors 'שבר פליטה מעל 55%' and 'ירידה ב-CVP' (not clearly wrong per slides; 55 is inside the printed normal range) with two SV statements that p4 contradicts.",
+     "stroke-volume findings: removed the AF 'אין סינכרוניזציה' item from the SV section because it is not a statement about SV.",
+     "ejection-fraction summary: 'נשענת על ה-EF בחירת הטיפול' rephrased to 'השקף מציין טיפול שונה לפי ערך ה-EF' (p18).",
+     "ejection-fraction notes section title: removed '(VT)' because the p30 ICD indication is not VT-specific.",
+     "ejection-fraction teacher note (p14): corrected placement to 'מתחת ל-Stroke Volume ומעל ל-EF' (image confirms).",
+     "ejection-fraction quiz 3: removed distractors 'Ablation' and 'Cardioversion' (not clearly wrong per slides); now 3 options with answer Amiodarone (Procor).",
+     "pulse-pressure findings: added hemodynamics-tests:p58 to the src of the Hypovolemia and Shock Hebrew glosses (verified on image)."
+    ],
+    "removed": [
+     "ejection-fraction quiz distractor 'Ablation' (not clearly wrong per p18)",
+     "ejection-fraction quiz distractor 'Cardioversion' (not on the EF slides)",
+     "stroke-volume findings item 'אין סינכרוניזציה' (not an SV statement)",
+     "cardiac-output quiz distractors 'שבר פליטה מעל 55%' and 'ירידה בלחץ הוורידי המרכזי (CVP)' (not clearly wrong per slides)"
+    ],
+    "discrepancies": [
+     "hemodynamics-tests:p16 prints slide number 15 on the image but is PDF page 16; src uses PDF numbering per schema. Same gap on ecg3-ventricular:p29 (prints 30) and ecg2-atrial:p35 (prints 36).",
+     "ecg3-ventricular:p18 (ICD for EF 'מתחת ל-35%') vs ecg4-pacemakers-blocks:p30 ('35% או פחות'): both kept with the existing 'שימי לב:' note in ejection-fraction.",
+     "hemodynamics-tests:p16 ANP handwriting vs printed 'הפרשת חומרים (NP)': kept with the existing 'שימי לב:' note in baroreceptor-reflex."
+    ],
+    "unclear_handwriting": [
+     "hemodynamics-tests:p14: word between 55-65% and 'כשר תקין' unclear; only the numbers and 'normal' meaning used.",
+     "hemodynamics-tests:p15: top handwriting line unclear, not used; 'שיעור הדם = Ejection fraction' is legible and used.",
+     "hemodynamics-tests:p16: arrow text and 'אחר דם צהוב' not used; 'ANP', '20 mmHg = סיסטולי' and '10 mmHg = דיאסטולי' verified on image.",
+     "hemodynamics-tests:p58: 'מטופלים קשים, הלם והיפוולמיה' verified on image and used; bottom handwriting not used."
+    ],
+    "valid": true,
+    "doubts": [
+     "Registry cites ecg4-pacemakers-blocks:p29 for cardiac-output, but that is the ICD slide; not cited. Registry cites hemodynamics-tests:p48 for hemodynamic-monitoring, but p48 is the right-heart catheter slide; not cited.",
+     "Complication 'זיהום (72-96 שעות)' is printed ambiguously; kept as printed. The hemodynamic-monitoring quiz asking for its range depends on that wording.",
+     "Some distractors are not stated on any slide: SV quiz 2 and hemodynamic-monitoring quiz 2 ('Hyperthermia', 'Hypokalemia', 'Dyspnea'). Kept, but strictly they are not 'clearly wrong per slides'.",
+     "Teacher notes about p58 handwriting are duplicated in hemodynamic-monitoring and cvp; kept since each entity is standalone."
+    ]
+   }
+  },
+  {
+   "owner": "meds-coronary-3",
+   "file": "content-meds-coronary-3.js",
+   "audit": {
+    "entities": 6,
+    "items_checked": 122,
+    "fixed": [
+     "radioisotopes: MPI item wording changed to the printed 'תפקוד לבבי' (hemodynamics-tests p34).",
+     "radioisotopes: PET nursing item 'שיעור ההקרנה' changed to the printed 'גובה ההקרנה' (hemodynamics-tests p39).",
+     "iodinated-contrast: 'רגישות (ליוד)' changed to 'רגישות' as printed on p37; the added 'ליוד' is not on that slide.",
+     "thrombolytics: the uncertain '(IV)' removed from the 'מתן דרך וריד' item (p44 says only 'מתן דרך וריד', handwritten); 'פועלת: מפרקת קריש' marked as handwriting.",
+     "thrombolytics: nursing note on p46 reworded to say the printed wording 'למנוע אומדן רציף של ל.ד.' is unclear and is given as printed; the instruction to 'check the source' removed.",
+     "thrombolytics quiz Q1: pulmonary-edema src corrected from cad6-coronary:p47 (ACS nursing page) to hemodynamics-tests:p47 (catheterization complications); explanation tags the module for p47 and p50.",
+     "dobutamine: the 'עלייה של דופק' handwriting on p25 is attributed to the printed pair 'דובוטמין / אדנוזין' with a partial-reading flag, in summary, mechanism item and teacher note (image checked: the line names both agents).",
+     "dobutamine quiz Q2 rested only on the uncertain p25 handwriting; replaced with a printed-slide question on the p25 stress-test monitoring (אק\"ג, ל.ד., חום של העור ומראה המטופל)."
+    ],
+    "removed": [
+     "Thrombolytic '(IV)' label on the 'מתן דרך וריד' handwriting (not written on p44).",
+     "Dobutamine-only claim 'לפי כתב היד: עלייה של דופק' as a dobutamine fact, and the quiz built on it; the handwritten line pairs dobutamine with adenosine."
+    ],
+    "discrepancies": [
+     "p33 lists CT and MRA as Radionuclide Imaging types, while p36 (CT) and p41 (MRA) present them as separate methods. Kept with a 'שימי לב' note citing all three pages (radioisotopes).",
+     "p37 prints 'ירידה בדופק' during contrast injection; p51 prints that contrast 'יכול לגרום לעליית דופק, אך רק לדקה-שתיים'. Both kept, with a 'שימי לב' note citing both (iodinated-contrast).",
+     "p37 carries 'חשוב' emphasis on the iodine-sensitivity preparation and on the infusion-effects teaching. Kept as a 'שימי לב' exam-hint note (iodinated-contrast and antihistamines).",
+     "cad6 p31 has a yellow 'שאלה למבחן' note beside Colchicine/Steroids/NSAIDs in Dressler syndrome. Kept as a 'שימי לב' exam-hint note (corticosteroids).",
+     "Registry note for thrombolytics says the TPA handwriting is on p49. The transcript and image show it on p44 (the file correctly cites p44). Registry needs correction."
+    ],
+    "unclear_handwriting": [
+     "hemodynamics-tests p25: the yellow line 'X / Y – עלייה של דופק' (first word and second agent unclear). Now attributed as a partial reading to the pair 'דובוטמין / אדנוזין'.",
+     "hemodynamics-tests p33: MUGA teacher-note quote 'בודק את תפקוד החדרים – במיוחד את חדר שמאל' kept. Image checked: the first word reads 'בודק', though the transcript marks the line uncertain. The MPI and MRA quotes were also checked against the image and kept.",
+     "cad6-coronary p44: 'פועל מפרק קריש' and 'מתן דרך וריד' are handwritten and marked as such; the 'סכנה = דימום' line is legible on the image and kept.",
+     "cad6-coronary p46: printed 'למנוע אומדן רציף של ל.ד.' is kept as printed and flagged as unclear. Handwritten annotations on p46 are not used."
+    ],
+    "valid": true,
+    "doubts": [
+     "hemodynamics-tests p36 CT statement ('בבדיקת CT אסור לנשים הרות ולמטופלים עם אי ספיקת כליות') sits under iodinated-contrast contraindications. It is correctly cited, but it is a CT-section statement; the item says 'בבדיקת CT' so it is not overstated.",
+     "iodinated-contrast 'side-effects' section contains a catheterization complication item ('בסיבוכים של הצנתור מופיעה תגובה לחומר ניגוד', p47) under the injection-effects heading. Source is correct; the placement could move to a notes item if the owner prefers.",
+     "The 24–48 h stop-medication note on p26 (aminophylline, theophylline, dipyridamole) is in the dobutamine entry, under a 'כללי' section. Source is faithful; it is not dobutamine-specific.",
+     "The registry radioisotope note says the entry 'could move to tests owner'. Left under medications as assigned.",
+     "The file showed as changed on disk during the audit. Confirmed my fixes are present and the validator still prints VALID (47 cross-owner related-ID warnings only). I did not inspect other external changes."
+    ]
+   }
+  },
+  {
+   "owner": "basics-3",
+   "file": "content-basics-3.js",
+   "audit": {
+    "entities": 1,
+    "items_checked": 81,
+    "fixed": [
+     "p24 wording: 'ב-4–6 השעות הראשונות' changed to 'ב-4–6 שעות ראשונות' in the item, the quiz option and the explanation, to match the slide's 'ב-4-6 שעות' + 'ראשונות' text.",
+     "p58–p66 slide numbers: the printed slide numbers are PDF page +1 for these pages (p58 prints 59 … p66 prints 67). Visible references now show both, e.g. 'שקף 64 (מודפס 65)', 'שקף 60 במספור המודפס, p59', and the table title 'שקפים 61–64 במספור המודפס'.",
+     "p61/p64 exercise: the old question stated that the Inferior strip shows ST elevation in II, III, aVF. The p64 transcript marks that ST reading as uncertain ([?]), so the premise was not safe. Rewritten to ask which leads show change in an inferior MI (answer II, III, aVF), citing p61 and p64.",
+     "p28 quiz: distractor 'עליית ST ב-V1 – V3' replaced by 'עליית ST ב-II, III, aVF', because the handwritten 'מטופל יש לו עליית ST' on the same slide could make the V1–V3 distractor look correct. The II, III, aVF distractor is outside the posterior territory by the printed title and p61.",
+     "p29 quiz: distractor 'Reciprocal change in aVL' replaced, since it nearly matches the printed cause 'Reciprocal changes' (a near-correct answer). Options are now Hypokalemia (answer), ST elevation in III, Normal, ST Depression. The explanation says the others are tracing or title labels on the slide, not causes."
+    ],
+    "removed": [],
+    "discrepancies": [
+     "p24 vs p26 (kept as a notes item): p24 says the physical changes in the heart start after 6 hours, while p26 shows ST change in the 'דקות אחרי ההתקף' (b) strip. The two slides may describe different things (physical vs ECG). The note says the slides do not explain the difference. Kept as a judgement call.",
+     "p28 vs printed title (kept as a notes item): the printed title says posterior MI shows ST depression in V1–V3. The handwritten 'מטופל יש לו עליית ST' with 'שאלה למבחן' suggests a question about ST elevation, and its continuation is unreadable. Verified against the image.",
+     "Slide numbering: the printed slide numbers on p58–p66 are one higher than the PDF page numbers used for src (e.g. p59 prints 60). Visible references were made explicit. The lecturer may want to fix the numbering in the source deck."
+    ],
+    "unclear_handwriting": [
+     "p21: 'קליניקה הכי אטיפית/אפקטיבית', 'תשובה חכמה/תסורת חכמה', 'יודע ולא יודע' (not used).",
+     "p24: handwriting by 'ב-4-6 שעות' and by 'inferior/posterior' (not used).",
+     "p26: lower-right handwriting by row (e) ('ST אין עליות…') partly unreadable. Only 'גלי Q – זמן ישן' is used, and the image confirms it sits beside row (e).",
+     "p28: the continuation of 'מטופל יש לו עליית ST' is unreadable (not used).",
+     "p29: most handwriting (aVL note, 'נייחות', 'ניאוד בנייחות', 'הרחבה') is unreadable (not used)."
+    ],
+    "valid": true,
+    "doubts": [
+     "Verified against the images: p21 'אין עליות ST' (used), p25 'חייבים 2 לידים אחראים על אותו מקום' (used), p26 'גלי Q – זמן ישן' (used), p27 'הכי מסוכן' and 'אירוע אחורי' (used), and p28 'שאלה למבחן' and 'מטופל יש לו עליית ST' (used). Each is clearly readable on the image, though the transcript marks them [?].",
+     "The lead-layout paragraph (p64–66) cross-references the 'הלידים והאלקטרודות' lesson in content-basics-1. That claim about the other lesson is site-internal, not from the slides; the lesson title exists.",
+     "Cross-links to condition entries (inferior-mi, posterior-mi, etc.) are not in this lesson because the basics block shape has no link field.",
+     "p27 RCA quiz distractor 'הפרעות קצב עלייתיות בעיקר' is the slide's attribution to RPDA, not RCA. It is clearly different from the RCA pattern on the slide (AV-block II, bradycardia), but the slide does not say 'not RCA' in words.",
+     "The validator passed. node is not installed, so no separate JS syntax check was run. The banned-string grep found nothing."
+    ]
+   }
+  }
+ ]
+}

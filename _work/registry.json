@@ -1,0 +1,5326 @@
+{
+  "conditions": [
+    {
+      "id": "nsr",
+      "nameHe": "קצב סינוס תקין",
+      "nameEn": "Normal Sinus Rhythm (NSR)",
+      "category": "sinus",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg5-electrolytes:p8",
+        "ecg5-electrolytes:p9",
+        "ecg5-electrolytes:p23",
+        "ecg4-pacemakers-blocks:p41",
+        "ecg3-ventricular:p3",
+        "ecg3-ventricular:p11",
+        "ecg2-atrial:p2"
+      ],
+      "depth": "full",
+      "gen": "nsr",
+      "genVariants": [],
+      "real": [
+        "NORM"
+      ],
+      "note": "Folded: underlying sinus rhythm (ecg3 p3, p11). Sinus arrhythmia now has its own entry (ecg2 p12). Rate under 100 is the ecg5 p9 worked example. ecg2 p2 is the NSR slide."
+    },
+    {
+      "id": "sinus-tachy",
+      "nameHe": "טכיקרדיה סינוסית",
+      "nameEn": "Sinus Tachycardia (ST)",
+      "category": "sinus",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg5-electrolytes:p8",
+        "ecg5-electrolytes:p19",
+        "ecg5-electrolytes:p20",
+        "ecg3-ventricular:p28",
+        "ecg2-atrial:p5",
+        "ecg2-atrial:p6",
+        "ecg2-atrial:p7",
+        "ecg2-atrial:p8"
+      ],
+      "depth": "full",
+      "gen": "sinus-tachy",
+      "genVariants": [],
+      "real": [
+        "STACH"
+      ],
+      "note": "Rate above 100 (ecg2 p6). Causes on p7 and treatment on p8 (beta-blockers, CCB, amiodarone, sotalol, procainamide, vagal stimulation, cardioversion, ablation; fluids in POTS). Generic tachycardia now in tachyarrhythmia. ecg3 p28 uses it only as a PEA example."
+    },
+    {
+      "id": "sinus-brady",
+      "nameHe": "ברדיקרדיה סינוסית",
+      "nameEn": "Sinus Bradycardia",
+      "category": "sinus",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg5-electrolytes:p8",
+        "ecg2-atrial:p5",
+        "ecg2-atrial:p9",
+        "ecg2-atrial:p10",
+        "ecg2-atrial:p11"
+      ],
+      "depth": "full",
+      "gen": "sinus-brady",
+      "genVariants": [],
+      "real": [
+        "SBRAD"
+      ],
+      "note": "ecg2 p9: rate below 60, narrow QRS, small P before each QRS, PR 0.12-0.20 s. Causes on p10, treatment on p11 (treat cause, fluids, atropine IV, pacemaker, glucagon with beta-blockers). Hypothyroidism folded here. Only SA-node grid entry in ecg5 p8."
+    },
+    {
+      "id": "bradycardia",
+      "nameHe": "ברדיקרדיה",
+      "nameEn": "Bradycardia",
+      "category": "other",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg3-ventricular:p25",
+        "hemodynamics-tests:p16",
+        "hemodynamics-tests:p37",
+        "hemodynamics-tests:p53",
+        "ecg4-pacemakers-blocks:p17",
+        "ecg2-atrial:p4",
+        "ecg2-atrial:p10",
+        "ecg2-atrial:p11",
+        "cad6-coronary:p27",
+        "cad6-coronary:p39"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Generic bradyarrhythmia: symptoms (ecg2 p4), causes (p10), treatment (p11), RPDA/RCA MI (cad6 p27), beta-blocker adverse effect (cad6 p39), danger with Class I drugs (ecg3 p25), vasovagal pulse drop (hemodynamics p53), extreme bradycardia needs transcutaneous pacing (ecg4 p17)."
+    },
+    {
+      "id": "pac",
+      "nameHe": "פעימה עלייתית מוקדמת (PAC)",
+      "nameEn": "Premature Atrial Complex (PAC / APB)",
+      "category": "atrial",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg5-electrolytes:p8",
+        "ecg5-electrolytes:p14",
+        "ecg5-electrolytes:p16",
+        "ecg2-atrial:p13",
+        "ecg2-atrial:p14",
+        "ecg2-atrial:p15",
+        "ecg2-atrial:p16",
+        "ecg2-atrial:p17",
+        "ecg2-atrial:p18"
+      ],
+      "depth": "full",
+      "gen": "pac",
+      "genVariants": [],
+      "real": [
+        "PAC"
+      ],
+      "note": "Early P of a different shape, shorter PR and P-P (ecg2 p16); compensatory pause after the premature beat (p18); causes on p17. Ectopic focus shown p15. Monitor strip (p15) Lead II, HR 65 printed. ecg5 p8, p14, p16 also cited."
+    },
+    {
+      "id": "afib",
+      "nameHe": "פרפור עליות",
+      "nameEn": "Atrial Fibrillation (AF)",
+      "category": "atrial",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg5-electrolytes:p8",
+        "ecg5-electrolytes:p18",
+        "ecg5-electrolytes:p25",
+        "ecg3-ventricular:p11",
+        "ecg3-ventricular:p18",
+        "ecg3-ventricular:p25",
+        "ecg4-pacemakers-blocks:p30",
+        "ecg2-atrial:p13",
+        "ecg2-atrial:p32",
+        "ecg2-atrial:p33",
+        "ecg2-atrial:p34",
+        "ecg2-atrial:p35",
+        "ecg2-atrial:p36",
+        "ecg2-atrial:p40",
+        "ecg2-atrial:p41"
+      ],
+      "depth": "full",
+      "gen": "afib",
+      "genVariants": [
+        "controlled",
+        "rvr"
+      ],
+      "real": [
+        "AFIB"
+      ],
+      "note": "Mechanism: many ectopic foci, no coordinated atrial contraction (ecg2 p32). Atrial rate 350-600, ventricular 120-200 (p33). Types PAF, CAF, RAF are separate entries (p36). Risk factors, symptoms, AV synchrony, complications and hyperthyroidism folded here (p34-36). Hemodynamic atrial kick entry (atrial-kick). Treatment on cardioversion, ablation, anticoagulants, MAZE, Watchman. ecg2 CAF/RAF strips p40-41."
+    },
+    {
+      "id": "svt",
+      "nameHe": "טכיקרדיה על-חדרית (SVT / AVNRT)",
+      "nameEn": "Supraventricular Tachycardia (SVT / AVNRT)",
+      "category": "junctional",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg5-electrolytes:p8",
+        "ecg5-electrolytes:p19",
+        "ecg5-electrolytes:p21",
+        "ecg5-electrolytes:p24",
+        "ecg3-ventricular:p25",
+        "ecg2-atrial:p13",
+        "ecg2-atrial:p20",
+        "ecg2-atrial:p21",
+        "ecg2-atrial:p22",
+        "ecg2-atrial:p23",
+        "ecg2-atrial:p24",
+        "ecg2-atrial:p25"
+      ],
+      "depth": "full",
+      "gen": "svt",
+      "genVariants": [
+        "onset"
+      ],
+      "real": [
+        "PSVT"
+      ],
+      "note": "Includes AVNRT: re-entry around the AV node with slow and fast pathways (ecg2 p20). Paroxysmal sudden onset and end (p20-21). Symptoms and cardiogenic shock risk (p21). Treatment: vagal maneuvers, adenosine, Ca-blockers, cardioversion, ablation; digoxin avoided (late onset) (p23). EPS if origin unclear (p25). Triggers (p20) folded here. Onset variant chosen from the paroxysmal wording."
+    },
+    {
+      "id": "accessory-pathways",
+      "nameHe": "מסלולים עוקפים",
+      "nameEn": "Accessory pathways",
+      "category": "junctional",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg3-ventricular:p38"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Named only as the target of ablation (burning pathways that do not go through the AV node)."
+    },
+    {
+      "id": "pvc",
+      "nameHe": "פעימה חדרית מוקדמת (PVC)",
+      "nameEn": "Premature Ventricular Complex (PVC)",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p2",
+        "ecg3-ventricular:p3",
+        "ecg3-ventricular:p4",
+        "ecg3-ventricular:p5",
+        "ecg3-ventricular:p6",
+        "ecg3-ventricular:p7",
+        "ecg3-ventricular:p8",
+        "ecg3-ventricular:p9",
+        "ecg3-ventricular:p10",
+        "ecg3-ventricular:p11",
+        "ecg3-ventricular:p12",
+        "ecg3-ventricular:p13",
+        "ecg3-ventricular:p14",
+        "ecg3-ventricular:p25",
+        "ecg5-electrolytes:p8",
+        "ecg5-electrolytes:p15",
+        "ecg5-electrolytes:p16"
+      ],
+      "depth": "full",
+      "gen": "pvc",
+      "genVariants": [
+        "single"
+      ],
+      "real": [
+        "PVC"
+      ],
+      "note": "Folded here: unifocal PVC concept (ecg3 p5, p7, p9), and the one-word causes in the ecg3 p4 list (fever, hypervolemia, hypoxia, acidosis, caffeine/nicotine/alcohol, increased workload, tachycardia). Treatment (p12) is cond-specific: usually none, electrolyte correction if linked, beta-blockers if persisting over 24 h."
+    },
+    {
+      "id": "bigeminy",
+      "nameHe": "ביגמיני",
+      "nameEn": "Bigeminy (Bigeminal PVCs)",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p5",
+        "ecg3-ventricular:p6"
+      ],
+      "depth": "full",
+      "gen": "pvc",
+      "genVariants": [
+        "bigeminy"
+      ],
+      "real": [
+        "BIGU"
+      ],
+      "note": "PVC after every normal beat. Unifocal in the slide's own label."
+    },
+    {
+      "id": "trigeminy",
+      "nameHe": "טריגמיני",
+      "nameEn": "Trigeminy (Trigemini)",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p7"
+      ],
+      "depth": "full",
+      "gen": "pvc",
+      "genVariants": [
+        "trigeminy"
+      ],
+      "real": [],
+      "note": "PVC after every 2 normal beats, same shape (unifocal)."
+    },
+    {
+      "id": "quadrigeminy",
+      "nameHe": "קוודריגמיני",
+      "nameEn": "Quadrigeminy (Quadrigemini)",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p8"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "PVC after every 3 normal beats. No quadrigeminy variant exists in the generator key list, so gen is null."
+    },
+    {
+      "id": "pvc-couplets",
+      "nameHe": "צמדי PVC (Couplets)",
+      "nameEn": "PVC Couplets",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p9",
+        "ecg3-ventricular:p13"
+      ],
+      "depth": "full",
+      "gen": "pvc",
+      "genVariants": [
+        "couplet"
+      ],
+      "real": [],
+      "note": "Two PVCs in a row, shown unifocal (same shape) and multifocal (different shapes)."
+    },
+    {
+      "id": "pvc-multifocal",
+      "nameHe": "PVC מולטיפוקלי (פולימורפי)",
+      "nameEn": "Multifocal (Polymorphic) PVCs",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p6",
+        "ecg3-ventricular:p9",
+        "ecg5-electrolytes:p15"
+      ],
+      "depth": "full",
+      "gen": "pvc",
+      "genVariants": [
+        "multifocal"
+      ],
+      "real": [],
+      "note": "Different foci give different shapes. ecg5 p15 handwriting 'מוקדים שונים' is the same concept."
+    },
+    {
+      "id": "r-on-t",
+      "nameHe": "R on T",
+      "nameEn": "R on T",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p10",
+        "ecg5-electrolytes:p16"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "PVC starts during repolarization (ecg3 p10). ecg5 p16 only has the handwritten label."
+    },
+    {
+      "id": "vt",
+      "nameHe": "טכיקרדיה חדרית (VT)",
+      "nameEn": "Ventricular Tachycardia (VT)",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p2",
+        "ecg3-ventricular:p13",
+        "ecg3-ventricular:p14",
+        "ecg3-ventricular:p15",
+        "ecg3-ventricular:p16",
+        "ecg3-ventricular:p17",
+        "ecg3-ventricular:p18",
+        "ecg3-ventricular:p19",
+        "ecg3-ventricular:p22",
+        "ecg3-ventricular:p25",
+        "ecg5-electrolytes:p8",
+        "ecg5-electrolytes:p22",
+        "ecg5-electrolytes:p26",
+        "cad6-coronary:p27",
+        "cad6-coronary:p30",
+        "cad6-coronary:p50"
+      ],
+      "depth": "full",
+      "gen": "vt",
+      "genVariants": [],
+      "real": [
+        "VT"
+      ],
+      "note": "Folded: antipsychotics (ecg3 p14 cause list). Treatment algorithm p16, exam scenario p17, long-term EF 35% cutoff p18. LAD occlusion risk (cad6 p27), MI complication (cad6 p30), PCI complication (cad6 p50). ecg5 p22 handwriting says has a pulse, which is a pulse-status fact."
+    },
+    {
+      "id": "vf",
+      "nameHe": "פרפור חדרים (VF)",
+      "nameEn": "Ventricular Fibrillation (VF)",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p2",
+        "ecg3-ventricular:p14",
+        "ecg3-ventricular:p21",
+        "ecg3-ventricular:p22",
+        "ecg3-ventricular:p23",
+        "ecg3-ventricular:p24",
+        "ecg3-ventricular:p25",
+        "ecg3-ventricular:p36",
+        "ecg5-electrolytes:p8",
+        "ecg5-electrolytes:p18",
+        "ecg5-electrolytes:p22",
+        "cad6-coronary:p27"
+      ],
+      "depth": "full",
+      "gen": "vf",
+      "genVariants": [],
+      "real": [
+        "VF"
+      ],
+      "note": "Folded: electrical shock (cause, ecg3 p22). Coarse vs fine variants are not in the slides. ecg3 p14 lists VF as a VT complication. ecg3 p36 'VF during PCI' strip has no explanation."
+    },
+    {
+      "id": "torsades",
+      "nameHe": "טורסד דה פוינט",
+      "nameEn": "Torsade de Pointes",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p19",
+        "ecg3-ventricular:p20"
+      ],
+      "depth": "full",
+      "gen": "torsades",
+      "genVariants": [],
+      "real": [],
+      "note": "Folded: CNS diseases (cause, ecg3 p19). Begins with long QT. Treatment: IV magnesium, IV isoproterenol (not with ischemia or HTN), IV beta-blockers, pacemaker."
+    },
+    {
+      "id": "long-qt",
+      "nameHe": "QT מאורך",
+      "nameEn": "Long QT (prolonged QT)",
+      "category": "other",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p14",
+        "ecg3-ventricular:p19",
+        "ecg3-ventricular:p25"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [
+        "LNGQT"
+      ],
+      "note": "Causes: congenital, or acquired (CNS disease, drugs, hypokalemia, hypomagnesemia, hypocalcemia). Class I drugs can prolong it."
+    },
+    {
+      "id": "asystole",
+      "nameHe": "אסיסטולה",
+      "nameEn": "Asystole (Ventricular Asystole)",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p2",
+        "ecg3-ventricular:p26",
+        "ecg3-ventricular:p27",
+        "ecg5-electrolytes:p8"
+      ],
+      "depth": "full",
+      "gen": "asystole",
+      "genVariants": [
+        "p-only"
+      ],
+      "real": [
+        "ASYS"
+      ],
+      "note": "Folded causes (one-word list items): toxins, trauma, thrombus (coronary or pulmonary), hyperthermia, hypo- or hyperglycemia. Other causes are separate entities (hypok, hyperk, hypovolemia, cardiac-tamponade, pneumothorax, hypoxia-see pvc, acidosis-see pvc)."
+    },
+    {
+      "id": "pea",
+      "nameHe": "פעילות חשמלית ללא דופק (PEA)",
+      "nameEn": "Pulseless Electrical Activity (PEA)",
+      "category": "other",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p28"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Any ECG form with no pulse. Non-shockable, treat with CPR. Examples on the slide: sinus tachycardia, idioventricular rhythm."
+    },
+    {
+      "id": "idioventricular",
+      "nameHe": "קצב אידיו-ונטריקולרי",
+      "nameEn": "Idioventricular rhythm (slow PEA)",
+      "category": "ventricular",
+      "owner": "cond-ventricular",
+      "pages": [
+        "ecg3-ventricular:p28"
+      ],
+      "depth": "mention",
+      "gen": "idioventricular",
+      "genVariants": [
+        "ivr"
+      ],
+      "real": [],
+      "note": "Appears only as the slow PEA example. ecg3 p28 gives the pattern: slow, regular, no P, tall QRS, wide T."
+    },
+    {
+      "id": "cardiac-arrest",
+      "nameHe": "דום לב",
+      "nameEn": "Cardiac arrest",
+      "category": "other",
+      "owner": "cond-ventricular",
+      "pages": [
+        "hemodynamics-tests:p48",
+        "hemodynamics-tests:p56",
+        "cad6-coronary:p50"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Rare complication of right catheterization (hemodynamics p48, p56). Listed as an intra-procedure PCI complication with VT (cad6 p50). Survivors are EPS candidates."
+    },
+    {
+      "id": "av-block",
+      "nameHe": "חסם AV – הפרעות הולכה ב-AV Node",
+      "nameEn": "AV block (overview, definition and causes)",
+      "category": "blocks",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p2",
+        "ecg4-pacemakers-blocks:p3",
+        "ecg4-pacemakers-blocks:p4",
+        "ecg4-pacemakers-blocks:p12",
+        "ecg5-electrolytes:p8"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Conduction from atria to ventricles through the AV node is reduced or blocked. Causes list (ecg4 p3): digitalis, calcium channel blockers, beta-blockers, ischemia or MI, valvular disease, myocarditis (folded here as a list item)."
+    },
+    {
+      "id": "avb1",
+      "nameHe": "חסם AV דרגה ראשונה",
+      "nameEn": "First-degree AV block (AV Block I)",
+      "category": "blocks",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p2",
+        "ecg4-pacemakers-blocks:p4",
+        "ecg4-pacemakers-blocks:p5",
+        "ecg4-pacemakers-blocks:p12",
+        "ecg5-electrolytes:p8"
+      ],
+      "depth": "full",
+      "gen": "avb1",
+      "genVariants": [],
+      "real": [],
+      "note": "PR over 0.20 s, every P conducted, 1:1 with QRS."
+    },
+    {
+      "id": "avb2-mobitz1",
+      "nameHe": "חסם AV דרגה שנייה סוג 1 (Mobitz 1 / ונקבך)",
+      "nameEn": "Second-degree AV block, Mobitz type I (Wenckebach)",
+      "category": "blocks",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p2",
+        "ecg4-pacemakers-blocks:p4",
+        "ecg4-pacemakers-blocks:p6",
+        "ecg4-pacemakers-blocks:p7",
+        "ecg4-pacemakers-blocks:p12",
+        "ecg5-electrolytes:p8",
+        "cad6-coronary:p27"
+      ],
+      "depth": "full",
+      "gen": "avb2-mobitz1",
+      "genVariants": [
+        "3:2",
+        "4:3",
+        "5:4"
+      ],
+      "real": [],
+      "note": "Schema does not list variants for Mobitz I. Ratios 3:2, 4:3, 5:4 are taken from the slides (ecg4 p5-7). Schema key lists 3:2|4:3|2:1 under Mobitz II, which differs from the slides (see avb2-mobitz2)."
+    },
+    {
+      "id": "avb2-mobitz2",
+      "nameHe": "חסם AV דרגה שנייה סוג 2 (Mobitz 2)",
+      "nameEn": "Second-degree AV block, Mobitz type II",
+      "category": "blocks",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p2",
+        "ecg4-pacemakers-blocks:p4",
+        "ecg4-pacemakers-blocks:p8",
+        "ecg4-pacemakers-blocks:p9",
+        "ecg4-pacemakers-blocks:p12",
+        "ecg5-electrolytes:p8",
+        "cad6-coronary:p27"
+      ],
+      "depth": "full",
+      "gen": "avb2-mobitz2",
+      "genVariants": [
+        "3:2",
+        "4:3",
+        "2:1"
+      ],
+      "real": [],
+      "note": "AMBIGUOUS: schema lists variants 3:2|4:3|2:1 for mobitz2, but ecg4 p8-9 gives 2:1, 3:1, 4:1, 5:1 for Mobitz II. Life-threatening, needs pacemaker (ecg4 p9)."
+    },
+    {
+      "id": "avb3",
+      "nameHe": "חסם AV דרגה שלישית (Complete AV Block)",
+      "nameEn": "Third-degree (complete) AV block",
+      "category": "blocks",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p2",
+        "ecg4-pacemakers-blocks:p4",
+        "ecg4-pacemakers-blocks:p10",
+        "ecg4-pacemakers-blocks:p11",
+        "ecg4-pacemakers-blocks:p12",
+        "ecg5-electrolytes:p8",
+        "ecg5-electrolytes:p17",
+        "cad6-coronary:p27"
+      ],
+      "depth": "full",
+      "gen": "avb3",
+      "genVariants": [],
+      "real": [
+        "3AVB"
+      ],
+      "note": "No conduction from atria to ventricles. Life-threatening, pacemaker required (ecg4 p10). Escape-rhythm variants are not named on slides."
+    },
+    {
+      "id": "rbbb",
+      "nameHe": "חסם ענף ימני (RBBB)",
+      "nameEn": "Right bundle branch block (RBBB)",
+      "category": "blocks",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p13",
+        "ecg4-pacemakers-blocks:p14",
+        "cad6-coronary:p27"
+      ],
+      "depth": "brief",
+      "gen": "rbbb",
+      "genVariants": [],
+      "real": [],
+      "note": "Folded: generic bundle branch block umbrella (ecg4 p13-14, cad6 p27). Distinguished from LBBB by V1 and V6. Handwriting partly unreadable. Real label removed: CRBBB is not in the schema list."
+    },
+    {
+      "id": "lbbb",
+      "nameHe": "חסם ענף שמאלי (LBBB)",
+      "nameEn": "Left bundle branch block (LBBB)",
+      "category": "blocks",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p13",
+        "ecg4-pacemakers-blocks:p14"
+      ],
+      "depth": "brief",
+      "gen": "lbbb",
+      "genVariants": [],
+      "real": [
+        "CLBBB"
+      ],
+      "note": "Handwriting: the marker to look for is V5 and V6."
+    },
+    {
+      "id": "loss-of-capture",
+      "nameHe": "אובדן לכידה (גירוי חלש)",
+      "nameEn": "Loss of capture (pacing failure)",
+      "category": "pacemaker",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p33"
+      ],
+      "depth": "full",
+      "gen": "pace-fail-capture",
+      "genVariants": [],
+      "real": [],
+      "note": "Causes: low output, lead displacement, faulty battery, ischemia."
+    },
+    {
+      "id": "undersensing",
+      "nameHe": "Undersensing – אובדן חישה",
+      "nameEn": "Undersensing (loss of sensing)",
+      "category": "pacemaker",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p32",
+        "ecg4-pacemakers-blocks:p34"
+      ],
+      "depth": "full",
+      "gen": "pace-fail-sense",
+      "genVariants": [],
+      "real": [],
+      "note": "Pacemaker does not sense the heart's own contraction. Handwritten note on p34: pause."
+    },
+    {
+      "id": "oversensing",
+      "nameHe": "Oversensing – רגישות יתר",
+      "nameEn": "Oversensing",
+      "category": "pacemaker",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p35"
+      ],
+      "depth": "full",
+      "gen": "pace-fail-sense",
+      "genVariants": [],
+      "real": [],
+      "note": "Same generator key as undersensing (the schema has no separate oversensing key)."
+    },
+    {
+      "id": "loss-of-pacing",
+      "nameHe": "אין קיצוב (Loss of Pacing / Failure to Output)",
+      "nameEn": "Loss of pacing (failure to output)",
+      "category": "pacemaker",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p32",
+        "ecg4-pacemakers-blocks:p36"
+      ],
+      "depth": "full",
+      "gen": "pace-fail-pace",
+      "genVariants": [],
+      "real": [],
+      "note": "Pacemaker does not generate a spike when needed (handwritten: the stimulus is not sent)."
+    },
+    {
+      "id": "pacemaker-complications",
+      "nameHe": "סיבוכים של קוצב קבוע וזמני",
+      "nameEn": "Pacemaker complications (permanent and temporary)",
+      "category": "pacemaker",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p31"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Folded: infection, hemothorax, pacemaker syndrome (list items). Full list: lead displacement, bleeding, hemothorax, pneumothorax, tamponade, arrhythmias, phrenic stimulation, heart failure, pacemaker syndrome, Twiddler syndrome."
+    },
+    {
+      "id": "lead-displacement",
+      "nameHe": "תזוזת האלקטרודה",
+      "nameEn": "Lead (electrode) displacement",
+      "category": "pacemaker",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p31",
+        "ecg4-pacemakers-blocks:p33",
+        "ecg4-pacemakers-blocks:p37"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Complication of pacing. Causes loss of capture. Prevented by limiting movement."
+    },
+    {
+      "id": "phrenic-stimulation",
+      "nameHe": "גירוי העצב הפרני (שיהוקים)",
+      "nameEn": "Phrenic nerve stimulation (hiccups, chest-muscle contractions)",
+      "category": "pacemaker",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p31",
+        "ecg4-pacemakers-blocks:p32"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Prolonged hiccups mean call the doctor."
+    },
+    {
+      "id": "twiddler-syndrome",
+      "nameHe": "תסמונת Twiddler",
+      "nameEn": "Twiddler syndrome",
+      "category": "pacemaker",
+      "owner": "cond-blocks",
+      "pages": [
+        "ecg4-pacemakers-blocks:p31"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Patient manipulates the device, which breaks the leads."
+    },
+    {
+      "id": "hyperk",
+      "nameHe": "היפרקלמיה",
+      "nameEn": "Hyperkalemia",
+      "category": "electrolytes",
+      "owner": "cond-electrolytes",
+      "pages": [
+        "ecg5-electrolytes:p2",
+        "ecg5-electrolytes:p6"
+      ],
+      "depth": "full",
+      "gen": "hyperk",
+      "genVariants": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "real": [],
+      "note": "Strips keyed to K 6.5, 7.0, 8.0 and 9.0 (unlabeled grades). Mapping to mild/moderate/severe is a decision for the content writer. Folded: hyperkalemia as asystole cause (ecg3 p27). Handwritten normal range 3.5-5.3 conflicts with printed 3.5-4.5 (ecg5 p3)."
+    },
+    {
+      "id": "hypok",
+      "nameHe": "היפוקלמיה",
+      "nameEn": "Hypokalemia",
+      "category": "electrolytes",
+      "owner": "cond-electrolytes",
+      "pages": [
+        "ecg5-electrolytes:p3",
+        "ecg5-electrolytes:p5",
+        "ecg5-electrolytes:p6",
+        "ecg1-basics:p17",
+        "ecg3-ventricular:p4",
+        "ecg3-ventricular:p19",
+        "ecg3-ventricular:p27",
+        "ecg2-atrial:p20",
+        "ecg2-atrial:p37",
+        "cad6-coronary:p29"
+      ],
+      "depth": "full",
+      "gen": "hypok",
+      "genVariants": [],
+      "real": [],
+      "note": "Strips at K 2.8, 2.5, 2.0, 1.7 (printed levels). ecg1 p17 lists it with U waves; ecg3 cause of PVC, long QT and asystole. SVT trigger (ecg2 p20). Contraindication to electrical cardioversion (ecg2 p37). Cause of ST depression (cad6 p29)."
+    },
+    {
+      "id": "hyperca",
+      "nameHe": "היפרקלצמיה",
+      "nameEn": "Hypercalcemia",
+      "category": "electrolytes",
+      "owner": "cond-electrolytes",
+      "pages": [
+        "ecg5-electrolytes:p4"
+      ],
+      "depth": "full",
+      "gen": "hyperca",
+      "genVariants": [],
+      "real": [],
+      "note": "Printed label: short QT. Handwriting near it is uncertain, so left out."
+    },
+    {
+      "id": "hypoca",
+      "nameHe": "היפוקלצמיה",
+      "nameEn": "Hypocalcemia",
+      "category": "electrolytes",
+      "owner": "cond-electrolytes",
+      "pages": [
+        "ecg5-electrolytes:p4",
+        "ecg5-electrolytes:p6",
+        "ecg3-ventricular:p19"
+      ],
+      "depth": "full",
+      "gen": "hypoca",
+      "genVariants": [],
+      "real": [],
+      "note": "Printed label: prolonged QT. Cause of acquired long QT and Torsade de Pointes (ecg3 p19)."
+    },
+    {
+      "id": "hypomg",
+      "nameHe": "היפומגנזמיה",
+      "nameEn": "Hypomagnesemia",
+      "category": "electrolytes",
+      "owner": "cond-electrolytes",
+      "pages": [
+        "ecg3-ventricular:p4",
+        "ecg3-ventricular:p19"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Taught only as a cause (PVC, acquired long QT). No ECG pattern taught, so gen null. Kept as an entity because it is an electrolyte condition."
+    },
+    {
+      "id": "electrolyte-disturbances",
+      "nameHe": "שיבוש ברמת המלחים בגוף (הפרעות אלקטרוליטריות)",
+      "nameEn": "Electrolyte disturbances (ECG changes)",
+      "category": "electrolytes",
+      "owner": "cond-electrolytes",
+      "pages": [
+        "ecg1-basics:p4",
+        "ecg1-basics:p17",
+        "ecg5-electrolytes:p1",
+        "ecg5-electrolytes:p2",
+        "ecg5-electrolytes:p3",
+        "ecg5-electrolytes:p4",
+        "ecg5-electrolytes:p5",
+        "ecg5-electrolytes:p6"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Umbrella topic for the electrolyte entities. Lecture ecg5 is titled ECG changes from electrolyte disturbances."
+    },
+    {
+      "id": "digitalis-effect",
+      "nameHe": "אפקט הדיגיטליס",
+      "nameEn": "Digitalis effect",
+      "category": "other",
+      "owner": "cond-electrolytes",
+      "pages": [
+        "ecg5-electrolytes:p5",
+        "ecg5-electrolytes:p6"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "ECG finding: scooped, depressed ST segment (circled on p5). Shown in patients receiving the drug. Shape estimated from image. Schema has no key for it."
+    },
+    {
+      "id": "digitalis-toxicity",
+      "nameHe": "הרעלת דיגיטליס / דיגוקסין",
+      "nameEn": "Digitalis (digoxin) toxicity",
+      "category": "other",
+      "owner": "cond-electrolytes",
+      "pages": [
+        "ecg5-electrolytes:p5",
+        "ecg3-ventricular:p4",
+        "ecg1-basics:p4",
+        "ecg2-atrial:p20",
+        "ecg2-atrial:p37",
+        "cad6-coronary:p29"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Digoxin toxicity and digitalis toxicity merged (ecg3 p4, ecg5 p5). Hypokalemia raises the chance (ecg5 p5, last word uncertain). SVT trigger (ecg2 p20). Contraindication to electrical cardioversion (ecg2 p37). Cause of ST depression (cad6 p29). Generic drug toxicity (ecg1 p4) folded here."
+    },
+    {
+      "id": "ischemia",
+      "nameHe": "איסכמיה",
+      "nameEn": "Myocardial ischemia",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "ecg1-basics:p19",
+        "ecg3-ventricular:p4",
+        "ecg3-ventricular:p20",
+        "ecg3-ventricular:p25",
+        "ecg4-pacemakers-blocks:p3",
+        "ecg4-pacemakers-blocks:p33",
+        "hemodynamics-tests:p25",
+        "hemodynamics-tests:p32",
+        "hemodynamics-tests:p34",
+        "cad6-coronary:p3",
+        "cad6-coronary:p5",
+        "cad6-coronary:p6",
+        "cad6-coronary:p13",
+        "cad6-coronary:p23",
+        "cad6-coronary:p25",
+        "cad6-coronary:p26",
+        "cad6-coronary:p29"
+      ],
+      "depth": "full",
+      "gen": "ischemia",
+      "genVariants": [
+        "st-depression",
+        "t-inversion"
+      ],
+      "real": [],
+      "note": "Ischemia = O2 supply below demand (cad6 p5). ST depression is a sign (cad6 p29) and listed causes on p29; T inversion marks the ischemic zone (cad6 p25). Slides also say ST elevation or depression in ischemia (ecg1 p19). Gen variants follow the slide wording."
+    },
+    {
+      "id": "mi",
+      "nameHe": "אוטם שריר הלב (MI)",
+      "nameEn": "Myocardial infarction (MI)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "ecg1-basics:p19",
+        "ecg3-ventricular:p4",
+        "ecg3-ventricular:p14",
+        "ecg3-ventricular:p16",
+        "ecg3-ventricular:p22",
+        "ecg4-pacemakers-blocks:p3",
+        "ecg4-pacemakers-blocks:p30",
+        "hemodynamics-tests:p24",
+        "hemodynamics-tests:p34",
+        "hemodynamics-tests:p38",
+        "hemodynamics-tests:p47",
+        "hemodynamics-tests:p68",
+        "cad6-coronary:p4",
+        "cad6-coronary:p5",
+        "cad6-coronary:p18",
+        "cad6-coronary:p21",
+        "cad6-coronary:p22",
+        "cad6-coronary:p23",
+        "cad6-coronary:p24",
+        "cad6-coronary:p25",
+        "cad6-coronary:p26",
+        "cad6-coronary:p27",
+        "cad6-coronary:p29",
+        "cad6-coronary:p30",
+        "cad6-coronary:p31",
+        "cad6-coronary:p32",
+        "cad6-coronary:p33",
+        "cad6-coronary:p48",
+        "cad6-coronary:p57",
+        "cad6-coronary:p58"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Irreversible damage after prolonged ischemia (cad6 p5). Classified STEMI/NSTEMI, location and timing (p24). Evolution: T inversion, ST elevation, abnormal Q (p25-26). Timeline: necrosis after 6 h, scar 8-10 days, rigid non-conducting scar at 2-3 months (p23-26). Complications (p30-31). Territories (p27-28). Old MI is a separate entry (old-mi). Gen null: territory keys are on the territory entries."
+    },
+    {
+      "id": "cad",
+      "nameHe": "מחלות עורקים כליליים (CAD)",
+      "nameEn": "Coronary artery disease (CAD)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "ecg3-ventricular:p22",
+        "hemodynamics-tests:p18",
+        "hemodynamics-tests:p24",
+        "hemodynamics-tests:p38",
+        "cad6-coronary:p1",
+        "cad6-coronary:p5",
+        "cad6-coronary:p14",
+        "cad6-coronary:p15",
+        "cad6-coronary:p16",
+        "cad6-coronary:p17",
+        "cad6-coronary:p18",
+        "cad6-coronary:p19",
+        "cad6-coronary:p20",
+        "cad6-coronary:p21"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Ischemic heart disease (cad6 p5). Taught with risk factors on p14-20 (diabetes, smoking, dyslipidemia, metabolic syndrome, HTN). Folded here: non-modifiable risk factors (age, sex, family history), obesity, lack of exercise, stress, AAA, carotid disease."
+    },
+    {
+      "id": "atherosclerosis",
+      "nameHe": "טרשת עורקים",
+      "nameEn": "Atherosclerosis",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "hemodynamics-tests:p22",
+        "hemodynamics-tests:p43",
+        "hemodynamics-tests:p50",
+        "hemodynamics-tests:p69",
+        "cad6-coronary:p3",
+        "cad6-coronary:p4",
+        "cad6-coronary:p5"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Stages A-E (cad6 p3-4). Plaque rupture and thrombus (p3-5). Atherothrombosis outcomes (p4). Coronary blockage image (p5). Folded here: atherothrombosis, plaque rupture and thrombus, coronary plaque and clot, coronary artery blockage, peripheral arterial disease."
+    },
+    {
+      "id": "chest-pain",
+      "nameHe": "כאב / אי נוחות בבית החזה",
+      "nameEn": "Chest pain / discomfort",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "hemodynamics-tests:p19",
+        "hemodynamics-tests:p24",
+        "hemodynamics-tests:p54",
+        "cad6-coronary:p8",
+        "cad6-coronary:p57"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "First listed chief complaint (hemodynamics p19). Stress test helps find its cause. After catheterization reported immediately. Chest-pain features by cause in cad6 p57 (chest-pain-assessment test entry)."
+    },
+    {
+      "id": "pathological-q",
+      "nameHe": "גל Q פתולוגי",
+      "nameEn": "Pathological Q wave",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "ecg1-basics:p14",
+        "cad6-coronary:p25",
+        "cad6-coronary:p26",
+        "cad6-coronary:p59"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Normal Q is under 0.04 s and under 25% of R (ecg1 p14). Abnormal Q marks necrosis after MI (cad6 p25-26). Deep Q waves in old MI (cad6 p59) are the old-mi entity. Gen left null here because the ecg1 slide does not name MI."
+    },
+    {
+      "id": "hypertension",
+      "nameHe": "יתר לחץ דם (HTN)",
+      "nameEn": "Hypertension (HTN)",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "ecg1-basics:p17",
+        "ecg3-ventricular:p20",
+        "hemodynamics-tests:p16",
+        "hemodynamics-tests:p43",
+        "cad6-coronary:p14",
+        "cad6-coronary:p17",
+        "cad6-coronary:p18"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Diagnosed on three random readings a week apart (cad6 p17). Printed ranges (p17) overlap, which the lecturer noted. Complications (p18): MI, HF, stroke, CKD, retinopathy, PVD. Drug classes on p18 have their own entries (ACE inhibitors, diuretics, CCB, beta-blockers, sedatives). Folded: white coat and malignant types, retinopathy."
+    },
+    {
+      "id": "orthostatic-hypotension",
+      "nameHe": "ירידה בלחץ דם תנוחתי",
+      "nameEn": "Orthostatic hypotension",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "hemodynamics-tests:p16",
+        "hemodynamics-tests:p54"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Handwriting on p16 is partly uncertain. Risk when first getting the patient out of bed after catheterization."
+    },
+    {
+      "id": "hypovolemia",
+      "nameHe": "היפוולמיה",
+      "nameEn": "Hypovolemia",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "hemodynamics-tests:p16",
+        "hemodynamics-tests:p58",
+        "ecg3-ventricular:p27",
+        "ecg2-atrial:p7"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Lowers pulse pressure. CVP under 2 means low preload from hypovolemia. Cause of asystole."
+    },
+    {
+      "id": "shock",
+      "nameHe": "הלם",
+      "nameEn": "Shock",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "hemodynamics-tests:p16",
+        "hemodynamics-tests:p58",
+        "ecg2-atrial:p7"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Lowers pulse pressure. CVP is used in critically ill patients, shock and hypovolemia."
+    },
+    {
+      "id": "cardiac-tamponade",
+      "nameHe": "טמפונדה לבבית",
+      "nameEn": "Cardiac tamponade",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "ecg3-ventricular:p27",
+        "ecg3-ventricular:p38",
+        "ecg4-pacemakers-blocks:p31",
+        "hemodynamics-tests:p9",
+        "hemodynamics-tests:p47",
+        "cad6-coronary:p30",
+        "cad6-coronary:p31"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Cause of asystole; complication of ablation and pacing; cause of pulsus paradoxus; left catheterization complication (ecg3 p27, ecg4 p31, hemodynamics p9, p47). MI complication with pericardial effusion (cad6 p30-31; effusion folded here)."
+    },
+    {
+      "id": "pneumothorax",
+      "nameHe": "פנאומותורקס / חזה אוויר",
+      "nameEn": "Pneumothorax (incl. tension pneumothorax)",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "ecg3-ventricular:p27",
+        "ecg4-pacemakers-blocks:p31",
+        "hemodynamics-tests:p57"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Folded: tension pneumothorax (cause of asystole). Complication of hemodynamic monitoring and of pacing."
+    },
+    {
+      "id": "pulmonary-embolism",
+      "nameHe": "תסחיף ריאתי (PE)",
+      "nameEn": "Pulmonary embolism (PE)",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "hemodynamics-tests:p47",
+        "hemodynamics-tests:p68"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Complication of right catheterization. BNP can rise in PE."
+    },
+    {
+      "id": "valvular-disease",
+      "nameHe": "מחלות מסתמים",
+      "nameEn": "Valvular heart disease",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "ecg4-pacemakers-blocks:p3",
+        "hemodynamics-tests:p43",
+        "hemodynamics-tests:p49",
+        "hemodynamics-tests:p16",
+        "ecg2-atrial:p30",
+        "ecg2-atrial:p34",
+        "cad6-coronary:p29",
+        "cad6-coronary:p30"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Folded: mitral valve problems and aortic regurgitation (pulse pressure, hemodynamics p16). Cause of AV block (ecg4 p3). Cause of flutter via valve disease (ecg2 p30) and AF risk (ecg2 p34). Mitral valve prolapse and mitral insufficiency as MI/ST-depression items (cad6 p29-30)."
+    },
+    {
+      "id": "congenital-heart-defects",
+      "nameHe": "מומי לב מולדים",
+      "nameEn": "Congenital heart defects",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "hemodynamics-tests:p36",
+        "hemodynamics-tests:p41",
+        "hemodynamics-tests:p43"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Seen on cardiac CT and diagnosed by MRA. Catheterization diagnoses most defects."
+    },
+    {
+      "id": "cardiomyopathy",
+      "nameHe": "קרדיומיופתיה (מורחבת לא איסכמית)",
+      "nameEn": "Cardiomyopathy (incl. nonischemic dilated)",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "ecg3-ventricular:p22",
+        "ecg4-pacemakers-blocks:p30",
+        "ecg2-atrial:p20"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Folded: nonischemic dilated cardiomyopathy (ICD indication, ecg4 p30). Cause of VF (ecg3 p22)."
+    },
+    {
+      "id": "heart-failure",
+      "nameHe": "אי ספיקת לב (HF)",
+      "nameEn": "Heart failure (HF)",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "ecg3-ventricular:p4",
+        "ecg3-ventricular:p16",
+        "ecg3-ventricular:p25",
+        "ecg4-pacemakers-blocks:p31",
+        "hemodynamics-tests:p58",
+        "hemodynamics-tests:p68",
+        "ecg2-atrial:p4",
+        "ecg2-atrial:p7",
+        "ecg2-atrial:p34",
+        "ecg2-atrial:p35",
+        "ecg2-atrial:p36",
+        "cad6-coronary:p18",
+        "cad6-coronary:p27",
+        "cad6-coronary:p30"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Cause of PVC; affects VT drug choice (amiodarone if present, procainamide/sotalol if absent; ecg3 p16). Dronedarone not with HF. BNP above 100 pg/mL means HF. Also an AF symptom and complication (ecg2 p35-36), MI complication (cad6 p30), HTN complication (cad6 p18)."
+    },
+    {
+      "id": "renal-failure",
+      "nameHe": "אי ספיקת כליות",
+      "nameEn": "Renal failure (end-stage)",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "ecg5-electrolytes:p6",
+        "hemodynamics-tests:p36",
+        "cad6-coronary:p18"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Hemodialysis folded (ecg5 p6). Cardiac CT forbidden with renal failure (hemodynamics p36). Chronic kidney failure as HTN complication (cad6 p18)."
+    },
+    {
+      "id": "bleeding-hematoma",
+      "nameHe": "דימום / המטומה במקום ההחדרה",
+      "nameEn": "Bleeding and hematoma at insertion site",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "hemodynamics-tests:p46",
+        "hemodynamics-tests:p47",
+        "hemodynamics-tests:p52",
+        "hemodynamics-tests:p54",
+        "hemodynamics-tests:p55",
+        "ecg4-pacemakers-blocks:p31",
+        "ecg4-pacemakers-blocks:p37",
+        "cad6-coronary:p34",
+        "cad6-coronary:p40",
+        "cad6-coronary:p41",
+        "cad6-coronary:p42",
+        "cad6-coronary:p43",
+        "cad6-coronary:p44",
+        "cad6-coronary:p45",
+        "cad6-coronary:p46",
+        "cad6-coronary:p49",
+        "cad6-coronary:p50"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Insertion-site bleeding and hematoma (hemodynamics, pacemaker). Also taught as a side effect of antiplatelets, anticoagulants, GP IIb/IIIa and thrombolytics (cad6 p34-44) and a PCI complication (cad6 p50). Writer may split into drug-bleeding and site-bleeding."
+    },
+    {
+      "id": "vasovagal-reaction",
+      "nameHe": "תגובה וואגלית",
+      "nameEn": "Vasovagal reaction (vagal stimulation)",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "hemodynamics-tests:p31",
+        "hemodynamics-tests:p47",
+        "hemodynamics-tests:p53"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Complication of TEE and right catheterization. After catheterization: hypotension, bradycardia, nausea."
+    },
+    {
+      "id": "palpitations",
+      "nameHe": "דפיקות לב",
+      "nameEn": "Palpitations",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "hemodynamics-tests:p19",
+        "hemodynamics-tests:p51",
+        "hemodynamics-tests:p56"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Chief complaint. Indication for EPS. During catheterization: take a deep breath or cough."
+    },
+    {
+      "id": "edema",
+      "nameHe": "בצקות",
+      "nameEn": "Edema",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "hemodynamics-tests:p19",
+        "hemodynamics-tests:p20",
+        "hemodynamics-tests:p55"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Chief complaint and a disease sign to teach. After catheterization: edema at insertion site means call a doctor."
+    },
+    {
+      "id": "sinus-arrhythmia",
+      "nameHe": "ארית'מיה סינוסלית",
+      "nameEn": "Sinus Arrhythmia",
+      "category": "sinus",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg2-atrial:p5",
+        "ecg2-atrial:p12"
+      ],
+      "depth": "full",
+      "gen": "sinus-arrhythmia",
+      "genVariants": [],
+      "real": [
+        "SARRH"
+      ],
+      "note": "Un-folded from the ecg5 p8 grid. Rate rises with inspiration and falls with expiration (ecg2 p12). The printed line on p12 pairs it with morphine/digoxin; the link is not explained."
+    },
+    {
+      "id": "tachyarrhythmia",
+      "nameHe": "הפרעת קצב מהירה",
+      "nameEn": "Tachyarrhythmia",
+      "category": "other",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg2-atrial:p4"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Generic umbrella. Symptoms on p4: short diastole, low SV, restlessness, chest pain, low BP, dyspnea, syncope; chronic course can cause heart failure. Un-folded from the sinus-tachy generic line."
+    },
+    {
+      "id": "dysrhythmia",
+      "nameHe": "הפרעת קצב (דיסריתמיה)",
+      "nameEn": "Dysrhythmia",
+      "category": "other",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg2-atrial:p3",
+        "ecg2-atrial:p4"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Irregular rhythm in frequency and/or structure (p3). Named for the site of origin. May present first as hemodynamic change. Symptoms requiring immediate treatment (p4, p11) and the generic \"arrhythmias\" fall-back (cad6 p54) are folded here."
+    },
+    {
+      "id": "pots",
+      "nameHe": "תסמונת טכיקרדיה אורתוסטטית (POTS)",
+      "nameEn": "Postural Orthostatic Tachycardia Syndrome (POTS)",
+      "category": "sinus",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg2-atrial:p7",
+        "ecg2-atrial:p8"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Autonomic dysfunction listed as a tachycardia cause (p7). Symptoms and management on p8 (smaller meals, fewer carbohydrates, more fluid and salt, no caffeine, avoid prolonged standing, elastic leg wraps)."
+    },
+    {
+      "id": "aflutter",
+      "nameHe": "רפרוף עליות (Atrial Flutter)",
+      "nameEn": "Atrial Flutter (AFL)",
+      "category": "atrial",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg2-atrial:p26",
+        "ecg2-atrial:p27",
+        "ecg2-atrial:p28",
+        "ecg2-atrial:p29",
+        "ecg2-atrial:p30",
+        "ecg2-atrial:p31"
+      ],
+      "depth": "full",
+      "gen": "aflutter",
+      "genVariants": [
+        "2:1",
+        "3:1",
+        "4:1"
+      ],
+      "real": [
+        "AFLT"
+      ],
+      "note": "Atrial rate 250-400 (printed order reversed), ventricular 75-150 (p26). F waves replace P (p26-27). Conduction 2:1, 3:1 or 4:1 (p27). Re-entry circuit around the tricuspid valve (p30). Folded in: advanced AV block and 2:1 titles (p28-29), junctional escape (p28), COPD, pulmonary hypertension, open-heart surgery and thyrotoxicosis as causes (p30). Treatment on p31."
+    },
+    {
+      "id": "paf",
+      "nameHe": "פרפור עליות פרוקסיזמלי (PAF)",
+      "nameEn": "Paroxysmal atrial fibrillation (PAF)",
+      "category": "atrial",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg2-atrial:p36"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [
+        "AFIB"
+      ],
+      "note": "Type of AF per the p36 classification: lasts up to 7 days, comes and goes spontaneously (handwritten). Parent condition: afib."
+    },
+    {
+      "id": "caf",
+      "nameHe": "פרפור עליות כרוני / קבוע (CAF)",
+      "nameEn": "Chronic / permanent atrial fibrillation (CAF)",
+      "category": "atrial",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg2-atrial:p36",
+        "ecg2-atrial:p40"
+      ],
+      "depth": "full",
+      "gen": "afib",
+      "genVariants": [
+        "controlled"
+      ],
+      "real": [
+        "AFIB"
+      ],
+      "note": "Type of AF per p36: does not return to sinus rhythm even after drugs or surgery. Strip labelled CAF on p40 (handwritten label, irregular R-R, no clear P waves, rate not printed). Variant mapping to controlled is a writer decision."
+    },
+    {
+      "id": "raf",
+      "nameHe": "פרפור עליות מהיר (RAF)",
+      "nameEn": "Rapid atrial fibrillation (RAF)",
+      "category": "atrial",
+      "owner": "cond-atrial",
+      "pages": [
+        "ecg2-atrial:p36",
+        "ecg2-atrial:p41"
+      ],
+      "depth": "full",
+      "gen": "afib",
+      "genVariants": [
+        "rvr"
+      ],
+      "real": [
+        "AFIB"
+      ],
+      "note": "Type of AF per p36: an attack in a patient without treatment. Strip labelled RAF on p41 (irregular R-R, no clear P waves, rate not measured on slide). Variant mapping to rvr is a writer decision."
+    },
+    {
+      "id": "cardiogenic-shock",
+      "nameHe": "הלם קרדיוגני",
+      "nameEn": "Cardiogenic shock",
+      "category": "other",
+      "owner": "cond-coronary",
+      "pages": [
+        "ecg2-atrial:p21",
+        "cad6-coronary:p30"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Arrhythmia can cause it (ecg2 p21). From large LV infarct (cad6 p30): BP 90 or lower or a drop of 30 mmHg, restlessness, cold clammy skin, oliguria, chest pain, tachypnea (text order jumbled on slide; a \"40%?\" printed item is questioned)."
+    },
+    {
+      "id": "hypotension",
+      "nameHe": "לחץ דם נמוך (Hypotension)",
+      "nameEn": "Hypotension (low blood pressure)",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "ecg2-atrial:p4",
+        "ecg2-atrial:p11",
+        "cad6-coronary:p27",
+        "cad6-coronary:p37"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Low BP is a symptom of tachy- and bradyarrhythmia (ecg2 p4, p11). RPDA involvement (cad6 p27). Nitroglycerin must not be given when BP is low (cad6 p37)."
+    },
+    {
+      "id": "pulmonary-edema",
+      "nameHe": "בצקת ריאות",
+      "nameEn": "Pulmonary edema",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "ecg2-atrial:p35",
+        "cad6-coronary:p30"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Listed among AF symptoms (ecg2 p35). Breathing difficulty in MI can progress to it (cad6 p30). Also a catheterization complication (folded into cardiac-catheterization)."
+    },
+    {
+      "id": "stroke",
+      "nameHe": "שבץ מוחי (CVA) / TIA",
+      "nameEn": "Stroke (CVA) / TIA",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "ecg2-atrial:p34",
+        "ecg2-atrial:p36",
+        "cad6-coronary:p4",
+        "cad6-coronary:p18",
+        "cad6-coronary:p40"
+      ],
+      "depth": "mention",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "AF can cause stroke (ecg2 p36); CVA is an AF risk factor (p34). Ischemic TIA/stroke is an atherothrombosis outcome (cad6 p4) and an HTN complication (p18). Aspirin reduces stroke in women, not MI (cad6 p40). Hemorrhagic stroke is a thrombolysis contraindication (folded there)."
+    },
+    {
+      "id": "hypertensive-crisis",
+      "nameHe": "משבר יתר לחץ דם",
+      "nameEn": "Hypertensive crisis",
+      "category": "other",
+      "owner": "cond-other",
+      "pages": [
+        "cad6-coronary:p17"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Printed range: above 180/120 (cad6 p17). The printed BP ranges overlap; the lecturer noted this."
+    },
+    {
+      "id": "angina",
+      "nameHe": "תעוקת חזה (Angina pectoris)",
+      "nameEn": "Angina pectoris",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p6",
+        "cad6-coronary:p7",
+        "cad6-coronary:p8",
+        "cad6-coronary:p9",
+        "cad6-coronary:p10",
+        "cad6-coronary:p11",
+        "cad6-coronary:p12",
+        "cad6-coronary:p13",
+        "cad6-coronary:p23",
+        "cad6-coronary:p36",
+        "cad6-coronary:p37",
+        "cad6-coronary:p42",
+        "cad6-coronary:p47",
+        "cad6-coronary:p57"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Chest pain from myocardial ischemia (cad6 p6). About 15% of people have no pain (p6). Six types on p9-13 (stable, unstable, refractory, variant, silent, new-onset). Relieved by rest or nitrate (p9, p37, p57). Morphine if nitro does not relieve (p36). Referred-pain diagrams (p6-7) folded here."
+    },
+    {
+      "id": "angina-stable",
+      "nameHe": "תעוקת חזה יציבה",
+      "nameEn": "Stable angina (incl. chronic stable)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p9",
+        "cad6-coronary:p12"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Pain starts with exertion and goes away at rest or after nitroglycerin (p9, blue box). Chronic stable angina (orange box, same description) is folded here."
+    },
+    {
+      "id": "angina-unstable",
+      "nameHe": "תעוקת חזה לא יציבה",
+      "nameEn": "Unstable angina (incl. preinfarction / crescendo)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p9",
+        "cad6-coronary:p10",
+        "cad6-coronary:p12",
+        "cad6-coronary:p21",
+        "cad6-coronary:p42"
+      ],
+      "depth": "full",
+      "gen": "ischemia",
+      "genVariants": [],
+      "real": [],
+      "note": "Pain at rest as well as with exertion (partly handwritten). Preinfarction/crescendo angina (p10): more frequent and severe, not relieved by rest, only partly by nitroglycerin, can start days to weeks before MI. GP IIb/IIIa before PCI in unstable angina (p42)."
+    },
+    {
+      "id": "angina-refractory",
+      "nameHe": "תעוקת חזה עקשנית (Refractory)",
+      "nameEn": "Intractable / refractory angina",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p9",
+        "cad6-coronary:p11",
+        "cad6-coronary:p12"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Very severe, unbearable, chronic pain (p11). Red box on p9."
+    },
+    {
+      "id": "angina-variant",
+      "nameHe": "תעוקת חזה וריאנטית (פרינצמטל)",
+      "nameEn": "Variant angina (Prinzmetal's / vasospastic)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p9",
+        "cad6-coronary:p12"
+      ],
+      "depth": "brief",
+      "gen": "st-elevation",
+      "genVariants": [],
+      "real": [],
+      "note": "Pain at rest with transient ST-segment elevation caused by coronary artery spasm (cad6 p12)."
+    },
+    {
+      "id": "silent-ischemia",
+      "nameHe": "איסכמיה שקטה",
+      "nameEn": "Silent ischemia",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p9",
+        "cad6-coronary:p12",
+        "cad6-coronary:p13"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Objective evidence of ischemia (for example on a stress test) with no pain reported (p13)."
+    },
+    {
+      "id": "angina-new-onset",
+      "nameHe": "תעוקת חזה חדשה",
+      "nameEn": "New-onset angina",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p9"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "New pain, usually with a rising pulse rate (p9, blue ellipse)."
+    },
+    {
+      "id": "acs",
+      "nameHe": "תסמונת כלילית חריפה (ACS)",
+      "nameEn": "Acute coronary syndrome (ACS)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p21",
+        "cad6-coronary:p22",
+        "cad6-coronary:p24",
+        "cad6-coronary:p30",
+        "cad6-coronary:p32",
+        "cad6-coronary:p33",
+        "cad6-coronary:p34",
+        "cad6-coronary:p47",
+        "cad6-coronary:p51",
+        "cad6-coronary:p52",
+        "cad6-coronary:p53",
+        "cad6-coronary:p54"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Umbrella for STEMI, NSTEMI and unstable angina (cad6 p21). Sudden chest pain or pressure; without treatment heart cells die. Cause: almost complete or complete blockage. Diagnosis by biomarkers and ECG (p22). Care goals (p32), protocol (p34), nursing (p47), rehab and teaching (p51-54). ACS signs (tachycardia, tachypnea, pale cold clammy skin) folded here."
+    },
+    {
+      "id": "stemi",
+      "nameHe": "STEMI – אוטם עם עליית ST",
+      "nameEn": "ST-elevation MI (STEMI)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p21",
+        "cad6-coronary:p24",
+        "cad6-coronary:p25",
+        "cad6-coronary:p42"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "ACS branch with ST elevation (cad6 p21). 3 mm ST elevation example (p25). Territory entries: inferior-mi, anterior-mi, lateral-mi, anterolateral-mi, posterior-mi."
+    },
+    {
+      "id": "nstemi",
+      "nameHe": "NSTEMI – אוטם ללא עליית ST",
+      "nameEn": "Non-ST-elevation MI (NSTEMI)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p21",
+        "cad6-coronary:p24",
+        "cad6-coronary:p25",
+        "cad6-coronary:p42"
+      ],
+      "depth": "brief",
+      "gen": "ischemia",
+      "genVariants": [],
+      "real": [],
+      "note": "ACS branch without ST elevation (cad6 p21). Handwritten \"without ST\" is partly unclear. Subendocardial infarction and non-Q-wave MI (ST depression causes, p29) folded here. Gen mapped to ischemia per schema rule (no variant chosen)."
+    },
+    {
+      "id": "old-mi",
+      "nameHe": "אוטם ישן (צלקת MI)",
+      "nameEn": "Old MI (healed MI)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p26",
+        "cad6-coronary:p59"
+      ],
+      "depth": "brief",
+      "gen": "old-mi",
+      "genVariants": [],
+      "real": [],
+      "note": "Deep Q waves (quiz p59, lecturer circled answer). Q waves appear after the event (p26). Territory for old MI is not given in the extracted slides. Scar stages on p23-26 are in mi."
+    },
+    {
+      "id": "anterior-mi",
+      "nameHe": "אוטם קדמי",
+      "nameEn": "Anterior MI (anterior wall)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p27",
+        "cad6-coronary:p60"
+      ],
+      "depth": "full",
+      "gen": "stemi-anterior",
+      "genVariants": [],
+      "real": [
+        "STEMI-ANT"
+      ],
+      "note": "LAD occlusion (anterior or septal), very high mortality (cad6 p27). Quiz answer: V1-V4 (p60, lecturer circled)."
+    },
+    {
+      "id": "inferior-mi",
+      "nameHe": "אוטם תחתון",
+      "nameEn": "Inferior MI (inferior wall)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p27",
+        "cad6-coronary:p61",
+        "cad6-coronary:p64",
+        "ecg2-atrial:p10",
+        "ecg2-atrial:p11"
+      ],
+      "depth": "full",
+      "gen": "stemi-inferior",
+      "genVariants": [],
+      "real": [
+        "STEMI-INF"
+      ],
+      "note": "RCA or RPDA occlusion (cad6 p27). Quiz answer: II, III, aVF (p61, circled). Sample 12-lead strip labelled Inferior (p64; transcript readings partly uncertain). Listed as a bradycardia factor (ecg2 p10)."
+    },
+    {
+      "id": "lateral-mi",
+      "nameHe": "אוטם צדדי",
+      "nameEn": "Lateral MI (lateral wall)",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p27",
+        "cad6-coronary:p62",
+        "cad6-coronary:p66"
+      ],
+      "depth": "full",
+      "gen": "stemi-lateral",
+      "genVariants": [],
+      "real": [],
+      "note": "Circumflex occlusion (cad6 p27). Quiz answer: I, aVL, V5, V6 (p62, circled). Sample strip labelled Lateral on p66 (partly uncertain readings)."
+    },
+    {
+      "id": "anterolateral-mi",
+      "nameHe": "אוטם קדמי-צדדי נרחב",
+      "nameEn": "Antero-lateral (extensive) MI",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p63",
+        "cad6-coronary:p65"
+      ],
+      "depth": "full",
+      "gen": "stemi-anterolateral",
+      "genVariants": [],
+      "real": [],
+      "note": "Quiz answer: V1-V4 plus I, aVL, V5, V6 (p63, circled). Sample strip labelled Anterior-Lateral on p65 (partly uncertain readings)."
+    },
+    {
+      "id": "posterior-mi",
+      "nameHe": "אוטם אחורי",
+      "nameEn": "Posterior MI",
+      "category": "coronary",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p27",
+        "cad6-coronary:p28"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Circumflex and RPDA occlusion (cad6 p27). Lead map p28 marks V1-V3 as posterior region; printed title: tall R wave and ST depression in V1-V3."
+    },
+    {
+      "id": "pericarditis",
+      "nameHe": "פריקרדיטיס",
+      "nameEn": "Pericarditis",
+      "category": "other",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p30",
+        "cad6-coronary:p31",
+        "cad6-coronary:p57"
+      ],
+      "depth": "brief",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "MI complication, printed in red (cad6 p30). Chest-pain features (p57): sudden sharp stabbing pain, relieved by sitting upright, analgesia or anti-inflammatory drugs. Autoimmune wording in handwriting is unclear. Listed as a pulsus paradoxus cause in hemodynamics (folded there)."
+    },
+    {
+      "id": "dressler-syndrome",
+      "nameHe": "תסמונת Dressler",
+      "nameEn": "Dressler syndrome",
+      "category": "other",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p31"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Occurs after AMI, 2-10 weeks after the event (p31). Subfebrile 37.5-38 C, pleuritic chest pain, pericarditis. Usually resolves without intervention; if drugs are needed: colchicine, steroids or NSAIDs."
+    },
+    {
+      "id": "metabolic-syndrome",
+      "nameHe": "תסמונת מטבולית",
+      "nameEn": "Metabolic syndrome",
+      "category": "other",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p14",
+        "cad6-coronary:p15"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Diagnosed with 3 of these (p15): fasting glucose above 100 mg%; central obesity (men over 102 cm, women over 88 cm); dyslipidemia (HDL under 40, TG over 150, or on treatment); BP over 130/85 consistently or on treatment. Modifiable risk factor (p14). Insulin resistance folded here."
+    },
+    {
+      "id": "dyslipidemia",
+      "nameHe": "דיסליפידמיה / כולסטרול גבוה",
+      "nameEn": "Dyslipidemia / hypercholesterolemia",
+      "category": "other",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p14",
+        "cad6-coronary:p15",
+        "cad6-coronary:p19"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Risk factor \"High Cholesterol\" (p14); metabolic-syndrome criterion (p15). Lab targets on p19. Familial hypercholesterolemia footnote (p19). Lifestyle advice (p19); cholesterol-lowering drugs (statins). Targets differ from hemodynamics-tests:p22 (see lipid-profile)."
+    },
+    {
+      "id": "diabetes",
+      "nameHe": "סוכרת",
+      "nameEn": "Diabetes mellitus",
+      "category": "other",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p14",
+        "cad6-coronary:p20",
+        "cad6-coronary:p39",
+        "cad6-coronary:p53"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Risk factor (p14). High sugar damages the intima, promotes platelet aggregation and rapid atherosclerosis (p20). Prevention advice on p20 (treat diabetes, aspirin, antioxidant vitamins, diet, exercise). Diabetics on beta-blockers check glucose (p39); monitor BP and blood sugar (p53)."
+    },
+    {
+      "id": "smoking",
+      "nameHe": "עישון",
+      "nameEn": "Smoking (cigarette use)",
+      "category": "other",
+      "owner": "cond-coronary",
+      "pages": [
+        "cad6-coronary:p14",
+        "cad6-coronary:p16",
+        "cad6-coronary:p53"
+      ],
+      "depth": "full",
+      "gen": null,
+      "genVariants": [],
+      "real": [],
+      "note": "Risk factor (p14). Raises BP and pulse, constricts vessels, damages endothelium, raises clot risk (p16). Patient teaching: stop smoking (p53). Smoking cessation in the ACS protocol (p34, folded here)."
+    }
+  ],
+  "treatments": [
+    {
+      "id": "defibrillation",
+      "nameHe": "דפיברילציה / הפעלת דפיברילטור",
+      "nameEn": "Defibrillation",
+      "category": "electrical",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p16",
+        "ecg3-ventricular:p17",
+        "ecg3-ventricular:p21",
+        "ecg3-ventricular:p24",
+        "ecg3-ventricular:p31",
+        "ecg3-ventricular:p32",
+        "ecg3-ventricular:p34",
+        "ecg2-atrial:p24",
+        "cad6-coronary:p33"
+      ],
+      "depth": "full",
+      "note": "Monophasic 360 J, biphasic 150-200 J (pulse absent). Between shocks: epinephrine or vasopressin, CPR if needed. Safety rules on p32. Monitoring-screen figures on p31 are unlabeled beyond the percentages."
+    },
+    {
+      "id": "cardioversion",
+      "nameHe": "קרדיוורסיה",
+      "nameEn": "Cardioversion",
+      "category": "electrical",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p16",
+        "ecg3-ventricular:p17",
+        "ecg3-ventricular:p33",
+        "ecg2-atrial:p23",
+        "ecg2-atrial:p24",
+        "ecg2-atrial:p37"
+      ],
+      "depth": "full",
+      "note": "Stable-pulse VT with monomorphic QRS (ecg3 p16). Preparation: anticoagulants 2 weeks if arrhythmia over 48 h, stop digoxin 48 h before, 4 h fast, sedation and analgesia, oxygen 100%, suction, crash cart, monitor. 50-360 J. Atrial electrical cardioversion (ecg2 p37): contraindicated with digoxin toxicity or hypokalemia; TEE first if over 48 h. Sinus rhythm restoration goal folded here."
+    },
+    {
+      "id": "cpr",
+      "nameHe": "החייאה (CPR)",
+      "nameEn": "Cardiopulmonary resuscitation (CPR)",
+      "category": "resuscitation",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p24",
+        "ecg3-ventricular:p26",
+        "ecg3-ventricular:p28",
+        "ecg3-ventricular:p29",
+        "ecg3-ventricular:p30",
+        "ecg3-ventricular:p34"
+      ],
+      "depth": "full",
+      "note": "Folded: ventilation (with CPR in VF and asystole) and pulse check (after 2 min or 5 cycles, ecg3 p30). Slide prints 15:2 ratio and 5 cycles over 2 minutes."
+    },
+    {
+      "id": "precordial-thump",
+      "nameHe": "חבטת בית חזה",
+      "nameEn": "Precordial thump",
+      "category": "maneuver",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p16"
+      ],
+      "depth": "brief",
+      "note": "Once, in unstable VT, only when no defibrillator is immediately available."
+    },
+    {
+      "id": "transcutaneous-pacing",
+      "nameHe": "קיצוב חיצוני (Transcutaneous pacing)",
+      "nameEn": "Transcutaneous (external) pacing",
+      "category": "pacing",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p35",
+        "ecg4-pacemakers-blocks:p17",
+        "ecg2-atrial:p11"
+      ],
+      "depth": "full",
+      "note": "Temporary, can be painful. Two external electrodes (front and back), used with the defibrillator, which can also pace. Keeps rate in extreme bradycardia (ecg4 p17)."
+    },
+    {
+      "id": "temporary-pacemaker",
+      "nameHe": "קוצב זמני (transvenous)",
+      "nameEn": "Temporary transvenous pacemaker",
+      "category": "pacing",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg4-pacemakers-blocks:p16",
+        "ecg4-pacemakers-blocks:p18",
+        "ecg4-pacemakers-blocks:p19",
+        "ecg4-pacemakers-blocks:p31"
+      ],
+      "depth": "full",
+      "note": "Folded: endocardial and epicardial lead placement (ecg4 p16) and synchronous vs asynchronous mode (p16, p18-19). Emergencies when no response to atropine, reversible causes, or bridge to permanent pacemaker. Model names on slides: Medtronic 5388 (dual), 5348 (single), PACE 101."
+    },
+    {
+      "id": "permanent-pacemaker",
+      "nameHe": "קוצב קבוע",
+      "nameEn": "Permanent pacemaker",
+      "category": "device",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg4-pacemakers-blocks:p8",
+        "ecg4-pacemakers-blocks:p10",
+        "ecg4-pacemakers-blocks:p16",
+        "ecg4-pacemakers-blocks:p20",
+        "ecg4-pacemakers-blocks:p21",
+        "ecg4-pacemakers-blocks:p22",
+        "ecg4-pacemakers-blocks:p23",
+        "ecg4-pacemakers-blocks:p24",
+        "ecg4-pacemakers-blocks:p25",
+        "ecg4-pacemakers-blocks:p31",
+        "ecg4-pacemakers-blocks:p32",
+        "ecg4-pacemakers-blocks:p37",
+        "ecg2-atrial:p11"
+      ],
+      "depth": "full",
+      "note": "Folded: pacemaker implantation (procedure, ecg4 p8, p10, p22, p32, p37), pacemaker code such as VVI (ecg4 p18). Indications: irreversible causes, no response to drugs. Battery about 10 years, follow-up every 6 months (handwritten)."
+    },
+    {
+      "id": "pacing-sensing",
+      "nameHe": "קיצוב (pacing) וחישה (sensing)",
+      "nameEn": "Pacing and sensing (pacemaker functions)",
+      "category": "pacing",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg4-pacemakers-blocks:p15",
+        "ecg4-pacemakers-blocks:p19",
+        "ecg4-pacemakers-blocks:p32"
+      ],
+      "depth": "full",
+      "note": "Pacing output measured in mA, sensing in mV. These limits are part of the nursing assessment."
+    },
+    {
+      "id": "atrial-pacing",
+      "nameHe": "קיצוב עלייתי",
+      "nameEn": "Atrial pacing",
+      "category": "pacing",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg4-pacemakers-blocks:p26",
+        "ecg4-pacemakers-blocks:p33"
+      ],
+      "depth": "brief",
+      "note": "Electrode placed in the right atrium. Handwritten: after the spike comes a P wave."
+    },
+    {
+      "id": "ventricular-pacing",
+      "nameHe": "קיצוב חדרי",
+      "nameEn": "Ventricular pacing",
+      "category": "pacing",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg4-pacemakers-blocks:p25",
+        "ecg4-pacemakers-blocks:p26",
+        "ecg4-pacemakers-blocks:p33",
+        "ecg4-pacemakers-blocks:p38",
+        "ecg4-pacemakers-blocks:p39"
+      ],
+      "depth": "brief",
+      "note": "Electrode placed in the right ventricle. Practice strip p38 labelled Ventricular Pace. Schema gen key paced-v applies here (treatments have no gen field)."
+    },
+    {
+      "id": "av-sequential-pacing",
+      "nameHe": "קיצוב עלייתי-חדרי (A-V Sequential)",
+      "nameEn": "A-V sequential (dual-chamber) pacing",
+      "category": "pacing",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg4-pacemakers-blocks:p18",
+        "ecg4-pacemakers-blocks:p25",
+        "ecg4-pacemakers-blocks:p26",
+        "ecg4-pacemakers-blocks:p40"
+      ],
+      "depth": "brief",
+      "note": "Electrodes in both atrium and ventricle. p40 strip shows 2 spikes; the slide does not name the mode. Schema gen keys paced-a and paced-av apply to pacing treatments (no gen field on treatments)."
+    },
+    {
+      "id": "crt",
+      "nameHe": "סינכרון מחדש של התכווצות החדרים (CRT)",
+      "nameEn": "Cardiac resynchronization therapy (CRT)",
+      "category": "device",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg4-pacemakers-blocks:p15",
+        "ecg4-pacemakers-blocks:p27",
+        "ecg4-pacemakers-blocks:p28"
+      ],
+      "depth": "full",
+      "note": "Leads in right atrium and right ventricle, plus a lead through the coronary sinus to the left ventricle, or an epicardial left ventricular lead."
+    },
+    {
+      "id": "icd",
+      "nameHe": "דפיברילטור מושתל (ICD)",
+      "nameEn": "Implantable cardioverter defibrillator (ICD)",
+      "category": "device",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p18",
+        "ecg4-pacemakers-blocks:p15",
+        "ecg4-pacemakers-blocks:p20",
+        "ecg4-pacemakers-blocks:p29",
+        "ecg4-pacemakers-blocks:p30"
+      ],
+      "depth": "full",
+      "note": "Folded: wearable cardioverter defibrillator vest (ecg4 p30). Indications: life-threatening arrhythmias, MI with EF 35% or less, nonischemic dilated cardiomyopathy, AF. Battery about 9 years. Combined with antiarrhythmics to cut shocks (ecg4 p29)."
+    },
+    {
+      "id": "maze",
+      "nameHe": "ניתוח מבוך (Maze)",
+      "nameEn": "Maze procedure",
+      "category": "ablation-surgical",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p37",
+        "ecg2-atrial:p39"
+      ],
+      "depth": "full",
+      "note": "Open-heart surgery with atrial incisions producing non-conducting fibrous tissue (ecg3 p37). MAZE surgery with clips placed at specific sites, like ablation scars (ecg2 p39)."
+    },
+    {
+      "id": "ablation",
+      "nameHe": "אבלציה (צריבה)",
+      "nameEn": "Catheter ablation",
+      "category": "ablation-surgical",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p18",
+        "ecg3-ventricular:p38",
+        "hemodynamics-tests:p56",
+        "ecg2-atrial:p8",
+        "ecg2-atrial:p23",
+        "ecg2-atrial:p37"
+      ],
+      "depth": "full",
+      "note": "Burns ectopic foci and accessory pathways (ecg3 p18, p38). Catheter ablation after EPS (ecg2 p37); pathways burned around AV node (p23); anticoagulation about 3 weeks before (p37). Complications: myocardial perforation and tamponade (folded here)."
+    },
+    {
+      "id": "therapeutic-hypothermia",
+      "nameHe": "היפותרמיה טיפולית",
+      "nameEn": "Therapeutic hypothermia",
+      "category": "supportive",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p24"
+      ],
+      "depth": "brief",
+      "note": "After VF: 32-34 degrees within 1 hour of a pulse, for 12-24 hours."
+    },
+    {
+      "id": "icu-care-after-vf",
+      "nameHe": "טיפול נמרץ ומעקב לאחר VF",
+      "nameEn": "ICU care and monitoring after VF",
+      "category": "supportive",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p24"
+      ],
+      "depth": "brief",
+      "note": "Monitoring: body temperature, neurological assessment (folded here), vital signs, glucose, coagulation, electrolytes, cardiac monitor."
+    },
+    {
+      "id": "electrolyte-correction",
+      "nameHe": "תיקון אלקטרוליטים",
+      "nameEn": "Electrolyte correction",
+      "category": "supportive",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p12"
+      ],
+      "depth": "brief",
+      "note": "Treatment for PVC linked to an electrolyte disorder."
+    },
+    {
+      "id": "nursing-care-arrhythmia",
+      "nameHe": "טיפול סיעודי במטופל עם הפרעות קצב",
+      "nameEn": "Nursing care of the patient with arrhythmias",
+      "category": "nursing",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg3-ventricular:p29",
+        "ecg2-atrial:p4"
+      ],
+      "depth": "full",
+      "note": "Monitor CO and vital signs, watch pain, dizziness, fainting, check all medications incl. supplements, search for the cause (coffee, smoking, mental state), teach self-care and family CPR (ecg3 p29). ecg2 p4: q4h checks (edema, capillary refill, vitals, skin, monitor connection, blood-test follow-up, family support)."
+    },
+    {
+      "id": "pacemaker-assessment",
+      "nameHe": "אומדן סיעודי של מטופל עם קוצב",
+      "nameEn": "Nursing assessment of the pacemaker patient",
+      "category": "nursing",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg4-pacemakers-blocks:p32"
+      ],
+      "depth": "full",
+      "note": "Folded: AV delay (programmed AV wait time). Data: model, implant date, pacing and sensing limits. Assess with monitor and ECG for non-sensing and non-pacing, vital signs, site, and hospital stay of at least 24 h after permanent implant."
+    },
+    {
+      "id": "pacemaker-patient-teaching",
+      "nameHe": "הדרכת מטופל ומשפחה (קוצב)",
+      "nameEn": "Nursing interventions and patient and family teaching (pacemaker)",
+      "category": "nursing",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg4-pacemakers-blocks:p32",
+        "ecg4-pacemakers-blocks:p37"
+      ],
+      "depth": "full",
+      "note": "Limit movement to prevent lead displacement. Teach: device purpose, when and whom to report, wound care (report hematoma), magnetic fields (home, work, airports, MRI, car alarm), carry the card, check pulse daily at the same time, avoid pressure on the device and heavy lifting. Call the doctor for dyspnea, dizziness, fainting, chest pain, prolonged hiccups."
+    },
+    {
+      "id": "revascularization",
+      "nameHe": "פתיחת הסתימות (Revascularization / PCI)",
+      "nameEn": "Revascularization (opening blockages, incl. PCI)",
+      "category": "reperfusion",
+      "owner": "treat-coronary",
+      "pages": [
+        "hemodynamics-tests:p43",
+        "hemodynamics-tests:p49",
+        "ecg3-ventricular:p36",
+        "cad6-coronary:p34",
+        "cad6-coronary:p48",
+        "cad6-coronary:p49",
+        "cad6-coronary:p50"
+      ],
+      "depth": "mention",
+      "note": "Umbrella for opening blockages. Catheterization helps decide if blockages can be opened (hemodynamics p43). PCI (cad6 p48-50) and CABG (cad6 p48) have own entries. ecg3 p36 VF-during-PCI strip has no explanation."
+    },
+    {
+      "id": "nursing-before-catheterization",
+      "nameHe": "טיפול סיעודי לפני צנתור",
+      "nameEn": "Nursing care before cardiac catheterization",
+      "category": "nursing",
+      "owner": "treat-coronary",
+      "pages": [
+        "hemodynamics-tests:p44",
+        "hemodynamics-tests:p45",
+        "hemodynamics-tests:p51"
+      ],
+      "depth": "full",
+      "note": "Admit 12-24 h before, teach 8-12 h before. Iodine allergy: steroids and antihistamines. Fluids, ECG, labs (renal, coagulation, CBC, electrolytes). IV, vital signs, monitor, resuscitation cart. Assess anxiety."
+    },
+    {
+      "id": "nursing-after-catheterization",
+      "nameHe": "טיפול סיעודי אחרי צנתור והדרכה לשחרור",
+      "nameEn": "Nursing care after cardiac catheterization",
+      "category": "nursing",
+      "owner": "treat-coronary",
+      "pages": [
+        "hemodynamics-tests:p46",
+        "hemodynamics-tests:p52",
+        "hemodynamics-tests:p53",
+        "hemodynamics-tests:p54",
+        "hemodynamics-tests:p55"
+      ],
+      "depth": "full",
+      "note": "Bed rest 2-6 h (2-3 h with closure device). Pressure dressing 24 h. Check site, pulses, colour, BP and pulse at set intervals, compare limbs. Discharge teaching folded here (p55): no sauna or baths for 48 h, return to work only with approval, call ambulance if bleeding."
+    },
+    {
+      "id": "nursing-problems-teaching",
+      "nameHe": "בעיות סיעודיות ותחומי הדרכה למטופל לבבי",
+      "nameEn": "Nursing problems and patient-teaching areas (cardiac patient)",
+      "category": "nursing",
+      "owner": "treat-coronary",
+      "pages": [
+        "hemodynamics-tests:p20"
+      ],
+      "depth": "full",
+      "note": "Teaching: medications, nutrition, BP and glucose monitoring, disease signs, activity, sleep, self-image, support, sexual relations, avoiding stress. Folded: Valsalva mechanism (named only in this list, p20)."
+    },
+    {
+      "id": "treat-underlying-cause",
+      "nameHe": "טיפול בסיבה",
+      "nameEn": "Treating the underlying cause",
+      "category": "supportive",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg2-atrial:p11",
+        "ecg2-atrial:p19"
+      ],
+      "depth": "brief",
+      "note": "Treat the cause first (ecg2 p19). If no cause is found the arrhythmia often resolves without intervention. If drugs are needed, antiarrhythmic classes are used. First-line item on the symptoms/treatment slide (p11)."
+    },
+    {
+      "id": "vagal-maneuvers",
+      "nameHe": "תמרוני גירוי עצב הוואגוס",
+      "nameEn": "Vagal maneuvers (vagus stimulation)",
+      "category": "maneuver",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg2-atrial:p8",
+        "ecg2-atrial:p10",
+        "ecg2-atrial:p23",
+        "ecg2-atrial:p31"
+      ],
+      "depth": "full",
+      "note": "First treatment step for SVT (p31). Carotid massage (risk of emboli), breath holding, cold water on face, bearing-down movement; lowers HR (p23). Used for tachycardia (p8). Vagal stimulation also appears as a bradycardia cause (p10)."
+    },
+    {
+      "id": "fluid-intake",
+      "nameHe": "נוזלים (IV ודרך הפה)",
+      "nameEn": "Fluids (IV and oral)",
+      "category": "supportive",
+      "owner": "treat-rhythm",
+      "pages": [
+        "ecg2-atrial:p8",
+        "ecg2-atrial:p11"
+      ],
+      "depth": "brief",
+      "note": "Increase fluid intake in POTS (p8). Treatment for symptoms of bradycardia: treat the cause, fluids (p11)."
+    },
+    {
+      "id": "oxygen-therapy",
+      "nameHe": "טיפול בחמצן",
+      "nameEn": "Oxygen therapy",
+      "category": "supportive",
+      "owner": "treat-coronary",
+      "pages": [
+        "cad6-coronary:p33",
+        "cad6-coronary:p35",
+        "cad6-coronary:p47",
+        "cad6-coronary:p57"
+      ],
+      "depth": "full",
+      "note": "Goal: increase O2 delivery to the myocardium. Dose 2-4 L/min (p33); 2 L/min via nasal glasses in ACS nursing (p47). Given only with hypoxemia (p35), because unneeded O2 raises afterload. SpO2 target above 90% (p33). Monitor respiratory rate, skin colour, SpO2. Angina is relieved by O2 (p57). Hypoxemia folded here."
+    },
+    {
+      "id": "thrombolysis",
+      "nameHe": "טיפול טרומבוליטי (המסת קריש)",
+      "nameEn": "Thrombolysis (thrombolytic therapy)",
+      "category": "reperfusion",
+      "owner": "treat-coronary",
+      "pages": [
+        "cad6-coronary:p34",
+        "cad6-coronary:p44",
+        "cad6-coronary:p45",
+        "cad6-coronary:p46",
+        "cad6-coronary:p49"
+      ],
+      "depth": "full",
+      "note": "Indications (p45): chest pain over 20 min not relieved by nitroglycerin, ST elevation, under 6 h from onset. Absolute contraindications (p45): active bleeding or tendency, past hemorrhagic stroke or intracranial vessel malformation, major surgery or recent trauma, uncontrolled HTN (handwritten: after balancing), pregnancy. Decision within 30 min of arrival (p34). Nursing (p46): venous line and blood tests, continuous BP estimation, monitor, watch for bleeding (HCT/HB). Agents in thrombolytics."
+    },
+    {
+      "id": "pci",
+      "nameHe": "צנתור טרנסלומינלי / PCI",
+      "nameEn": "Percutaneous coronary intervention (PCI, PTCA + stent)",
+      "category": "reperfusion",
+      "owner": "treat-coronary",
+      "pages": [
+        "cad6-coronary:p34",
+        "cad6-coronary:p42",
+        "cad6-coronary:p48",
+        "cad6-coronary:p49",
+        "cad6-coronary:p50"
+      ],
+      "depth": "full",
+      "note": "Guidewire and catheter through the blockage; balloon inflated for seconds and deflated, possibly repeated with other sizes; goal stenosis about 20%; stent left in place (p48-49). Within 60 min of arrival (p34). After: days in cardiac ICU, IV heparin, GP IIb/IIIa, bleeding monitoring (p49). Intra- and post-procedure complications on p50 folded here (vessel constriction or tear, sudden closure, renal injury, VT, cardiac arrest, bleeding). Coronary stent implantation folded here."
+    },
+    {
+      "id": "cabg",
+      "nameHe": "ניתוח עוקף עורקים כליליים (CABG)",
+      "nameEn": "Coronary artery bypass graft surgery (CABG)",
+      "category": "reperfusion",
+      "owner": "treat-coronary",
+      "pages": [
+        "cad6-coronary:p48"
+      ],
+      "depth": "brief",
+      "note": "Surgical reperfusion: a vein graft is sewn in to bypass the blocked coronary artery (p48, before/after image). Off-pump (OPCAB) and minimally invasive techniques are named only (folded here)."
+    },
+    {
+      "id": "acs-immediate-care",
+      "nameHe": "טיפול מיידי באירוע כלילי חריף (ACS)",
+      "nameEn": "Immediate ACS / MI care bundle",
+      "category": "nursing",
+      "owner": "treat-coronary",
+      "pages": [
+        "cad6-coronary:p32",
+        "cad6-coronary:p33",
+        "cad6-coronary:p34",
+        "cad6-coronary:p36"
+      ],
+      "depth": "full",
+      "note": "Checklist (p33): hemodynamic assessment, defibrillation if needed; ECG within 10 min of pain report; close vitals and rest; pain treatment (analgesics, aspirin); SpO2 above 90%; repeat medication and vitals every 5 min; no nitrates for 24-48 h after a PDE5 inhibitor. Protocol (p34): MONA with beta-blockers, ACEI/ARB, anticoagulants, catheterization within 60 min or thrombolysis within 30 min, ICU admission, bed rest 12-24 h, statins, smoking cessation (folded here). Care goals on p32."
+    },
+    {
+      "id": "nursing-care-acs",
+      "nameHe": "טיפול סיעודי במטופל עם ACS",
+      "nameEn": "Nursing care of the patient with ACS",
+      "category": "nursing",
+      "owner": "treat-coronary",
+      "pages": [
+        "cad6-coronary:p47"
+      ],
+      "depth": "full",
+      "note": "Nursing steps (p47): high sitting position; stop activity during pain; check new symptoms; vitals including respiration; ECG; nitroglycerin; O2 2 L/min via nasal glasses; assess anxiety; teach anxiety prevention, understanding treatment, reporting of pain, complications, self-care, risk-factor control, follow-up, controlled exercise with rest. Anxiety reduction (music therapy, guided imagery) folded here. Red bubble: chest pain not relieved within 15 min of approved home treatment needs emergency or doctor."
+    },
+    {
+      "id": "cardiac-rehabilitation",
+      "nameHe": "שיקום לב",
+      "nameEn": "Cardiac rehabilitation",
+      "category": "supportive",
+      "owner": "treat-coronary",
+      "pages": [
+        "cad6-coronary:p51",
+        "cad6-coronary:p52"
+      ],
+      "depth": "full",
+      "note": "Three stages (p51-52): (1) in hospital after the acute phase, self-care education and symptom recognition; (2) 4-6 weeks to 6 months of sessions with physicians, dietitians, physiotherapists and nurses; (3) maintenance. Nurse teaches a healthy lifestyle throughout. Stress-test goal (folded earlier) is refolded here."
+    },
+    {
+      "id": "lifestyle-education-acs",
+      "nameHe": "הדרכה לאורח חיים ופעילות לאחר ACS / MI",
+      "nameEn": "Lifestyle and activity teaching after ACS / MI",
+      "category": "nursing",
+      "owner": "treat-coronary",
+      "pages": [
+        "cad6-coronary:p53",
+        "cad6-coronary:p54",
+        "cad6-coronary:p55"
+      ],
+      "depth": "full",
+      "note": "Avoid exertion that causes pain, fatigue or dyspnea; avoid very hot, cold or windy weather; lose weight; stop smoking; small slow healthy meals; adherence; monitor BP and blood sugar; stress reduction (p53). Daily walks: increase duration then intensity; no activity right after eating (p54). Call doctor for dyspnea, fainting, edema, fast or slow arrhythmias. Avoid NSAIDs (p54). Sexual activity once able to walk 1 km or climb stairs (handwritten correction: 3 floors). Printed weekly guideline 150 min moderate plus 75 min vigorous plus strength twice weekly (p55)."
+    },
+    {
+      "id": "lifestyle-modification",
+      "nameHe": "שינוי אורח חיים (גורמי סיכון)",
+      "nameEn": "Lifestyle modification (risk factors: HTN, dyslipidemia, diabetes)",
+      "category": "supportive",
+      "owner": "treat-coronary",
+      "pages": [
+        "cad6-coronary:p18",
+        "cad6-coronary:p19",
+        "cad6-coronary:p20"
+      ],
+      "depth": "full",
+      "note": "Hypertension (p18): stop smoking, healthy weight, less sodium and more fiber, avoid alcohol, more exercise, avoid stress. Dyslipidemia (p19): diet high in soluble fiber and low in saturated fat, avoid sweets and alcohol, dietitian referral, exercise. Diabetes (p20): diet and exercise."
+    }
+  ],
+  "medications": [
+    {
+      "id": "antiarrhythmic-classes",
+      "nameHe": "תרופות להפרעות קצב (טבלת Class I-IV)",
+      "nameEn": "Antiarrhythmic drugs (Class I-IV table)",
+      "category": "antiarrhythmic",
+      "drugClass": "Class I-IV (Vaughan-Williams table)",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p14",
+        "ecg3-ventricular:p25",
+        "ecg2-atrial:p19",
+        "ecg2-atrial:p23",
+        "ecg2-atrial:p39"
+      ],
+      "depth": "full",
+      "note": "Table of action, indications and examples per class (ecg3 p25). Atrial antiarrhythmic classes (ecg2 p19): sodium-channel, beta-blockers, potassium-channel, Ca-blockers, others. Options for atrial arrhythmias (ecg2 p39): sotalol, amiodarone, flecainide, ibutilide, propafenone (flecainide and ibutilide folded here). Generic antiarrhythmic drugs (ecg4 p29) folded here."
+    },
+    {
+      "id": "class-i-antiarrhythmics",
+      "nameHe": "Class I – מייצבי קרום",
+      "nameEn": "Class I antiarrhythmics",
+      "category": "antiarrhythmic",
+      "drugClass": "Class I (IA, IB, IC)",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p25",
+        "ecg2-atrial:p19"
+      ],
+      "depth": "brief",
+      "note": "Stabilise membranes, reduce automaticity. Danger: QT prolongation and bradycardia. Indications: PVC, SVT, VT, VF. Folded: lidocaine (IB), propafenone (IC)."
+    },
+    {
+      "id": "beta-blockers",
+      "nameHe": "חוסמי בטא (Class II)",
+      "nameEn": "Beta-blockers (Class II)",
+      "category": "rate-control",
+      "drugClass": "Class II antiarrhythmic (beta-blocker)",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p12",
+        "ecg3-ventricular:p20",
+        "ecg3-ventricular:p25",
+        "ecg4-pacemakers-blocks:p3",
+        "hemodynamics-tests:p12",
+        "hemodynamics-tests:p26",
+        "hemodynamics-tests:p37",
+        "ecg2-atrial:p8",
+        "ecg2-atrial:p10",
+        "ecg2-atrial:p11",
+        "ecg2-atrial:p19",
+        "ecg2-atrial:p31",
+        "cad6-coronary:p18",
+        "cad6-coronary:p34",
+        "cad6-coronary:p39"
+      ],
+      "depth": "full",
+      "note": "Slow AV conduction. Indications: tachyarrhythmias, VT, SVT (ecg3 p25). Persistent PVC over 24 h (ecg3 p12). Tachycardia treatment by cause (ecg2 p8). Bradycardia cause (ecg2 p10). ACS and HTN use (cad6 p18, p34, p39) is cross-owner (meds-coronary). Alpha blockers (HTN list) folded here. Diabetics check glucose; selective agents only in lung disease (cad6 p39)."
+    },
+    {
+      "id": "class-iii-antiarrhythmics",
+      "nameHe": "Class III – מאריכי רה-פולריזציה",
+      "nameEn": "Class III antiarrhythmics",
+      "category": "antiarrhythmic",
+      "drugClass": "Class III",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p25"
+      ],
+      "depth": "brief",
+      "note": "Prolong repolarization, help contraction of ischemic cells. Indications: VF, VT, PVC."
+    },
+    {
+      "id": "amiodarone",
+      "nameHe": "אמיודרון (פרוקור)",
+      "nameEn": "Amiodarone (Procor)",
+      "category": "antiarrhythmic",
+      "drugClass": "Class III",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p16",
+        "ecg3-ventricular:p17",
+        "ecg3-ventricular:p18",
+        "ecg3-ventricular:p25",
+        "ecg2-atrial:p8",
+        "ecg2-atrial:p10",
+        "ecg2-atrial:p19",
+        "ecg2-atrial:p31",
+        "ecg2-atrial:p39"
+      ],
+      "depth": "brief",
+      "note": "Stable monomorphic VT with HF or MI (ecg3 p16). Exam scenario (p17). EF above 35% gets amiodarone, below 35% gets ICD (p18). Wide-QRS tachycardia (ecg2 p8). Bradycardia cause (p10). Flutter treatment (p31). Antiarrhythmic option for atrial arrhythmias (p39)."
+    },
+    {
+      "id": "dronedarone",
+      "nameHe": "דרונדרון",
+      "nameEn": "Dronedarone",
+      "category": "antiarrhythmic",
+      "drugClass": "Class III",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p25"
+      ],
+      "depth": "brief",
+      "note": "Not to be given to patients with HF."
+    },
+    {
+      "id": "sotalol",
+      "nameHe": "סוטלול",
+      "nameEn": "Sotalol",
+      "category": "antiarrhythmic",
+      "drugClass": "Class II / Class III",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p16",
+        "ecg3-ventricular:p25",
+        "ecg2-atrial:p8",
+        "ecg2-atrial:p19",
+        "ecg2-atrial:p39"
+      ],
+      "depth": "brief",
+      "note": "Stable monomorphic VT without MI or HF (p16). Listed under both Class II and Class III (p25)."
+    },
+    {
+      "id": "procainamide",
+      "nameHe": "פרוקאינאמיד (פרונסטיל)",
+      "nameEn": "Procainamide (Pronestil)",
+      "category": "antiarrhythmic",
+      "drugClass": "Class IA",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p16",
+        "ecg3-ventricular:p25",
+        "ecg2-atrial:p8"
+      ],
+      "depth": "brief",
+      "note": "Stable monomorphic VT without MI or HF (p16)."
+    },
+    {
+      "id": "calcium-channel-blockers",
+      "nameHe": "חוסמי תעלות סידן (Class IV)",
+      "nameEn": "Calcium channel blockers (Class IV)",
+      "category": "rate-control",
+      "drugClass": "Class IV",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p25",
+        "ecg4-pacemakers-blocks:p3",
+        "ecg2-atrial:p8",
+        "ecg2-atrial:p10",
+        "ecg2-atrial:p19",
+        "ecg2-atrial:p23",
+        "ecg2-atrial:p31",
+        "cad6-coronary:p18"
+      ],
+      "depth": "brief",
+      "note": "Reduce automaticity in AV and SA node; lengthen AV refractory time. Indications SVT, AF (ecg3 p25). Narrow-QRS tachycardia treatment (ecg2 p8). Given with adenosine for SVT (p23); listed in flutter treatment (p31). HTN drug class (cad6 p18). Cause of AV block (ecg4 p3)."
+    },
+    {
+      "id": "doac",
+      "nameHe": "DOAC – אנטיקואגולנטים חדשים",
+      "nameEn": "Direct oral anticoagulants (DOAC / new anticoagulants)",
+      "category": "anticoagulant",
+      "drugClass": "DOAC (new anticoagulants)",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p25",
+        "ecg2-atrial:p39",
+        "cad6-coronary:p34",
+        "cad6-coronary:p43"
+      ],
+      "depth": "brief",
+      "note": "Antiarrhythmic table row (ecg3 p25). New oral anticoagulants named on ecg2 p39 (Eliquis, Xarelto, Pradaxa). ACS protocol and names on cad6 p34 and p43 (Lixiana, Xarelto, Eliquis, Pradaxa; listing order on p43 does not match the images). Cross-owner with ACS content."
+    },
+    {
+      "id": "anticoagulants",
+      "nameHe": "נוגדי קרישה",
+      "nameEn": "Anticoagulants",
+      "category": "anticoagulant",
+      "drugClass": "Anticoagulant",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p25",
+        "ecg3-ventricular:p33",
+        "ecg2-atrial:p37",
+        "ecg2-atrial:p39"
+      ],
+      "depth": "brief",
+      "note": "Before cardioversion for arrhythmia over 48 h, given for 2 weeks (ecg3 p33). Atrial procedures: about 3 weeks of warfarin, INR 2-3 (ecg2 p37). Patients must report any bleeding, even when brushing teeth (ecg2 p39). Bleeding is the main risk (folded here)."
+    },
+    {
+      "id": "digoxin",
+      "nameHe": "דיגוקסין (דיגיטליס)",
+      "nameEn": "Digoxin (Digitalis)",
+      "category": "rate-control",
+      "drugClass": "Digitalis (cardiac glycoside)",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p4",
+        "ecg3-ventricular:p33",
+        "ecg4-pacemakers-blocks:p3",
+        "ecg5-electrolytes:p5",
+        "ecg5-electrolytes:p6",
+        "hemodynamics-tests:p12",
+        "ecg2-atrial:p12",
+        "ecg2-atrial:p19",
+        "ecg2-atrial:p23",
+        "ecg2-atrial:p31",
+        "ecg2-atrial:p37",
+        "cad6-coronary:p29"
+      ],
+      "depth": "brief",
+      "note": "Digitalis toxicity possible with low potassium (ecg5 p5, last word uncertain). Stop 48 h before cardioversion (ecg2 p37). Not given in SVT because onset is late (ecg2 p23). Antiarrhythmic class listing (ecg2 p19). Flutter treatment (p31). Cause of PVC and AV block. Also on ecg2 p12 printed line (sinus arrhythmia). ST-depression side effect (cad6 p29)."
+    },
+    {
+      "id": "epinephrine",
+      "nameHe": "אפינפרין (אדרנלין)",
+      "nameEn": "Epinephrine (adrenaline)",
+      "category": "vasoactive",
+      "drugClass": "Catecholamine",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p26",
+        "ecg3-ventricular:p34",
+        "hemodynamics-tests:p12"
+      ],
+      "depth": "brief",
+      "note": "IV epinephrine in asystole. Between defibrillation shocks. Positive chronotrope (raises pulse)."
+    },
+    {
+      "id": "atropine",
+      "nameHe": "אטרופין",
+      "nameEn": "Atropine",
+      "category": "other",
+      "drugClass": "Anticholinergic",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p26",
+        "ecg4-pacemakers-blocks:p16",
+        "ecg2-atrial:p11"
+      ],
+      "depth": "mention",
+      "note": "IV atropine in asystole (ecg3 p26). IV atropine treatment for bradycardia (ecg2 p11). Temporary pacing is for patients who do not respond to it (ecg4 p16)."
+    },
+    {
+      "id": "vasopressin",
+      "nameHe": "וזופרסין (תרופות וזופרסוריות)",
+      "nameEn": "Vasopressin / vasopressor medications",
+      "category": "vasoactive",
+      "drugClass": "Vasopressor",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p26",
+        "ecg3-ventricular:p34"
+      ],
+      "depth": "mention",
+      "note": "IV vasopressors in asystole (p26). Vasopressin between shocks in defibrillation (p34). Folded: generic vasopressor medications."
+    },
+    {
+      "id": "isoproterenol",
+      "nameHe": "איזופרוטרנול IV",
+      "nameEn": "Isoproterenol (IV)",
+      "category": "vasoactive",
+      "drugClass": "Catecholamine (beta-agonist)",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p20"
+      ],
+      "depth": "brief",
+      "note": "Part of Torsade de Pointes treatment. Not given with ischemia or HTN."
+    },
+    {
+      "id": "magnesium",
+      "nameHe": "מגנזיום IV",
+      "nameEn": "Magnesium (IV)",
+      "category": "electrolyte",
+      "drugClass": "Electrolyte",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p20"
+      ],
+      "depth": "mention",
+      "note": "First-line in Torsade de Pointes (IV)."
+    },
+    {
+      "id": "sedatives",
+      "nameHe": "תרופות הרגעה",
+      "nameEn": "Sedatives and calming drugs",
+      "category": "other",
+      "drugClass": "Sedative",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg3-ventricular:p33",
+        "hemodynamics-tests:p39",
+        "hemodynamics-tests:p51",
+        "hemodynamics-tests:p53"
+      ],
+      "depth": "brief",
+      "note": "Given before cardioversion, before catheterization (mild sedation), and before PET (check given). Bed rest after catheterization lasts until sedative wears off."
+    },
+    {
+      "id": "analgesics",
+      "nameHe": "נוגדי כאב (Analgesics)",
+      "nameEn": "Analgesics",
+      "category": "analgesic",
+      "drugClass": "Analgesic",
+      "owner": "meds-coronary",
+      "pages": [
+        "ecg3-ventricular:p33",
+        "hemodynamics-tests:p53",
+        "cad6-coronary:p33",
+        "cad6-coronary:p36",
+        "cad6-coronary:p57"
+      ],
+      "depth": "mention",
+      "note": "Given before cardioversion and after catheterization if pain (ecg3 p33, hemodynamics p53). ACS analgesics in the immediate care bundle (cad6 p33) and morphine for pain not relieved by nitro (cad6 p36). Antacids (chest-pain table, cad6 p57) folded here."
+    },
+    {
+      "id": "dobutamine",
+      "nameHe": "דובוטמין",
+      "nameEn": "Dobutamine",
+      "category": "vasoactive",
+      "drugClass": "Pharmacological stress agent (catecholamine)",
+      "owner": "meds-coronary",
+      "pages": [
+        "hemodynamics-tests:p25"
+      ],
+      "depth": "brief",
+      "note": "Pharmacological stress echo for patients who cannot exercise. Raises pulse."
+    },
+    {
+      "id": "dipyridamole",
+      "nameHe": "דיפירידמול",
+      "nameEn": "Dipyridamole",
+      "category": "other",
+      "drugClass": "Pharmacological stress agent",
+      "owner": "meds-coronary",
+      "pages": [
+        "hemodynamics-tests:p25",
+        "hemodynamics-tests:p26"
+      ],
+      "depth": "brief",
+      "note": "Pharmacological stress agent. Stop 24-48 h before a stress test."
+    },
+    {
+      "id": "corticosteroids",
+      "nameHe": "סטרואידים (premedication לחומר ניגוד)",
+      "nameEn": "Corticosteroids (contrast-allergy premedication)",
+      "category": "other",
+      "drugClass": "Corticosteroid",
+      "owner": "meds-coronary",
+      "pages": [
+        "hemodynamics-tests:p37",
+        "hemodynamics-tests:p45",
+        "cad6-coronary:p31"
+      ],
+      "depth": "brief",
+      "note": "Given with antihistamines to iodine-sensitive patients before CT or catheterization."
+    },
+    {
+      "id": "antihistamines",
+      "nameHe": "אנטיהיסטמינים (premedication לחומר ניגוד)",
+      "nameEn": "Antihistamines (contrast-allergy premedication)",
+      "category": "other",
+      "drugClass": "Antihistamine",
+      "owner": "meds-coronary",
+      "pages": [
+        "hemodynamics-tests:p37",
+        "hemodynamics-tests:p45"
+      ],
+      "depth": "brief",
+      "note": "Given with steroids to iodine-sensitive patients before CT or catheterization."
+    },
+    {
+      "id": "iodinated-contrast",
+      "nameHe": "חומר ניגוד (יודי)",
+      "nameEn": "Iodinated contrast media",
+      "category": "other",
+      "drugClass": "Contrast agent",
+      "owner": "meds-coronary",
+      "pages": [
+        "hemodynamics-tests:p37",
+        "hemodynamics-tests:p42",
+        "hemodynamics-tests:p45",
+        "hemodynamics-tests:p47",
+        "hemodynamics-tests:p50",
+        "hemodynamics-tests:p51"
+      ],
+      "depth": "brief",
+      "note": "Used in CT and catheterization. Causes heat wave, metallic taste, nausea and pulse drop (p37), or brief HR rise (p51). Contrast reaction is a catheterization complication."
+    },
+    {
+      "id": "radioisotopes",
+      "nameHe": "רדיואיזוטופים (רדיו-טרייסרים)",
+      "nameEn": "Radioisotopes (radiotracers)",
+      "category": "other",
+      "drugClass": "Radiotracer",
+      "owner": "meds-coronary",
+      "pages": [
+        "hemodynamics-tests:p32",
+        "hemodynamics-tests:p39",
+        "hemodynamics-tests:p40"
+      ],
+      "depth": "brief",
+      "note": "Unstable atoms emitting gamma rays, picked up by a camera. In PET one tracer checks perfusion, another glucose metabolism. Wait 1 h after isotope. Could move to tests owner."
+    },
+    {
+      "id": "nitrates",
+      "nameHe": "ניטרטים",
+      "nameEn": "Nitrates",
+      "category": "nitrate",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p23",
+        "cad6-coronary:p37",
+        "cad6-coronary:p38"
+      ],
+      "depth": "full",
+      "note": "Standard treatment for angina (p37). Reduce preload (venous dilation); at high doses also dilate arteries (lower afterload); reduce O2 consumption; prevent coronary spasm. Not with low BP (p37) and not with PDE5 inhibitors (p33, p38). Specific drug: nitroglycerin.",
+      "drugClass": "Nitrates"
+    },
+    {
+      "id": "nitroglycerin",
+      "nameHe": "ניטרוגליצרין",
+      "nameEn": "Nitroglycerin (NTG)",
+      "category": "nitrate",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p2",
+        "cad6-coronary:p9",
+        "cad6-coronary:p10",
+        "cad6-coronary:p23",
+        "cad6-coronary:p33",
+        "cad6-coronary:p34",
+        "cad6-coronary:p36",
+        "cad6-coronary:p37",
+        "cad6-coronary:p38",
+        "cad6-coronary:p45",
+        "cad6-coronary:p47",
+        "cad6-coronary:p54",
+        "cad6-coronary:p57"
+      ],
+      "depth": "full",
+      "note": "Forms (p37): sublingual spray 400 mcg, tablets, transdermal patch 0.6 mg/h replaced every 12-14 h. Up to 3 tablets 5 min apart. Side effects: facial flush, throbbing headache, hypotension, tachycardia. Keep in original container; replace stored supply every 6 months. Letter N in ACS protocol (p33-34). Handwritten note on p2 is uncertain and skipped.",
+      "drugClass": "Nitrate (vasodilator)"
+    },
+    {
+      "id": "aspirin",
+      "nameHe": "אספירין (חומצה אצטילסליצילית)",
+      "nameEn": "Aspirin (acetylsalicylic acid)",
+      "category": "antiplatelet",
+      "owner": "meds-coronary",
+      "pages": [
+        "ecg2-atrial:p39",
+        "cad6-coronary:p20",
+        "cad6-coronary:p33",
+        "cad6-coronary:p34",
+        "cad6-coronary:p40"
+      ],
+      "depth": "full",
+      "note": "Chewed on arrival and at discharge (p34). Antiplatelet dose 75-100 mg/day (p40). Irreversible platelet inhibition: effect about 8 days, stop before surgery (p40). Not recommended as prophylaxis because of bleeding (p40). In women reduces stroke, not MI (p40). May replace warfarin in high bleeding tendency (ecg2 p39). Discrepancy: printed 600 mg (p34) vs handwritten 300 mg (p33, partly unclear). Letter A in ACS protocol. Diabetes prevention (p20).",
+      "drugClass": "Antiplatelet (COX inhibitor)"
+    },
+    {
+      "id": "heparin",
+      "nameHe": "הפרין",
+      "nameEn": "Heparin",
+      "category": "anticoagulant",
+      "owner": "meds-coronary",
+      "pages": [
+        "ecg2-atrial:p39",
+        "cad6-coronary:p49"
+      ],
+      "depth": "brief",
+      "note": "Initial anticoagulant together with enoxaparin (Clexane) at the start of Coumadin therapy (ecg2 p39). IV heparin after PCI (cad6 p49). Enoxaparin folded here. The thrombin-type agent listed on p49 is unclear and folded here.",
+      "drugClass": "Heparin (anticoagulant)"
+    },
+    {
+      "id": "gp-iib-iiia-inhibitors",
+      "nameHe": "מעכבי GP IIb/IIIa",
+      "nameEn": "Glycoprotein IIb/IIIa inhibitors (abciximab, eptifibatide, tirofiban)",
+      "category": "antiplatelet",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p42",
+        "cad6-coronary:p49"
+      ],
+      "depth": "full",
+      "note": "Prevent platelet adhesion. Used in NSTEMI and unstable angina before PCI (p42) and given after PCI (p49). IV only; clearance depends on kidney function; side effect bleeding (p42). Slide spelling \"Tirobifan\" kept as printed.",
+      "drugClass": "GP IIb/IIIa antagonist"
+    },
+    {
+      "id": "thienopyridines",
+      "nameHe": "תיאנופירידינים (נוגדי טסיות)",
+      "nameEn": "Thienopyridines (clopidogrel, prasugrel)",
+      "category": "antiplatelet",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p41"
+      ],
+      "depth": "full",
+      "note": "Add-on to aspirin in patients at risk of MI and during surgical interventions. Blocks platelet activation. Side effect: bleeding (p41). Duration printed blank. Prasugrel (Effient) folded here. Clopidogrel has its own entry (stent rule).",
+      "drugClass": "Thienopyridine (P2Y12 inhibitor)"
+    },
+    {
+      "id": "clopidogrel",
+      "nameHe": "קלופידוגרל (Plavix)",
+      "nameEn": "Clopidogrel (Plavix)",
+      "category": "antiplatelet",
+      "owner": "meds-coronary",
+      "pages": [
+        "ecg2-atrial:p39",
+        "cad6-coronary:p41"
+      ],
+      "depth": "brief",
+      "note": "Must be given together with anticoagulation to patients who have a stent placed in a general artery (ecg2 p39). Thienopyridine class on p41.",
+      "drugClass": "Thienopyridine"
+    },
+    {
+      "id": "thrombolytics",
+      "nameHe": "תרופות טרומבוליטיות (פיברינוליטיות)",
+      "nameEn": "Thrombolytic agents (fibrinolytics)",
+      "category": "thrombolytic",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p44",
+        "cad6-coronary:p45",
+        "cad6-coronary:p46"
+      ],
+      "depth": "full",
+      "note": "Agents (p44): alteplase (Activase, IV TPA), reteplase (r-PA), tenecteplase (TNKase). Dissolve clots; main risk is bleeding (p44). Used in thrombolysis (treatment entry). Alteplase, reteplase and tenecteplase folded here. TPA appears only in a low-confidence handwritten note on p49.",
+      "drugClass": "Thrombolytic (fibrinolytic)"
+    },
+    {
+      "id": "morphine",
+      "nameHe": "מורפין",
+      "nameEn": "Morphine",
+      "category": "analgesic",
+      "owner": "meds-coronary",
+      "pages": [
+        "ecg2-atrial:p12",
+        "cad6-coronary:p23",
+        "cad6-coronary:p34",
+        "cad6-coronary:p36",
+        "cad6-coronary:p57"
+      ],
+      "depth": "full",
+      "note": "MI pain is relieved only by opioids (p23). Used for pain that does not respond to nitro (p36). Reduces myocardial O2 consumption. Possible vomiting, respiratory depression, hypotension, bradycardia (p34). Letter M in ACS protocol. Relieves MI pain with cardiac drugs (p57). ecg2 p12 pairs morphine with digoxin on a printed line (link unclear).",
+      "drugClass": "Opioid analgesic"
+    },
+    {
+      "id": "nsaids",
+      "nameHe": "NSAIDs (נוגדי דלקת שאינם סטרואידים)",
+      "nameEn": "NSAIDs (non-steroidal anti-inflammatory drugs)",
+      "category": "analgesic",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p31",
+        "cad6-coronary:p54"
+      ],
+      "depth": "brief",
+      "note": "Avoid after MI: they raise the risk of MI, stroke and heart failure (p54). Drug option for Dressler syndrome if treatment is needed (p31).",
+      "drugClass": "NSAID"
+    },
+    {
+      "id": "colchicine",
+      "nameHe": "קולכיצין",
+      "nameEn": "Colchicine",
+      "category": "other",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p31"
+      ],
+      "depth": "brief",
+      "note": "Drug option for Dressler syndrome if intervention is needed (p31).",
+      "drugClass": "Anti-inflammatory"
+    },
+    {
+      "id": "ace-inhibitors",
+      "nameHe": "מעכבי ACE / חוסמי קולטני אנגיוטנסין II (ARB)",
+      "nameEn": "ACE inhibitors / ARBs",
+      "category": "heart-failure",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p18",
+        "cad6-coronary:p34"
+      ],
+      "depth": "brief",
+      "note": "Hypertension drug therapy (p18). In ACS: given within 24 h and after discharge if LV function is impaired (p34). Angiotensin II receptor blockers folded here.",
+      "drugClass": "ACE inhibitor / ARB"
+    },
+    {
+      "id": "diuretics",
+      "nameHe": "משתנים (דיאורטיקה)",
+      "nameEn": "Diuretics",
+      "category": "heart-failure",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p18"
+      ],
+      "depth": "brief",
+      "note": "Listed as hypertension drug therapy (p18).",
+      "drugClass": "Diuretic"
+    },
+    {
+      "id": "statins",
+      "nameHe": "סטטינים",
+      "nameEn": "Statins",
+      "category": "lipid",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p14",
+        "cad6-coronary:p19",
+        "cad6-coronary:p34"
+      ],
+      "depth": "brief",
+      "note": "Given at discharge in the ACS protocol (p34). Cholesterol-lowering drugs (p14, p19) are folded here; no specific drug is named apart from statins.",
+      "drugClass": "HMG-CoA reductase inhibitor"
+    },
+    {
+      "id": "pde5-inhibitors",
+      "nameHe": "מעכבי PDE5 (לדוגמה ויאגרה)",
+      "nameEn": "PDE5 inhibitors (e.g. Viagra)",
+      "category": "other",
+      "owner": "meds-coronary",
+      "pages": [
+        "cad6-coronary:p33",
+        "cad6-coronary:p38"
+      ],
+      "depth": "brief",
+      "note": "Erectile-dysfunction drugs. Do not combine with nitrates; wait 24-48 h after taking them before giving nitrates (p33, p38).",
+      "drugClass": "PDE5 inhibitor"
+    },
+    {
+      "id": "glucagon",
+      "nameHe": "גלוקגון",
+      "nameEn": "Glucagon",
+      "category": "other",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg2-atrial:p11"
+      ],
+      "depth": "brief",
+      "note": "For patients receiving beta-blockers, glucagon can help raise heart rate (ecg2 p11, printed).",
+      "drugClass": "Hormone"
+    },
+    {
+      "id": "theophylline",
+      "nameHe": "תיאופילין (ואמינופילין)",
+      "nameEn": "Theophylline (and aminophylline)",
+      "category": "other",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg2-atrial:p7",
+        "ecg2-atrial:p11",
+        "hemodynamics-tests:p26"
+      ],
+      "depth": "brief",
+      "note": "Aminophylline is listed as a tachycardia-causing drug (ecg2 p7). Printed statement on theophylline after heart transplant, inferior MI and spinal injury (ecg2 p11; relevance unclear). Stop aminophylline and theophylline 24-48 h before a stress test (hemodynamics p26; folded here).",
+      "drugClass": "Methylxanthine"
+    },
+    {
+      "id": "catecholamines",
+      "nameHe": "קטכולאמינים",
+      "nameEn": "Catecholamines",
+      "category": "vasoactive",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg2-atrial:p7",
+        "ecg2-atrial:p11"
+      ],
+      "depth": "brief",
+      "note": "Listed as a cause of tachycardia (ecg2 p7) and as a bradycardia treatment (p11). Spelling differs between slides (kept as printed). Epinephrine, isoproterenol and dobutamine are catecholamine entries.",
+      "drugClass": "Catecholamine class"
+    },
+    {
+      "id": "adenosine",
+      "nameHe": "אדנוזין",
+      "nameEn": "Adenosine",
+      "category": "antiarrhythmic",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg2-atrial:p23",
+        "ecg2-atrial:p26",
+        "ecg2-atrial:p31"
+      ],
+      "depth": "full",
+      "note": "Given if other measures fail (ecg2 p23). Side effects: bradycardia, nausea, vomiting. Short half-life, so several boluses may be needed; combined with Ca-blockers (p23). Second item in flutter treatment (p31). Stress-agent use is listed separately (folded).",
+      "drugClass": "Adenosine (AV node blocker)"
+    },
+    {
+      "id": "warfarin",
+      "nameHe": "וורפרין (Coumadin)",
+      "nameEn": "Warfarin (Coumadin)",
+      "category": "anticoagulant",
+      "owner": "meds-rhythm",
+      "pages": [
+        "ecg2-atrial:p37",
+        "ecg2-atrial:p39"
+      ],
+      "depth": "full",
+      "note": "Target INR 2-3 (p39; p37 printed \"INR ~3\" and handwritten 2-3). Given about 3 weeks before cardioversion or ablation (p37). Initial enoxaparin or heparin (p39). Aspirin may replace it in high bleeding tendency (p39). Patients must report any bleeding, even when brushing teeth (p39).",
+      "drugClass": "Vitamin K antagonist"
+    }
+  ],
+  "tests": [
+    {
+      "id": "ecg",
+      "nameHe": "אלקטרוקרדיוגרם (אק״ג) 12 לידים",
+      "nameEn": "Electrocardiogram (ECG) / 12-lead ECG",
+      "category": "ecg-monitoring",
+      "owner": "tests",
+      "pages": [
+        "ecg1-basics:p1",
+        "ecg1-basics:p3",
+        "ecg1-basics:p4",
+        "ecg1-basics:p7",
+        "ecg1-basics:p24",
+        "ecg1-basics:p30",
+        "ecg1-basics:p31",
+        "ecg1-basics:p38",
+        "ecg1-basics:p41",
+        "ecg5-electrolytes:p1",
+        "ecg5-electrolytes:p6",
+        "ecg5-electrolytes:p20",
+        "ecg5-electrolytes:p21",
+        "ecg5-electrolytes:p24",
+        "ecg5-electrolytes:p25",
+        "ecg5-electrolytes:p26",
+        "ecg4-pacemakers-blocks:p1",
+        "ecg4-pacemakers-blocks:p38",
+        "ecg4-pacemakers-blocks:p39",
+        "ecg4-pacemakers-blocks:p40",
+        "ecg2-atrial:p2",
+        "ecg2-atrial:p24",
+        "ecg2-atrial:p25",
+        "ecg2-atrial:p26",
+        "ecg2-atrial:p27",
+        "ecg2-atrial:p28",
+        "ecg2-atrial:p29",
+        "ecg2-atrial:p30",
+        "ecg2-atrial:p31",
+        "ecg2-atrial:p32",
+        "ecg2-atrial:p33",
+        "ecg2-atrial:p34",
+        "ecg2-atrial:p35",
+        "ecg2-atrial:p36",
+        "ecg2-atrial:p40",
+        "ecg2-atrial:p41",
+        "cad6-coronary:p8",
+        "cad6-coronary:p22",
+        "cad6-coronary:p25",
+        "cad6-coronary:p26",
+        "cad6-coronary:p28",
+        "cad6-coronary:p29",
+        "cad6-coronary:p33",
+        "cad6-coronary:p47",
+        "cad6-coronary:p64",
+        "cad6-coronary:p65",
+        "cad6-coronary:p66"
+      ],
+      "depth": "full",
+      "note": "Records electrical activity (ecg1 p4 goals). 12-lead layout and rhythm strips (ecg2 p24, p40). ACS: ECG within 10 min of pain (cad6 p33); ECG named as key test (cad6 p8, p22). Folded here: 12-lead format and lead II rhythm strip."
+    },
+    {
+      "id": "cardiac-monitor",
+      "nameHe": "מוניטור לבבי",
+      "nameEn": "Cardiac monitor",
+      "category": "ecg-monitoring",
+      "owner": "tests",
+      "pages": [
+        "ecg3-ventricular:p17",
+        "ecg3-ventricular:p24",
+        "ecg3-ventricular:p33",
+        "ecg4-pacemakers-blocks:p32",
+        "hemodynamics-tests:p24",
+        "hemodynamics-tests:p25",
+        "hemodynamics-tests:p31",
+        "hemodynamics-tests:p40",
+        "hemodynamics-tests:p45",
+        "hemodynamics-tests:p53",
+        "ecg2-atrial:p4",
+        "ecg2-atrial:p15",
+        "ecg2-atrial:p42",
+        "cad6-coronary:p33",
+        "cad6-coronary:p46"
+      ],
+      "depth": "full",
+      "note": "Connected during VF follow-up, cardioversion, pacemaker assessment, stress test, TEE, PET and catheterization (ecg3, ecg4, hemodynamics). Bedside monitor for arrhythmia and conduction risk and, in ICU, ischemic changes (ecg2 p42). Continuous BP estimation (cad6 p46). Telemetry and Holter are separate entries."
+    },
+    {
+      "id": "exercise-stress-test",
+      "nameHe": "מבחן מאמץ",
+      "nameEn": "Exercise stress test",
+      "category": "ecg-monitoring",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p24",
+        "hemodynamics-tests:p25",
+        "hemodynamics-tests:p26",
+        "hemodynamics-tests:p27",
+        "hemodynamics-tests:p34",
+        "cad6-coronary:p8",
+        "cad6-coronary:p13"
+      ],
+      "depth": "full",
+      "note": "Goals: diagnose CAD, find cause of chest pain, assess after MI or surgery, check drug effect, see arrhythmias, plan cardiac rehab (rehab folded in and refolded to cardiac-rehabilitation). Prep: 4 h fast, no caffeine, alcohol, smoking or beta-blockers; stop aminophylline and theophylline 24-48 h (folded to theophylline). Stops at ischemia signs or max HR. ACS workup (cad6 p8); silent ischemia evidence (cad6 p13)."
+    },
+    {
+      "id": "vital-signs",
+      "nameHe": "מעקב סימנים חיוניים (ס.ח.)",
+      "nameEn": "Vital signs monitoring",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "ecg3-ventricular:p24",
+        "ecg3-ventricular:p29",
+        "ecg3-ventricular:p33",
+        "ecg4-pacemakers-blocks:p32",
+        "ecg2-atrial:p4",
+        "cad6-coronary:p8",
+        "cad6-coronary:p22",
+        "cad6-coronary:p33",
+        "cad6-coronary:p35",
+        "cad6-coronary:p47"
+      ],
+      "depth": "mention",
+      "note": "Monitored after VF, in nursing care, and after cardioversion."
+    },
+    {
+      "id": "laboratory-tests",
+      "nameHe": "בדיקות מעבדה – מטרות",
+      "nameEn": "Laboratory tests (goals and general panel)",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p21",
+        "hemodynamics-tests:p22",
+        "hemodynamics-tests:p45",
+        "ecg3-ventricular:p24",
+        "ecg3-ventricular:p29",
+        "ecg2-atrial:p4",
+        "cad6-coronary:p22",
+        "cad6-coronary:p46"
+      ],
+      "depth": "full",
+      "note": "Goals: diagnosis, risk factors, baseline before drugs, drug levels and response. Folded: blood counts (platelets, Hb, HCT), electrolyte levels, coagulation (PT, PTT, INR), blood tests after VF and drug levels in nursing care (ecg3 p24, p29)."
+    },
+    {
+      "id": "potassium-level",
+      "nameHe": "רמת אשלגן (K) בדם",
+      "nameEn": "Potassium (K+) level",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "ecg5-electrolytes:p2",
+        "ecg5-electrolytes:p3"
+      ],
+      "depth": "brief",
+      "note": "Normal K given as 3.5-5.3 (handwritten p2) and 3.5-4.5 mEq (printed p3). The slides disagree. ECG strips keyed to K values."
+    },
+    {
+      "id": "lipid-profile",
+      "nameHe": "שומנים בדם (כולסטרול, LDL, HDL, טריגליצרידים)",
+      "nameEn": "Lipid profile",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p22",
+        "cad6-coronary:p15",
+        "cad6-coronary:p19"
+      ],
+      "depth": "brief",
+      "note": "Discrepancy (rule 6): hemodynamics-tests:p22 gives cholesterol under 200, LDL under 130, HDL over 45 men / 55 women, TG 40-160 men / 35-135 women; cad6-coronary:p19 gives total cholesterol up to 200, LDL under 100 optimal and 100-129 near-optimal, HDL over 40 men / 50 women, TG up to 150. Keep both with srcs. Also used as metabolic-syndrome criteria (cad6 p15)."
+    },
+    {
+      "id": "ck-mb",
+      "nameHe": "CK-MB (קריאטין קינאז)",
+      "nameEn": "Creatine kinase (CK-MB)",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p22",
+        "cad6-coronary:p22"
+      ],
+      "depth": "brief",
+      "note": "Cardiac biomarker. Handwriting splits CK into MM/BB/MB isoenzymes."
+    },
+    {
+      "id": "myoglobin",
+      "nameHe": "מיוגלובין",
+      "nameEn": "Myoglobin",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p22",
+        "cad6-coronary:p22"
+      ],
+      "depth": "brief",
+      "note": "Printed: myoglobin and CK are no longer recommended today."
+    },
+    {
+      "id": "troponin",
+      "nameHe": "טרופונין T ו-I",
+      "nameEn": "Troponin T and Troponin I",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p22",
+        "cad6-coronary:p22",
+        "cad6-coronary:p29"
+      ],
+      "depth": "brief",
+      "note": "Cardiac protein biomarker (hemodynamics p22). Cutoffs: troponin T under 0.1, troponin I under 0.03 ng/mL. Cad6 p22 handwritten: most common cardiac biomarker, rises about 6-8 h, stays elevated up to about 2 weeks (partly uncertain). Very high troponin = MI."
+    },
+    {
+      "id": "bnp",
+      "nameHe": "BNP – נאטריורטי מוח (B-type)",
+      "nameEn": "BNP – B-type natriuretic peptide",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p22",
+        "hemodynamics-tests:p68"
+      ],
+      "depth": "full",
+      "note": "Secreted in response to raised preload and wall stress. Above 100 pg/mL means heart failure. Can also rise in PE, MI, ventricular hypertrophy."
+    },
+    {
+      "id": "crp",
+      "nameHe": "CRP (חלבון C ריאקטיבי)",
+      "nameEn": "C-reactive protein (CRP / hs-CRP)",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p22",
+        "hemodynamics-tests:p69",
+        "ecg2-atrial:p35"
+      ],
+      "depth": "full",
+      "note": "Liver product in response to inflammation; high CRP means higher risk (hemodynamics p22, p69; units differ). ecg2 p35 lists CRP among AF markers (CRP highlighted). Endothelin-1 and interleukin-6 (AF markers, ecg2 p35) folded here."
+    },
+    {
+      "id": "homocysteine",
+      "nameHe": "הומוציסטאין",
+      "nameEn": "Homocysteine",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p22",
+        "hemodynamics-tests:p23",
+        "hemodynamics-tests:p70"
+      ],
+      "depth": "full",
+      "note": "Amino acid that can damage arterial endothelium and help clotting. Rises with age, genetics, low B vitamins (B12, B9, B6 handwritten). Normal up to 12 mcmol/L."
+    },
+    {
+      "id": "renal-function",
+      "nameHe": "תפקודי כליות (BUN, קריאטינין)",
+      "nameEn": "Renal function tests (BUN, creatinine)",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p45",
+        "hemodynamics-tests:p54"
+      ],
+      "depth": "brief",
+      "note": "Checked before and after catheterization."
+    },
+    {
+      "id": "chest-xray",
+      "nameHe": "צילום חזה",
+      "nameEn": "Chest X-ray",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p23",
+        "ecg4-pacemakers-blocks:p24"
+      ],
+      "depth": "full",
+      "note": "Goals: heart size and position, lung blood supply, position of pacemaker or catheter. Slide carries the red box: self-study, on exam. Pacemaker X-ray (ecg4 p24) has no caption."
+    },
+    {
+      "id": "fluoroscopy",
+      "nameHe": "צילום סרטון (פלואורוסקופיה)",
+      "nameEn": "Fluoroscopy",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p23",
+        "hemodynamics-tests:p42"
+      ],
+      "depth": "brief",
+      "note": "Moving X-ray. Cardiac catheterization is done under fluoroscopy."
+    },
+    {
+      "id": "pharmacological-stress-test",
+      "nameHe": "אקו-סטרס תרופתי",
+      "nameEn": "Pharmacological stress test (stress echo)",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p25"
+      ],
+      "depth": "brief",
+      "note": "For patients who cannot exercise. Agents: dobutamine, dipyridamole, adenosine, regadenoson. Folded: adenosine and regadenoson (listed as agents only)."
+    },
+    {
+      "id": "tte",
+      "nameHe": "אקו לב דרך החזה (TTE)",
+      "nameEn": "Transthoracic echocardiography (TTE)",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p28",
+        "hemodynamics-tests:p30",
+        "cad6-coronary:p22"
+      ],
+      "depth": "full",
+      "note": "Gives EF, size and motion of structures, pericardial effusion, murmur causes, blood flow. Drawback: poor image through bone, muscle, lung. 30-45 min."
+    },
+    {
+      "id": "tee",
+      "nameHe": "אקו לב דרך הוושט (TEE)",
+      "nameEn": "Transesophageal echocardiography (TEE)",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p29",
+        "hemodynamics-tests:p30",
+        "hemodynamics-tests:p31",
+        "ecg2-atrial:p37",
+        "ecg2-atrial:p38"
+      ],
+      "depth": "full",
+      "note": "Through the esophagus. Prep: 6 h fast, remove dentures. After: Fowler 45 degrees, drink after 2 h only with gag reflex. Complications: respiratory depression, dysphagia, vagal stimulation, perforation, sore throat. ecg2 p37-38: TEE required if the arrhythmia is over 48 h before cardioversion or ablation, to exclude left atrial clot. Left atrial clots folded here."
+    },
+    {
+      "id": "radionuclide-imaging",
+      "nameHe": "הדמיה גרעינית (Nuclear cardiac imaging)",
+      "nameEn": "Radionuclide imaging (nuclear cardiac imaging)",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p32",
+        "hemodynamics-tests:p33"
+      ],
+      "depth": "full",
+      "note": "Goals: coronary perfusion, locating ischemia, LV function. Types: MPI, MUGA, CT, PET, MRA."
+    },
+    {
+      "id": "mpi",
+      "nameHe": "הדמיית perfusion שריר הלב (MPI)",
+      "nameEn": "Myocardial perfusion imaging (MPI)",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p33",
+        "hemodynamics-tests:p34"
+      ],
+      "depth": "full",
+      "note": "Usually with stress test. Fixed defect = post-MI damage; reversible defect = ischemia."
+    },
+    {
+      "id": "muga",
+      "nameHe": "MUGA (סריקת חדרים מסונכרנת)",
+      "nameEn": "MUGA scan (multiple-gated acquisition)",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p33",
+        "hemodynamics-tests:p35"
+      ],
+      "depth": "full",
+      "note": "Equilibrium radionuclide angiocardiography. Goal: ventricular activity, wall motion, EF. Patient must lie completely still."
+    },
+    {
+      "id": "cardiac-ct",
+      "nameHe": "CT לב",
+      "nameEn": "Cardiac CT (computed tomography)",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p33",
+        "hemodynamics-tests:p36",
+        "hemodynamics-tests:p37"
+      ],
+      "depth": "full",
+      "note": "Shows valves, arteries, veins, pericardium, congenital defects, wall thickness, tumours. Forbidden in pregnancy and renal failure (folded there). Allergy: steroids and antihistamines. Beta-blockers sometimes added."
+    },
+    {
+      "id": "pet",
+      "nameHe": "PET לב",
+      "nameEn": "Positron emission tomography (PET)",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p33",
+        "hemodynamics-tests:p38",
+        "hemodynamics-tests:p39",
+        "hemodynamics-tests:p40"
+      ],
+      "depth": "full",
+      "note": "Grades CAD severity via perfusion, assesses LV function and MI damage. Two infusions: isotope (perfusion) and glucose (metabolism). No caffeine or smoking for 4 h, wait 1 h after isotope, 90 min lying still."
+    },
+    {
+      "id": "mra",
+      "nameHe": "MRA לב",
+      "nameEn": "Magnetic resonance angiography (MRA)",
+      "category": "imaging",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p33",
+        "hemodynamics-tests:p41"
+      ],
+      "depth": "full",
+      "note": "Cardiac anatomy and physiology, aorta, heart muscle, pericardium, congenital defects. Check for implanted metal or devices, remove rings and medication patches with aluminium."
+    },
+    {
+      "id": "cardiac-catheterization",
+      "nameHe": "צנתור לב",
+      "nameEn": "Cardiac catheterization",
+      "category": "invasive",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p42",
+        "hemodynamics-tests:p43",
+        "hemodynamics-tests:p44",
+        "hemodynamics-tests:p45",
+        "hemodynamics-tests:p46",
+        "hemodynamics-tests:p47",
+        "hemodynamics-tests:p48",
+        "hemodynamics-tests:p49",
+        "hemodynamics-tests:p50",
+        "hemodynamics-tests:p51",
+        "hemodynamics-tests:p52",
+        "hemodynamics-tests:p53",
+        "hemodynamics-tests:p54",
+        "hemodynamics-tests:p55",
+        "cad6-coronary:p48",
+        "cad6-coronary:p49",
+        "cad6-coronary:p50"
+      ],
+      "depth": "full",
+      "note": "Catheter under fluoroscopy with contrast; measures pressures and O2 in chambers (hemodynamics p42-55). Diagnostic goals and complications folded here. PCI is a catheter-based treatment (cad6 p48-50, see pci). Left/right catheterization entries follow."
+    },
+    {
+      "id": "right-heart-catheterization",
+      "nameHe": "צנתור ימני",
+      "nameEn": "Right heart catheterization",
+      "category": "invasive",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p47",
+        "hemodynamics-tests:p48"
+      ],
+      "depth": "full",
+      "note": "RA to RV to pulmonary artery (pulmonary catheter). Complications: arrhythmias, venous spasm, infection, myocardial perforation, rarely cardiac arrest."
+    },
+    {
+      "id": "left-heart-catheterization",
+      "nameHe": "צנתור שמאלי",
+      "nameEn": "Left heart catheterization",
+      "category": "invasive",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p47",
+        "hemodynamics-tests:p49",
+        "hemodynamics-tests:p50"
+      ],
+      "depth": "full",
+      "note": "Via femoral or radial artery into the left heart. Shows atherosclerosis severity, LV function, mitral and aortic valves. Complications: stroke, MI, bleeding."
+    },
+    {
+      "id": "eps",
+      "nameHe": "בדיקה אלקטרופיזיולוגית (EPS)",
+      "nameEn": "Electrophysiological study (EPS)",
+      "category": "invasive",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p56",
+        "ecg2-atrial:p25",
+        "ecg2-atrial:p37"
+      ],
+      "depth": "full",
+      "note": "Heart stimulated electrically to find the arrhythmia source (hemodynamics p56). If the SVT origin is unclear (P waves not identifiable), an EPS is done (ecg2 p25). Precedes catheter ablation (ecg2 p37)."
+    },
+    {
+      "id": "cvp",
+      "nameHe": "לחץ ורידי מרכזי (CVP)",
+      "nameEn": "Central venous pressure (CVP)",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p57",
+        "hemodynamics-tests:p58"
+      ],
+      "depth": "full",
+      "note": "Normal 2-6 cmH2O. Above 6 means raised preload (hypervolemia, right HF). Below 2 means low preload (hypovolemia). Insertion commonly via subclavian vein. Folded: hypervolemia as CVP finding."
+    },
+    {
+      "id": "hemodynamic-monitoring",
+      "nameHe": "ניטור המודינמי",
+      "nameEn": "Hemodynamic monitoring",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p48",
+        "hemodynamics-tests:p57",
+        "hemodynamics-tests:p58"
+      ],
+      "depth": "full",
+      "note": "For critically ill patients: CVP, pulmonary artery pressure, intra-arterial BP. Complications: pneumothorax, infection (72-96 h), air embolism. Folded: pulmonary artery pressure monitoring, intra-arterial BP monitoring, air embolism."
+    },
+    {
+      "id": "cardiac-output",
+      "nameHe": "תפוקת לב (CO)",
+      "nameEn": "Cardiac output (CO)",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p14",
+        "hemodynamics-tests:p17",
+        "hemodynamics-tests:p19",
+        "ecg4-pacemakers-blocks:p29",
+        "ecg2-atrial:p4",
+        "ecg2-atrial:p35"
+      ],
+      "depth": "full",
+      "note": "Litres ejected per minute by each ventricle. Normal as printed: 2.8-4.2 L/min per m2. Falls with age (p17). Fatigue may reflect reduced CO (p19)."
+    },
+    {
+      "id": "stroke-volume",
+      "nameHe": "נפח פעימה (SV)",
+      "nameEn": "Stroke volume (SV)",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p14",
+        "ecg2-atrial:p4",
+        "ecg2-atrial:p35"
+      ],
+      "depth": "brief",
+      "note": "Volume ejected per beat. Tachyarrhythmia lowers SV; bradyarrhythmia raises SV (ecg2 p4). Rapid ventricular response shortens filling and reduces SV in AF (ecg2 p35)."
+    },
+    {
+      "id": "ejection-fraction",
+      "nameHe": "שבר פליטה (EF)",
+      "nameEn": "Ejection fraction (EF)",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p14",
+        "hemodynamics-tests:p15",
+        "hemodynamics-tests:p28",
+        "hemodynamics-tests:p35",
+        "ecg3-ventricular:p14",
+        "ecg3-ventricular:p18",
+        "ecg4-pacemakers-blocks:p30"
+      ],
+      "depth": "full",
+      "note": "Percent of end-diastolic volume ejected per beat. About 55-65% normal (handwritten). Low EF causes VT (ecg3 p14). Thresholds 35% for amiodarone vs ICD (ecg3 p18). Handwritten insert page p15."
+    },
+    {
+      "id": "preload",
+      "nameHe": "פרילואד (Preload)",
+      "nameEn": "Preload",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p13",
+        "hemodynamics-tests:p14",
+        "hemodynamics-tests:p57",
+        "hemodynamics-tests:p58",
+        "hemodynamics-tests:p68",
+        "cad6-coronary:p37"
+      ],
+      "depth": "full",
+      "note": "Passive stretch of ventricle at end-diastole, from blood volume. CVP above 6 means raised preload, below 2 lowered. BNP secreted in response to raised preload."
+    },
+    {
+      "id": "afterload",
+      "nameHe": "אפטרלואד (Afterload)",
+      "nameEn": "Afterload",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p13",
+        "hemodynamics-tests:p14",
+        "cad6-coronary:p35",
+        "cad6-coronary:p37"
+      ],
+      "depth": "full",
+      "note": "Resistance the heart works against. Unneeded oxygen raises afterload (cad6 p35). High-dose nitroglycerin dilates arteries and lowers afterload (cad6 p37). Original hemodynamics pages kept."
+    },
+    {
+      "id": "pulse-pressure",
+      "nameHe": "לחץ דופק (Pulse pressure)",
+      "nameEn": "Pulse pressure",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p16"
+      ],
+      "depth": "full",
+      "note": "Systolic minus diastolic. Decreased in hypovolemia, shock and mitral valve problems. Increased in old age, HTN, aortic regurgitation, bradycardia."
+    },
+    {
+      "id": "map",
+      "nameHe": "לחץ דם ממוצע (MAP)",
+      "nameEn": "Mean arterial pressure (MAP)",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p4"
+      ],
+      "depth": "brief",
+      "note": "MAP = (2 x DBP + SBP) / 3. Slide gives 60-70 mmHg. Reflects blood supply to brain and kidneys."
+    },
+    {
+      "id": "normal-chamber-pressures",
+      "nameHe": "לחצים תקינים בחדרי הלב ובכלי הדם הגדולים",
+      "nameEn": "Normal pressures in heart chambers and great vessels",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p5"
+      ],
+      "depth": "brief",
+      "note": "Units not printed on the diagram (RA 0-8, RV 15-25/0-8, PA 15-25/8-15, LA 4-12, LV 110-130/4-12, aorta 110-130/70-90, SVC 8-10)."
+    },
+    {
+      "id": "pulsus-paradoxus",
+      "nameHe": "פולסוס פרדוקסוס",
+      "nameEn": "Pulsus paradoxus",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p9"
+      ],
+      "depth": "brief",
+      "note": "Drop of at least 10 mmHg systolic on inspiration. Seen in pericarditis, tamponade, raised intrapulmonary pressure. Folded: pericarditis (listed cause)."
+    },
+    {
+      "id": "baroreceptor-reflex",
+      "nameHe": "מנגנון הברורספטורים (פיצוי ללחץ דם)",
+      "nameEn": "Baroreceptor reflex (compensation for BP changes)",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p16",
+        "hemodynamics-tests:p17"
+      ],
+      "depth": "full",
+      "note": "High BP: natriuretic peptide rises, parasympathetic activation. Low BP: sympathetic activation. Handwriting adds ADH and RAAS. Sensitivity falls with age."
+    },
+    {
+      "id": "chronotropic-effect",
+      "nameHe": "השפעה כרונוטרופית",
+      "nameEn": "Chronotropic effect",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p12"
+      ],
+      "depth": "brief",
+      "note": "Change in heart rate. Positive: adrenaline raises pulse. Negative: beta-blockers, possibly digoxin (handwriting uncertain)."
+    },
+    {
+      "id": "dromotropic-effect",
+      "nameHe": "השפעה דרומוטרופית",
+      "nameEn": "Dromotropic effect",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p12"
+      ],
+      "depth": "brief",
+      "note": "Change in conduction speed through the AV node."
+    },
+    {
+      "id": "inotropic-effect",
+      "nameHe": "השפעה אינוטרופית",
+      "nameEn": "Inotropic effect",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p12"
+      ],
+      "depth": "brief",
+      "note": "Change in force of cardiac contraction (positive or negative)."
+    },
+    {
+      "id": "pulse-deficit",
+      "nameHe": "גירעון דופק",
+      "nameEn": "Pulse deficit",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p12",
+        "ecg2-atrial:p15",
+        "ecg2-atrial:p17"
+      ],
+      "depth": "brief",
+      "note": "Difference between apical HR and radial pulse (hemodynamics p12). Patient \"missed beat\" sensation with PAC (ecg2 p15, p17)."
+    },
+    {
+      "id": "beta-adrenergic-receptors",
+      "nameHe": "קולטני בטא אדרנרגיים (β1 / β2)",
+      "nameEn": "Beta-adrenergic receptors (beta1 / beta2)",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p12"
+      ],
+      "depth": "brief",
+      "note": "Handwritten box, partly uncertain. beta1 (heart): raises HR, contractility, conduction speed. beta2 (lungs): vasodilation, bronchodilation."
+    },
+    {
+      "id": "cardiac-cycle",
+      "nameHe": "מחזור הלב – סיסטולה ודיאסטולה",
+      "nameEn": "Cardiac cycle (systole and diastole)",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p4",
+        "hemodynamics-tests:p7",
+        "hemodynamics-tests:p8",
+        "hemodynamics-tests:p9",
+        "hemodynamics-tests:p13",
+        "hemodynamics-tests:p62",
+        "hemodynamics-tests:p64",
+        "ecg2-atrial:p4"
+      ],
+      "depth": "brief",
+      "note": "Diastole: ventricular relaxation; systole: contraction. Tachyarrhythmia shortens diastole and reduces coronary perfusion; bradyarrhythmia gives long diastole (ecg2 p4). Atrial kick at end of diastole (hemodynamics p62, p67). Folded here: diastole (myocardial perfusion)."
+    },
+    {
+      "id": "heart-valves",
+      "nameHe": "מסתמי הלב",
+      "nameEn": "Heart valves (AV and semilunar)",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p3",
+        "hemodynamics-tests:p5",
+        "hemodynamics-tests:p6",
+        "hemodynamics-tests:p7",
+        "hemodynamics-tests:p8",
+        "hemodynamics-tests:p10"
+      ],
+      "depth": "full",
+      "note": "AV valves (tricuspid, mitral) separate atria and ventricles, closed by chordae tendineae and papillary muscles in systole. Semilunar valves (pulmonic, aortic) stay shut in diastole."
+    },
+    {
+      "id": "age-related-cv-changes",
+      "nameHe": "שינויים לבביים-כלי דם הקשורים לגיל",
+      "nameEn": "Age-related cardiovascular changes (assessment factor)",
+      "category": "other",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p16",
+        "hemodynamics-tests:p17"
+      ],
+      "depth": "full",
+      "note": "Assessment factor, not a test. Lower HR and contractility, thicker larger heart, lower CO, valve closure impaired, lower baroreceptor sensitivity. Placed in tests because the collection has no assessment slot; writer may move it."
+    },
+    {
+      "id": "sex-differences-cad",
+      "nameHe": "הבדלי מין במחלת לב",
+      "nameEn": "Sex differences in heart disease (assessment factor)",
+      "category": "other",
+      "owner": "tests",
+      "pages": [
+        "hemodynamics-tests:p18"
+      ],
+      "depth": "full",
+      "note": "Assessment factor, not a test. Men: CAD about 10 years earlier, equal risk after 65. Women: GI symptoms, dyspnea, chronic fatigue. Handwriting on estrogen cessation is uncertain."
+    },
+    {
+      "id": "telemetry",
+      "nameHe": "טלמטריה",
+      "nameEn": "Telemetry",
+      "category": "ecg-monitoring",
+      "owner": "tests",
+      "pages": [
+        "ecg2-atrial:p43"
+      ],
+      "depth": "brief",
+      "note": "Wireless, battery-powered transmitter sends the rhythm by radio to a screen at the nurses station; allows patient mobility (ecg2 p43)."
+    },
+    {
+      "id": "holter-monitor",
+      "nameHe": "הולטר (Holter)",
+      "nameEn": "Holter monitor",
+      "category": "ecg-monitoring",
+      "owner": "tests",
+      "pages": [
+        "ecg2-atrial:p44"
+      ],
+      "depth": "brief",
+      "note": "Portable ECG recorder worn by the patient: 4 adhesive chest electrodes, recorder on a belt, 5 cables with pressure connectors (ecg2 p44). Device-screen strip not readable at slide resolution."
+    },
+    {
+      "id": "inr",
+      "nameHe": "INR (International Normalized Ratio)",
+      "nameEn": "INR",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "ecg2-atrial:p37",
+        "ecg2-atrial:p39"
+      ],
+      "depth": "brief",
+      "note": "Target range for warfarin 2-3 (ecg2 p39). p37 prints INR ~3 (handwritten 2-3). Discrepancy kept as printed (see warfarin)."
+    },
+    {
+      "id": "chest-pain-assessment",
+      "nameHe": "אומדן כאב בחזה (אנמנזה)",
+      "nameEn": "Chest pain assessment (history and differential)",
+      "category": "other",
+      "owner": "tests",
+      "pages": [
+        "cad6-coronary:p8",
+        "cad6-coronary:p57"
+      ],
+      "depth": "full",
+      "note": "Accurate history: disease, risk factors, family history. Pain assessment (p8): quality, location and radiation, recognition, score 0-10, aggravating and relieving factors, duration, time to relief. Differential table (p57) compares angina, MI, pericarditis, pleuropulmonary, esophageal-gastric and anxiety chest pain (folded here)."
+    },
+    {
+      "id": "fasting-glucose",
+      "nameHe": "סוכר בדם בצום",
+      "nameEn": "Fasting blood glucose",
+      "category": "lab",
+      "owner": "tests",
+      "pages": [
+        "cad6-coronary:p15"
+      ],
+      "depth": "brief",
+      "note": "Metabolic-syndrome criterion: fasting glucose above 100 mg% (cad6 p15)."
+    },
+    {
+      "id": "blood-pressure-measurement",
+      "nameHe": "מדידת לחץ דם",
+      "nameEn": "Blood pressure measurement",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "cad6-coronary:p17"
+      ],
+      "depth": "brief",
+      "note": "Hypertension diagnosed on three random readings a week apart (cad6 p17). To judge treatment, measure at the same time, in the same posture and physical state."
+    },
+    {
+      "id": "oxygen-supply-demand",
+      "nameHe": "איזון אספקת חמצן וצריכתו בשריר הלב",
+      "nameEn": "Myocardial oxygen supply vs demand",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "cad6-coronary:p5",
+        "cad6-coronary:p35",
+        "cad6-coronary:p37",
+        "cad6-coronary:p39"
+      ],
+      "depth": "brief",
+      "note": "Ischemia = O2 supply lower than the body demands (cad6 p5). Oxygen not needed raises afterload (p35). Nitrates reduce O2 consumption (p37). Beta-blockers balance supply and demand and prevent exertional pain (p39)."
+    },
+    {
+      "id": "atrial-kick",
+      "nameHe": "דחיפת העליות (Atrial kick)",
+      "nameEn": "Atrial kick and cardiac output",
+      "category": "hemodynamics",
+      "owner": "tests",
+      "pages": [
+        "ecg2-atrial:p35"
+      ],
+      "depth": "brief",
+      "note": "AF loses atrial kick, which accounts for 25-30% of cardiac output (ecg2 p35)."
+    }
+  ],
+  "basics": [
+    {
+      "id": "heart-anatomy",
+      "title": "אנטומיה ופיזיולוגיה בסיסית של הלב",
+      "order": 0,
+      "pages": [
+        "hemodynamics-tests:p2",
+        "hemodynamics-tests:p3",
+        "hemodynamics-tests:p4",
+        "hemodynamics-tests:p9",
+        "hemodynamics-tests:p10",
+        "hemodynamics-tests:p36",
+        "cad6-coronary:p2"
+      ],
+      "widgets": [],
+      "note": "Heart position, walls, blood path, coronary arteries (LM, LAD, LCx, RCA). Not ECG content; included as a fundamentals lesson. Coronary perfusion question on p9 has no printed answer."
+    },
+    {
+      "id": "cardiac-cells",
+      "title": "תאי הלב ופוטנציאל פעולה",
+      "order": 1,
+      "pages": [
+        "hemodynamics-tests:p59",
+        "hemodynamics-tests:p60"
+      ],
+      "widgets": [],
+      "note": "Automaticity, excitability, conductivity (also hemodynamics p11). Myocardial vs pacemaker cells. Action potential handwriting on p60 is mostly illegible."
+    },
+    {
+      "id": "conduction",
+      "title": "מערכת ההולכה בלב",
+      "order": 2,
+      "pages": [
+        "ecg1-basics:p2",
+        "ecg1-basics:p4",
+        "ecg1-basics:p12",
+        "ecg1-basics:p13",
+        "ecg1-basics:p17",
+        "ecg1-basics:p18",
+        "ecg1-basics:p23",
+        "ecg3-ventricular:p3",
+        "ecg3-ventricular:p21",
+        "hemodynamics-tests:p61",
+        "hemodynamics-tests:p62",
+        "hemodynamics-tests:p63",
+        "hemodynamics-tests:p64",
+        "hemodynamics-tests:p65",
+        "hemodynamics-tests:p67",
+        "ecg2-atrial:p21",
+        "ecg2-atrial:p30",
+        "ecg2-atrial:p32",
+        "cad6-coronary:p27"
+      ],
+      "widgets": [
+        "conduction"
+      ],
+      "note": "SA node (60-100/min), AV node (40-60, delay), Bundle of His (30-40), bundle branches, Purkinje fibers (30-40). Intrinsic-rate hierarchy on hemodynamics p61-64. Automatic conduction path in ecg1 p2."
+    },
+    {
+      "id": "paper",
+      "title": "נייר האק\"ג",
+      "order": 3,
+      "pages": [
+        "ecg1-basics:p5",
+        "ecg1-basics:p6",
+        "ecg1-basics:p21",
+        "ecg1-basics:p31"
+      ],
+      "widgets": [
+        "paper"
+      ],
+      "note": "Small box 0.04 s and 1 mm, large box 0.20 s and 5 mm. 300 large boxes per minute. Paper speed 25 mm/s and 10 mm/mV are printed on strips (p31) but not explained. p6 exercise gives mm/sec readings that disagree with the 0.04 s box. Mention only."
+    },
+    {
+      "id": "leads",
+      "title": "הלידים והאלקטרודות",
+      "order": 4,
+      "pages": [
+        "ecg1-basics:p7",
+        "ecg1-basics:p8",
+        "ecg1-basics:p9",
+        "ecg1-basics:p10",
+        "ecg1-basics:p11",
+        "ecg1-basics:p24",
+        "ecg1-basics:p25",
+        "ecg2-atrial:p40",
+        "ecg2-atrial:p41",
+        "cad6-coronary:p28",
+        "cad6-coronary:p29",
+        "cad6-coronary:p64",
+        "cad6-coronary:p65",
+        "cad6-coronary:p66"
+      ],
+      "widgets": [
+        "leads"
+      ],
+      "note": "Limb leads I, II, III, aVR, aVL, aVF from 4 electrodes. Chest leads V1-V6, right-sided V1R-V6R (mention only). 10 electrodes total."
+    },
+    {
+      "id": "recording",
+      "title": "עקרונות רישום האק\"ג",
+      "order": 5,
+      "pages": [
+        "ecg1-basics:p11",
+        "ecg1-basics:p12"
+      ],
+      "widgets": [
+        "waves"
+      ],
+      "note": "Current toward electrode records upward, away records downward. Fast current gives a sharp spike, slow gives a broad wave. Tall waves mean larger muscle mass."
+    },
+    {
+      "id": "waves",
+      "title": "הגלים: P, QRS, T, U, Q, R, S, J",
+      "order": 6,
+      "pages": [
+        "ecg1-basics:p12",
+        "ecg1-basics:p13",
+        "ecg1-basics:p14",
+        "ecg1-basics:p15",
+        "ecg1-basics:p16",
+        "ecg1-basics:p17",
+        "ecg1-basics:p34",
+        "ecg1-basics:p36",
+        "ecg1-basics:p37",
+        "ecg2-atrial:p16",
+        "ecg2-atrial:p22",
+        "ecg2-atrial:p26",
+        "ecg2-atrial:p27",
+        "ecg2-atrial:p30",
+        "ecg2-atrial:p33"
+      ],
+      "widgets": [
+        "waves"
+      ],
+      "note": "P: atrial depolarization, up to 0.11 s and 2.5 mm. QRS: under 0.10 s (p14-15) vs 0.04-0.12 s (p36), slides contradict. Q under 0.04 s and under 25% of R. U: Purkinje repolarization, usually smaller than P. Contradiction flagged in note field."
+    },
+    {
+      "id": "intervals",
+      "title": "מרווחים ומקטעים: PR, ST, QT",
+      "order": 7,
+      "pages": [
+        "ecg1-basics:p17",
+        "ecg1-basics:p18",
+        "ecg1-basics:p19",
+        "ecg1-basics:p20",
+        "ecg1-basics:p21",
+        "ecg1-basics:p35",
+        "ecg1-basics:p37",
+        "ecg1-basics:p38",
+        "ecg2-atrial:p6",
+        "ecg2-atrial:p9",
+        "ecg2-atrial:p12",
+        "ecg2-atrial:p16",
+        "ecg2-atrial:p22",
+        "ecg2-atrial:p27",
+        "ecg2-atrial:p33"
+      ],
+      "widgets": [
+        "calipers"
+      ],
+      "note": "PR 0.12-0.20 s (3-5 small boxes). QT 0.32-0.40 s (8-10 small boxes), depends on rate. ST segment should be on baseline. Interval vs segment distinction (p18 handwriting). Example PR 160 ms and QT 360 ms at HR 75 (p38)."
+    },
+    {
+      "id": "normal-ecg",
+      "title": "אק\"ג תקין",
+      "order": 8,
+      "pages": [
+        "ecg1-basics:p23",
+        "ecg1-basics:p24",
+        "ecg2-atrial:p2",
+        "ecg2-atrial:p30",
+        "ecg2-atrial:p31"
+      ],
+      "widgets": [
+        "waves"
+      ],
+      "note": "One normal cycle and the normal 12-lead layout (I-II-III, aVR-aVL-aVF, V1-V3, V4-V6)."
+    },
+    {
+      "id": "artifact",
+      "title": "ארטיפקט",
+      "order": 9,
+      "pages": [
+        "ecg1-basics:p22",
+        "ecg1-basics:p41",
+        "ecg2-atrial:p20",
+        "ecg2-atrial:p22"
+      ],
+      "widgets": [],
+      "note": "Caused by patient movement or breathing, poor electrode contact, hair. Extra checks confirm artifact. Handwriting on p41 likely reads artifact over a V6 deflection."
+    },
+    {
+      "id": "rhythm",
+      "title": "קצב סדיר או לא סדיר (R-R)",
+      "order": 10,
+      "pages": [
+        "ecg1-basics:p26",
+        "ecg1-basics:p27",
+        "ecg1-basics:p28",
+        "ecg1-basics:p39",
+        "ecg1-basics:p41",
+        "ecg5-electrolytes:p9",
+        "ecg5-electrolytes:p10",
+        "ecg2-atrial:p20",
+        "ecg2-atrial:p22",
+        "ecg2-atrial:p28",
+        "ecg2-atrial:p32",
+        "ecg2-atrial:p33",
+        "ecg2-atrial:p35",
+        "ecg2-atrial:p36",
+        "ecg2-atrial:p40",
+        "ecg2-atrial:p41"
+      ],
+      "widgets": [
+        "rate"
+      ],
+      "note": "Step 1: regular means equal R-R intervals. Answers on p39 and p41 are regular."
+    },
+    {
+      "id": "rate",
+      "title": "חישוב הקצב",
+      "order": 11,
+      "pages": [
+        "ecg1-basics:p5",
+        "ecg1-basics:p29",
+        "ecg1-basics:p30",
+        "ecg1-basics:p31",
+        "ecg1-basics:p32",
+        "ecg1-basics:p33",
+        "ecg1-basics:p39",
+        "ecg1-basics:p41",
+        "ecg5-electrolytes:p11",
+        "ecg5-electrolytes:p12",
+        "ecg2-atrial:p6",
+        "ecg2-atrial:p9",
+        "ecg2-atrial:p22",
+        "ecg2-atrial:p26",
+        "ecg2-atrial:p33"
+      ],
+      "widgets": [
+        "rate"
+      ],
+      "note": "Regular: 300 divided by large boxes between QRS (300/2=150, 300/3=100, 300/4=75). Irregular: count QRS in 6 s and multiply by 10 (ecg1 p30). Handwritten answers on p31-33 and p39-41. ecg5 p11-12 practice has no worked calculation."
+    },
+    {
+      "id": "steps",
+      "title": "שלבי הפענוח השיטתי",
+      "order": 12,
+      "pages": [
+        "ecg1-basics:p26",
+        "ecg1-basics:p34",
+        "ecg1-basics:p35",
+        "ecg1-basics:p36",
+        "ecg1-basics:p37",
+        "ecg1-basics:p38",
+        "ecg5-electrolytes:p9",
+        "ecg5-electrolytes:p13",
+        "ecg5-electrolytes:p14",
+        "ecg5-electrolytes:p15",
+        "ecg5-electrolytes:p16",
+        "ecg5-electrolytes:p17"
+      ],
+      "widgets": [
+        "steps"
+      ],
+      "note": "Seven steps: rhythm, rate, P, PR, QRS, ST/T, QT. ecg5 p8 summary lists arrhythmias by site of origin (SA node, atrium, ventricle, AV node). ecg3 rhythm-analysis table (PVC/VT/VF columns) is in its own entity pages."
+    },
+    {
+      "id": "practice",
+      "title": "תרגול פענוח",
+      "order": 13,
+      "pages": [
+        "ecg1-basics:p39",
+        "ecg1-basics:p40",
+        "ecg1-basics:p41"
+      ],
+      "widgets": [
+        "steps"
+      ],
+      "note": "Three strips with the fill-in template (rhythm, rate, P, PR, QRS, T, QT). Some answers handwritten."
+    },
+    {
+      "id": "mi-ecg-changes",
+      "title": "שינויי ECG באוטם שריר הלב ותחומי הכלילים",
+      "order": 14,
+      "pages": [
+        "cad6-coronary:p21",
+        "cad6-coronary:p24",
+        "cad6-coronary:p25",
+        "cad6-coronary:p26",
+        "cad6-coronary:p27",
+        "cad6-coronary:p28",
+        "cad6-coronary:p29",
+        "cad6-coronary:p58",
+        "cad6-coronary:p59",
+        "cad6-coronary:p60",
+        "cad6-coronary:p61",
+        "cad6-coronary:p62",
+        "cad6-coronary:p63",
+        "cad6-coronary:p64",
+        "cad6-coronary:p65",
+        "cad6-coronary:p66"
+      ],
+      "widgets": [
+        "leads"
+      ],
+      "note": "Added from cad6-coronary. Zones (ischemia T inversion, injury ST elevation, necrosis abnormal Q), J point, ST depression and reciprocal change, coronary territories and lead groups, quizzes and sample strips. Cross-links to inferior-mi, anterior-mi, lateral-mi, anterolateral-mi, posterior-mi, old-mi."
+    }
+  ],
+  "folded": [
+    {
+      "name": "Underlying sinus rhythm (ecg3 p3, p11)",
+      "into": "nsr",
+      "reason": "Same concept as NSR"
+    },
+    {
+      "name": "Bundle branch block (BBB) umbrella",
+      "into": "rbbb",
+      "reason": "Umbrella term; content taught as RBBB and LBBB"
+    },
+    {
+      "name": "Unifocal PVCs",
+      "into": "pvc",
+      "reason": "Concept of same-focus PVCs, used in the PVC entity"
+    },
+    {
+      "name": "Fever (PVC cause)",
+      "into": "pvc",
+      "reason": "One-word item in a cause list"
+    },
+    {
+      "name": "Hypervolemia",
+      "into": "cvp",
+      "reason": "Named as PVC cause and as a CVP finding"
+    },
+    {
+      "name": "Hypoxia",
+      "into": "pvc",
+      "reason": "One-word item in a cause list"
+    },
+    {
+      "name": "Acidosis / acid-base imbalance",
+      "into": "pvc",
+      "reason": "One-word item in a cause list (also PVC/VF/asystole)"
+    },
+    {
+      "name": "Caffeine, nicotine/smoking, alcohol",
+      "into": "pvc",
+      "reason": "Lifestyle causes listed together"
+    },
+    {
+      "name": "Increased cardiac workload (physical activity)",
+      "into": "pvc",
+      "reason": "One-word cause"
+    },
+    {
+      "name": "Hyperthermia",
+      "into": "asystole",
+      "reason": "One-word item in asystole cause list"
+    },
+    {
+      "name": "Hypo- or hyperglycemia",
+      "into": "asystole",
+      "reason": "One-word item in asystole cause list"
+    },
+    {
+      "name": "Toxins",
+      "into": "asystole",
+      "reason": "One-word item in asystole cause list"
+    },
+    {
+      "name": "Trauma",
+      "into": "asystole",
+      "reason": "One-word item in asystole cause list"
+    },
+    {
+      "name": "Thrombus (coronary or pulmonary)",
+      "into": "asystole",
+      "reason": "Named only as asystole cause"
+    },
+    {
+      "name": "Electrical shock",
+      "into": "vf",
+      "reason": "Named only as VF cause"
+    },
+    {
+      "name": "CNS diseases",
+      "into": "torsades",
+      "reason": "Named only as acquired long-QT cause"
+    },
+    {
+      "name": "Drug toxicity (generic, ecg1 p4)",
+      "into": "digitalis-toxicity",
+      "reason": "Generic; only specific drug taught is digoxin"
+    },
+    {
+      "name": "Digitalis (digoxin) as AV-block cause",
+      "into": "digoxin",
+      "reason": "Drug taught as cause in list"
+    },
+    {
+      "name": "Myocarditis",
+      "into": "av-block",
+      "reason": "Named only in AV-block cause list (ecg4 p3)"
+    },
+    {
+      "name": "Pericarditis",
+      "into": "pericarditis",
+      "reason": "Named only as pulsus paradoxus cause"
+    },
+    {
+      "name": "Mitral valve problems",
+      "into": "valvular-disease",
+      "reason": "Named as pulse-pressure cause"
+    },
+    {
+      "name": "Aortic regurgitation",
+      "into": "valvular-disease",
+      "reason": "Named as pulse-pressure cause"
+    },
+    {
+      "name": "Nonischemic dilated cardiomyopathy",
+      "into": "cardiomyopathy",
+      "reason": "ICD indication, same disease family"
+    },
+    {
+      "name": "Syncope",
+      "into": "eps",
+      "reason": "Named only as an EPS indication"
+    },
+    {
+      "name": "Arrhythmias (general)",
+      "into": "eps",
+      "reason": "Generic; EPS finds their source"
+    },
+    {
+      "name": "Myocardial perforation",
+      "into": "ablation",
+      "reason": "Only as ablation complication"
+    },
+    {
+      "name": "Antipsychotics",
+      "into": "vt",
+      "reason": "Named only as VT cause"
+    },
+    {
+      "name": "Pacemaker syndrome",
+      "into": "pacemaker-complications",
+      "reason": "Listed without detail"
+    },
+    {
+      "name": "Infection (pacemaker)",
+      "into": "pacemaker-complications",
+      "reason": "Listed without detail"
+    },
+    {
+      "name": "Hemothorax",
+      "into": "pacemaker-complications",
+      "reason": "Listed without detail"
+    },
+    {
+      "name": "Catheter / line infection",
+      "into": "cardiac-catheterization",
+      "reason": "Only as catheter complication"
+    },
+    {
+      "name": "Stroke (catheterization complication)",
+      "into": "cardiac-catheterization",
+      "reason": "Listed complication without detail"
+    },
+    {
+      "name": "Thromboembolism",
+      "into": "cardiac-catheterization",
+      "reason": "Listed complication without detail"
+    },
+    {
+      "name": "Pulmonary edema",
+      "into": "cardiac-catheterization",
+      "reason": "Listed complication without detail"
+    },
+    {
+      "name": "Tension pneumothorax (asystole cause)",
+      "into": "pneumothorax",
+      "reason": "Same condition as pneumothorax"
+    },
+    {
+      "name": "Pulmonary artery pressure monitoring",
+      "into": "hemodynamic-monitoring",
+      "reason": "Listed monitoring method"
+    },
+    {
+      "name": "Intra-arterial BP monitoring",
+      "into": "hemodynamic-monitoring",
+      "reason": "Listed monitoring method"
+    },
+    {
+      "name": "Air embolism",
+      "into": "hemodynamic-monitoring",
+      "reason": "Listed complication of monitoring"
+    },
+    {
+      "name": "Hemodialysis",
+      "into": "renal-failure",
+      "reason": "Named only in MCQ scenario"
+    },
+    {
+      "name": "Oxygen 100%",
+      "into": "cardioversion",
+      "reason": "Part of cardioversion preparation list"
+    },
+    {
+      "name": "Ventilation",
+      "into": "cpr",
+      "reason": "Part of CPR in VF and asystole"
+    },
+    {
+      "name": "Pulse check",
+      "into": "cpr",
+      "reason": "CPR step"
+    },
+    {
+      "name": "Neurological assessment",
+      "into": "icu-care-after-vf",
+      "reason": "Part of VF follow-up monitoring"
+    },
+    {
+      "name": "Blood tests (glucose, coagulation, electrolytes, drug levels)",
+      "into": "laboratory-tests",
+      "reason": "General lab panel"
+    },
+    {
+      "name": "Blood count (platelets, Hb, HCT)",
+      "into": "laboratory-tests",
+      "reason": "Pre-catheterization lab list"
+    },
+    {
+      "name": "Electrolyte levels (pre-cath labs)",
+      "into": "laboratory-tests",
+      "reason": "Pre-catheterization lab list"
+    },
+    {
+      "name": "Coagulation tests (PT, PTT, INR)",
+      "into": "laboratory-tests",
+      "reason": "Mention only"
+    },
+    {
+      "name": "Cardiac rehabilitation",
+      "into": "cardiac-rehabilitation",
+      "reason": "Only a stress-test goal"
+    },
+    {
+      "name": "Aminophylline",
+      "into": "theophylline",
+      "reason": "Preparation instruction only"
+    },
+    {
+      "name": "Theophylline",
+      "into": "theophylline",
+      "reason": "Preparation instruction only"
+    },
+    {
+      "name": "Adenosine (stress agent)",
+      "into": "pharmacological-stress-test",
+      "reason": "Listed agent only"
+    },
+    {
+      "name": "Regadenoson (stress agent)",
+      "into": "pharmacological-stress-test",
+      "reason": "Listed agent only"
+    },
+    {
+      "name": "Valsalva maneuver",
+      "into": "nursing-problems-teaching",
+      "reason": "Named only in patient-teaching list"
+    },
+    {
+      "name": "Endocardial vs epicardial pacing leads",
+      "into": "temporary-pacemaker",
+      "reason": "Mode of lead placement"
+    },
+    {
+      "name": "Synchronous vs asynchronous pacing",
+      "into": "temporary-pacemaker",
+      "reason": "Pacing mode on temporary device"
+    },
+    {
+      "name": "Pacemaker code (VVI)",
+      "into": "permanent-pacemaker",
+      "reason": "Code label only"
+    },
+    {
+      "name": "Pacemaker implantation (procedure)",
+      "into": "permanent-pacemaker",
+      "reason": "Procedure of the same device"
+    },
+    {
+      "name": "AV delay (programmed AV wait time)",
+      "into": "pacemaker-assessment",
+      "reason": "One of the assessment data fields"
+    },
+    {
+      "name": "Wearable cardioverter defibrillator vest",
+      "into": "icd",
+      "reason": "Device variant"
+    },
+    {
+      "name": "Propranolol",
+      "into": "beta-blockers",
+      "reason": "Class II example only"
+    },
+    {
+      "name": "Lidocaine (Class IB)",
+      "into": "class-i-antiarrhythmics",
+      "reason": "Class example only"
+    },
+    {
+      "name": "Propafenone (Class IC)",
+      "into": "class-i-antiarrhythmics",
+      "reason": "Class example only"
+    },
+    {
+      "name": "Verapamil (Class IV)",
+      "into": "calcium-channel-blockers",
+      "reason": "Class example only"
+    },
+    {
+      "name": "Diltiazem (Class IV)",
+      "into": "calcium-channel-blockers",
+      "reason": "Class example only"
+    },
+    {
+      "name": "Dabigatran",
+      "into": "doac",
+      "reason": "DOAC class example only"
+    },
+    {
+      "name": "Rivaroxaban",
+      "into": "doac",
+      "reason": "DOAC class example only"
+    },
+    {
+      "name": "Apixaban",
+      "into": "doac",
+      "reason": "DOAC class example only"
+    },
+    {
+      "name": "Edoxaban",
+      "into": "doac",
+      "reason": "DOAC class example only"
+    },
+    {
+      "name": "Generic antiarrhythmic drugs (ICD note)",
+      "into": "antiarrhythmic-classes",
+      "reason": "Generic class reference"
+    },
+    {
+      "name": "Vasopressor medications (generic)",
+      "into": "vasopressin",
+      "reason": "Generic class in asystole/defibrillation text"
+    },
+    {
+      "name": "Suction / crash cart (cardioversion prep)",
+      "into": "cardioversion",
+      "reason": "Preparation list"
+    },
+    {
+      "name": "Bradyarrhythmia (generic)",
+      "into": "bradycardia",
+      "reason": "Same concept; symptoms and treatments taught under bradycardia"
+    },
+    {
+      "name": "Symptoms requiring immediate treatment (LOC, weakness, very low BP, chest pain, diaphoresis, confusion)",
+      "into": "bradycardia",
+      "reason": "Listed under bradyarrhythmia symptoms (ecg2 p4)"
+    },
+    {
+      "name": "Increased intracranial pressure (bradycardia cause)",
+      "into": "bradycardia",
+      "reason": "One-word cause in ecg2 p10"
+    },
+    {
+      "name": "Hypothyroidism (bradycardia cause)",
+      "into": "sinus-brady",
+      "reason": "One-word cause in ecg2 p10"
+    },
+    {
+      "name": "Vagal stimulation as bradycardia cause",
+      "into": "vagal-maneuvers",
+      "reason": "Listed as cause (ecg2 p10)"
+    },
+    {
+      "name": "Anemia (tachycardia cause)",
+      "into": "sinus-tachy",
+      "reason": "One-word cause (ecg2 p7)"
+    },
+    {
+      "name": "Stimulant drugs: amphetamines, cocaine, ecstasy",
+      "into": "sinus-tachy",
+      "reason": "Listed tachycardia causes (ecg2 p7)"
+    },
+    {
+      "name": "Stimulants: caffeine, nicotine, alcohol",
+      "into": "sinus-tachy",
+      "reason": "Listed causes (ecg2 p7, p17); caffeine avoided in POTS (p8)"
+    },
+    {
+      "name": "Autonomic tone (sympathetic / parasympathetic)",
+      "into": "sinus-tachy",
+      "reason": "Listed tachycardia cause (ecg2 p7)"
+    },
+    {
+      "name": "Paroxysmal arrhythmia (sudden onset and end)",
+      "into": "svt",
+      "reason": "Printed paroxysmal wording (ecg2 p20-21)"
+    },
+    {
+      "name": "SVT symptoms and cardiogenic shock risk",
+      "into": "svt",
+      "reason": "Printed list (ecg2 p21)"
+    },
+    {
+      "name": "Re-entry mechanism (AV-node circuit)",
+      "into": "svt",
+      "reason": "Mechanism of AVNRT (ecg2 p20)"
+    },
+    {
+      "name": "SVT triggers: caffeine, nicotine, stress, hypoxia, digitalis poisoning, hypokalemia, ischemia, COPD, cardiomyopathy",
+      "into": "svt",
+      "reason": "Trigger list (ecg2 p20)"
+    },
+    {
+      "name": "COPD (chronic obstructive lung disease)",
+      "into": "aflutter",
+      "reason": "Listed flutter cause (ecg2 p30) and SVT trigger (p20)"
+    },
+    {
+      "name": "Pulmonary hypertension (flutter cause)",
+      "into": "aflutter",
+      "reason": "Named cause (ecg2 p30)"
+    },
+    {
+      "name": "Open-heart surgery (flutter cause)",
+      "into": "aflutter",
+      "reason": "Named cause; diagram shows surgical scars (ecg2 p30)"
+    },
+    {
+      "name": "Advanced AV block and 2:1 conduction titles",
+      "into": "aflutter",
+      "reason": "Printed titles of flutter strips (ecg2 p28-29)"
+    },
+    {
+      "name": "Junctional escape beat after non-conducted flutter wave",
+      "into": "aflutter",
+      "reason": "Printed on p28 strip"
+    },
+    {
+      "name": "Hyperthyroidism (AF risk factor and flutter cause)",
+      "into": "afib",
+      "reason": "ecg2 p30 (flutter cause) and p34 (AF risk)"
+    },
+    {
+      "name": "AF risk factors list (age, male sex, obesity/alcohol, HTN, diabetes, CVA, kidney disease, HF/mitral valve, congenital/genetic, cardiac surgery)",
+      "into": "afib",
+      "reason": "Printed list (ecg2 p34)"
+    },
+    {
+      "name": "AF symptoms list (HF, dyspnea, fatigue, exercise intolerance, weakness, hypotension, palpitations, joint pain, pulmonary edema, reduced consciousness)",
+      "into": "afib",
+      "reason": "Printed list (ecg2 p35)"
+    },
+    {
+      "name": "AF complications: dementia, pulmonary embolism, death",
+      "into": "afib",
+      "reason": "Printed list (ecg2 p36)"
+    },
+    {
+      "name": "AV synchrony loss in AF",
+      "into": "afib",
+      "reason": "Printed (ecg2 p35)"
+    },
+    {
+      "name": "Left atrial clots (thrombus) before cardioversion or ablation",
+      "into": "tee",
+      "reason": "Reason for TEE after 48 h (ecg2 p37-38)"
+    },
+    {
+      "name": "Sinus rhythm (restoration goal)",
+      "into": "cardioversion",
+      "reason": "Goal of cardioversion (ecg2 p37)"
+    },
+    {
+      "name": "Ischemic changes (ICU monitoring target)",
+      "into": "cardiac-monitor",
+      "reason": "Monitoring reason in ICU (ecg2 p42)"
+    },
+    {
+      "name": "Arrhythmias and conduction disorders (ICU monitoring target)",
+      "into": "cardiac-monitor",
+      "reason": "Bedside monitoring reason (ecg2 p42)"
+    },
+    {
+      "name": "Continuous BP estimation (during thrombolysis)",
+      "into": "cardiac-monitor",
+      "reason": "Nursing step (cad6 p46)"
+    },
+    {
+      "name": "Bleeding (anticoagulant complication)",
+      "into": "anticoagulants",
+      "reason": "Main risk (ecg2 p39)"
+    },
+    {
+      "name": "Compensatory pause",
+      "into": "pac",
+      "reason": "Longer interval after premature beat (ecg2 p18)"
+    },
+    {
+      "name": "Ectopic focus / automaticity",
+      "into": "pac",
+      "reason": "Abnormal atrial focus diagram (ecg2 p15-16)"
+    },
+    {
+      "name": "Shorter P-P interval (premature beat)",
+      "into": "pac",
+      "reason": "Ecg2 p16"
+    },
+    {
+      "name": "Cor pulmonale (PAC cause)",
+      "into": "pac",
+      "reason": "Listed PAC cause (ecg2 p17)"
+    },
+    {
+      "name": "Atrial ischemia / atrial infarction (PAC cause)",
+      "into": "pac",
+      "reason": "Listed PAC cause (ecg2 p17)"
+    },
+    {
+      "name": "White coat hypertension",
+      "into": "hypertension",
+      "reason": "One of four types (cad6 p17)"
+    },
+    {
+      "name": "Malignant hypertension",
+      "into": "hypertension",
+      "reason": "One of four types (cad6 p17)"
+    },
+    {
+      "name": "Retinopathy (HTN complication)",
+      "into": "hypertension",
+      "reason": "Listed complication (cad6 p18)"
+    },
+    {
+      "name": "Hypoxemia (oxygen indication)",
+      "into": "oxygen-therapy",
+      "reason": "Oxygen given only with hypoxemia (cad6 p35)"
+    },
+    {
+      "name": "Endothelin-1 and interleukin-6 (AF markers)",
+      "into": "crp",
+      "reason": "Printed markers (ecg2 p35)"
+    },
+    {
+      "name": "Blood tests: enzymes and electrolytes (nursing follow-up)",
+      "into": "laboratory-tests",
+      "reason": "ecg2 p4"
+    },
+    {
+      "name": "Blood tests for biomarkers (ACS)",
+      "into": "laboratory-tests",
+      "reason": "Named diagnostic blood tests (cad6 p8, p22)"
+    },
+    {
+      "name": "Blood tests (HCT, HB) during thrombolysis",
+      "into": "laboratory-tests",
+      "reason": "Nursing bleeding monitoring (cad6 p46)"
+    },
+    {
+      "name": "Diastole (myocardial perfusion)",
+      "into": "cardiac-cycle",
+      "reason": "Tachy shortens, brady lengthens diastole (ecg2 p4)"
+    },
+    {
+      "name": "Stroke (hemorrhagic)",
+      "into": "stroke",
+      "reason": "Thrombolysis contraindication (cad6 p45, p54)"
+    },
+    {
+      "name": "Intracranial vessel malformation (thrombolysis contraindication)",
+      "into": "thrombolysis",
+      "reason": "Absolute contraindication (cad6 p45)"
+    },
+    {
+      "name": "Uncontrolled hypertension (thrombolysis contraindication)",
+      "into": "thrombolysis",
+      "reason": "cad6 p45, handwritten note"
+    },
+    {
+      "name": "Pericardial effusion",
+      "into": "cardiac-tamponade",
+      "reason": "Listed with tamponade (cad6 p30)"
+    },
+    {
+      "name": "Pathological heart sounds (S3, S4)",
+      "into": "mi",
+      "reason": "MI complication (cad6 p30)"
+    },
+    {
+      "name": "Recurrent MI (re-infarction)",
+      "into": "mi",
+      "reason": "MI complication (cad6 p30)"
+    },
+    {
+      "name": "Mitral valve insufficiency (MI complication)",
+      "into": "valvular-disease",
+      "reason": "cad6 p30"
+    },
+    {
+      "name": "Mitral valve prolapse (ST depression cause)",
+      "into": "valvular-disease",
+      "reason": "cad6 p29"
+    },
+    {
+      "name": "Subendocardial infarction (ST depression cause)",
+      "into": "nstemi",
+      "reason": "cad6 p29"
+    },
+    {
+      "name": "Non Q-wave MI (ST depression cause)",
+      "into": "nstemi",
+      "reason": "cad6 p29"
+    },
+    {
+      "name": "Ventricular hypertrophy (ST depression cause)",
+      "into": "ischemia",
+      "reason": "cad6 p29"
+    },
+    {
+      "name": "Inadequate coronary blood flow (image label)",
+      "into": "ischemia",
+      "reason": "cad6 p45-48"
+    },
+    {
+      "name": "Atherothrombosis",
+      "into": "atherosclerosis",
+      "reason": "Outcome list (cad6 p4)"
+    },
+    {
+      "name": "Plaque rupture and thrombus",
+      "into": "atherosclerosis",
+      "reason": "Diagram steps (cad6 p3-5)"
+    },
+    {
+      "name": "Coronary plaque and blood clot (thrombus)",
+      "into": "atherosclerosis",
+      "reason": "Diagram (cad6 p44)"
+    },
+    {
+      "name": "Coronary artery blockage (plaque and blood clot)",
+      "into": "atherosclerosis",
+      "reason": "Diagram (cad6 p45-48)"
+    },
+    {
+      "name": "Peripheral arterial disease",
+      "into": "atherosclerosis",
+      "reason": "Outcome and risk factor (cad6 p4, p14, p18)"
+    },
+    {
+      "name": "Non-modifiable risk factors (age, sex, family history)",
+      "into": "cad",
+      "reason": "cad6 p14"
+    },
+    {
+      "name": "Obesity (risk factor)",
+      "into": "cad",
+      "reason": "cad6 p14, p20, p53"
+    },
+    {
+      "name": "Lack of exercise (risk factor)",
+      "into": "cad",
+      "reason": "cad6 p14"
+    },
+    {
+      "name": "Stress (risk factor)",
+      "into": "cad",
+      "reason": "cad6 p14, p18"
+    },
+    {
+      "name": "Abdominal aortic aneurysm",
+      "into": "cad",
+      "reason": "Modifiable risk factor (cad6 p14)"
+    },
+    {
+      "name": "Carotid artery disease",
+      "into": "cad",
+      "reason": "Modifiable risk factor (cad6 p14)"
+    },
+    {
+      "name": "Referred pain sites in angina",
+      "into": "angina",
+      "reason": "Pain diagrams (cad6 p6-7)"
+    },
+    {
+      "name": "Chronic stable angina",
+      "into": "angina-stable",
+      "reason": "Same description as stable angina (cad6 p9)"
+    },
+    {
+      "name": "Tachycardia and tachypnea (ACS signs)",
+      "into": "acs",
+      "reason": "ACS diagnostic signs (cad6 p22)"
+    },
+    {
+      "name": "Insulin (insulin resistance)",
+      "into": "metabolic-syndrome",
+      "reason": "Glucose criterion (cad6 p15)"
+    },
+    {
+      "name": "Antioxidant vitamins (diabetes advice)",
+      "into": "diabetes",
+      "reason": "cad6 p20"
+    },
+    {
+      "name": "Blood glucose monitoring (diabetes)",
+      "into": "diabetes",
+      "reason": "cad6 p39, p53"
+    },
+    {
+      "name": "Smoking cessation (ACS protocol)",
+      "into": "smoking",
+      "reason": "cad6 p34"
+    },
+    {
+      "name": "Bed rest (ACS protocol)",
+      "into": "acs-immediate-care",
+      "reason": "Bed rest 12-24 h (cad6 p34)"
+    },
+    {
+      "name": "ICU/CCU hospitalization",
+      "into": "acs-immediate-care",
+      "reason": "ACS protocol (cad6 p34)"
+    },
+    {
+      "name": "Pain assessment and management (analgesics and aspirin)",
+      "into": "acs-immediate-care",
+      "reason": "Immediate care bundle (cad6 p33)"
+    },
+    {
+      "name": "Off-pump coronary artery bypass (OPCAB)",
+      "into": "cabg",
+      "reason": "Named technique (cad6 p48)"
+    },
+    {
+      "name": "Minimally invasive surgical techniques (CABG)",
+      "into": "cabg",
+      "reason": "Named technique (cad6 p48)"
+    },
+    {
+      "name": "Coronary stent implantation",
+      "into": "pci",
+      "reason": "Stent placed during PCI (cad6 p49-50)"
+    },
+    {
+      "name": "Acute coronary vessel constriction and tear during PCI",
+      "into": "pci",
+      "reason": "PCI complication (cad6 p50)"
+    },
+    {
+      "name": "Sudden vessel closure after PCI",
+      "into": "pci",
+      "reason": "PCI complication (cad6 p50)"
+    },
+    {
+      "name": "Renal injury after PCI",
+      "into": "pci",
+      "reason": "PCI complication (cad6 p50)"
+    },
+    {
+      "name": "Thrombin inhibitor (unclear name, post-PCI list)",
+      "into": "heparin",
+      "reason": "cad6 p49 list text unclear"
+    },
+    {
+      "name": "Enoxaparin (Clexane)",
+      "into": "heparin",
+      "reason": "ecg2 p39"
+    },
+    {
+      "name": "Alteplase (Activase)",
+      "into": "thrombolytics",
+      "reason": "cad6 p44"
+    },
+    {
+      "name": "Reteplase (r-PA)",
+      "into": "thrombolytics",
+      "reason": "cad6 p44"
+    },
+    {
+      "name": "Tenecteplase (TNKase)",
+      "into": "thrombolytics",
+      "reason": "cad6 p44"
+    },
+    {
+      "name": "Prasugrel (Effient)",
+      "into": "thienopyridines",
+      "reason": "cad6 p41"
+    },
+    {
+      "name": "Cholesterol-lowering drugs",
+      "into": "statins",
+      "reason": "cad6 p14, p19 (no drug named)"
+    },
+    {
+      "name": "Antacids",
+      "into": "analgesics",
+      "reason": "Chest-pain table (cad6 p57)"
+    },
+    {
+      "name": "Alpha blockers (HTN drug therapy)",
+      "into": "beta-blockers",
+      "reason": "Listed with beta-blockers (cad6 p18)"
+    },
+    {
+      "name": "Angiotensin II receptor blockers (ARB)",
+      "into": "ace-inhibitors",
+      "reason": "cad6 p18, p34"
+    },
+    {
+      "name": "Flecainide (atrial antiarrhythmic option)",
+      "into": "antiarrhythmic-classes",
+      "reason": "ecg2 p39 list only"
+    },
+    {
+      "name": "Ibutilide (atrial antiarrhythmic option)",
+      "into": "antiarrhythmic-classes",
+      "reason": "ecg2 p39 list only"
+    },
+    {
+      "name": "Anxiety reduction (music therapy, guided imagery)",
+      "into": "nursing-care-acs",
+      "reason": "cad6 p47"
+    },
+    {
+      "name": "Anxiety level assessment (ACS nursing)",
+      "into": "nursing-care-acs",
+      "reason": "cad6 p47"
+    },
+    {
+      "name": "Anxiety (cause of chest pain)",
+      "into": "chest-pain-assessment",
+      "reason": "cad6 p57"
+    },
+    {
+      "name": "Pleuropulmonary chest pain",
+      "into": "chest-pain-assessment",
+      "reason": "cad6 p57"
+    },
+    {
+      "name": "Esophageal-gastric chest pain",
+      "into": "chest-pain-assessment",
+      "reason": "cad6 p57"
+    },
+    {
+      "name": "Arrhythmias (fast and slow): call doctor",
+      "into": "dysrhythmia",
+      "reason": "cad6 p54 patient teaching"
+    },
+    {
+      "name": "Mitral valve problems (pulse pressure)",
+      "into": "valvular-disease",
+      "reason": "hemodynamics p16 (existing item kept)"
+    },
+    {
+      "name": "Hemorrhagic stroke",
+      "into": "stroke",
+      "reason": "Thrombolysis contraindication (cad6 p45)"
+    }
+  ]
+}

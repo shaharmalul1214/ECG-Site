@@ -1,0 +1,222 @@
+{
+ "ptb2936": {
+  "label": "NORM",
+  "lead": "II"
+ },
+ "ptb6815": {
+  "label": "NORM",
+  "lead": "II"
+ },
+ "ptb108": {
+  "label": "STACH",
+  "lead": "II"
+ },
+ "ptb2961": {
+  "label": "STACH",
+  "lead": "II"
+ },
+ "ptb6947": {
+  "label": "STACH",
+  "lead": "II"
+ },
+ "ptb11331": {
+  "label": "SBRAD",
+  "lead": "II"
+ },
+ "ptb2830": {
+  "label": "SARRH",
+  "lead": "II"
+ },
+ "ptb4478": {
+  "label": "PAC",
+  "lead": "II"
+ },
+ "ptb1919": {
+  "label": "PSVT",
+  "lead": "II"
+ },
+ "ptb14286": {
+  "label": "PSVT",
+  "lead": "II"
+ },
+ "ptb3267": {
+  "label": "PSVT",
+  "lead": "II"
+ },
+ "ptb2624": {
+  "label": "AFIB",
+  "lead": "II"
+ },
+ "ptb6218": {
+  "label": "AFIB",
+  "lead": "II"
+ },
+ "ptb10054": {
+  "label": "AFIB",
+  "lead": "II"
+ },
+ "ptb3306": {
+  "label": "AFLT",
+  "lead": "II"
+ },
+ "ptb20": {
+  "label": "AFLT",
+  "lead": "II"
+ },
+ "ptb8683": {
+  "label": "AFLT",
+  "lead": "II"
+ },
+ "ptb10543": {
+  "label": "PVC",
+  "lead": "II"
+ },
+ "ptb15912": {
+  "label": "PVC",
+  "lead": "II"
+ },
+ "ptb219": {
+  "label": "PVC",
+  "lead": "II"
+ },
+ "ptb6918": {
+  "label": "BIGU",
+  "lead": "II"
+ },
+ "ptb959": {
+  "label": "3AVB",
+  "lead": "II"
+ },
+ "ptb15812": {
+  "label": "CLBBB",
+  "lead": "V1"
+ },
+ "ptb3723": {
+  "label": "PACE",
+  "lead": "II"
+ },
+ "ptb15841": {
+  "label": "PACE",
+  "lead": "II"
+ },
+ "ptb8967": {
+  "label": "PACE",
+  "lead": "II"
+ },
+ "vf418-867": {
+  "label": "VFL",
+  "lead": "ECG"
+ },
+ "vf422-1335": {
+  "label": "VT",
+  "lead": "ECG"
+ },
+ "vf426-1740": {
+  "label": "VT",
+  "lead": "ECG"
+ },
+ "vf422-1535": {
+  "label": "VF",
+  "lead": "ECG"
+ },
+ "vf424-1259": {
+  "label": "VF",
+  "lead": "ECG"
+ },
+ "vf423-1360": {
+  "label": "ASYS",
+  "lead": "ECG"
+ },
+ "vf424-1370": {
+  "label": "ASYS",
+  "lead": "ECG"
+ },
+ "vf607-0": {
+  "label": "NOD",
+  "lead": "ECG"
+ },
+ "ptb5084": {
+  "label": "CLBBB",
+  "lead": "V1"
+ },
+ "ptb5889": {
+  "label": "OLDMI-AS",
+  "lead": "V2"
+ },
+ "ptb12605": {
+  "label": "OLDMI-AS",
+  "lead": "V2"
+ },
+ "ptb5365": {
+  "label": "STEMI-AS",
+  "lead": "V2"
+ },
+ "ptb13858": {
+  "label": "STEMI-AS",
+  "lead": "V2"
+ },
+ "ptb20139": {
+  "label": "STEMI-AS",
+  "lead": "V2"
+ },
+ "ptb3076": {
+  "label": "STEMI-AS",
+  "lead": "V2"
+ },
+ "ptb151": {
+  "label": "NORM",
+  "lead": "II"
+ },
+ "ptb309": {
+  "label": "NORM",
+  "lead": "II"
+ },
+ "ptb611": {
+  "label": "SBRAD",
+  "lead": "II"
+ },
+ "ptb920": {
+  "label": "SBRAD",
+  "lead": "II"
+ },
+ "ptb149": {
+  "label": "SARRH",
+  "lead": "II"
+ },
+ "ptb881": {
+  "label": "SARRH",
+  "lead": "II"
+ },
+ "ptb98": {
+  "label": "SARRH",
+  "lead": "II"
+ },
+ "ptb8872": {
+  "label": "BIGU",
+  "lead": "II"
+ },
+ "ptb20631": {
+  "label": "BIGU",
+  "lead": "II"
+ },
+ "ptb18093": {
+  "label": "LNGQT",
+  "lead": "II"
+ },
+ "ptb6310": {
+  "label": "LNGQT",
+  "lead": "II"
+ },
+ "ptb532": {
+  "label": "STEMI-INF",
+  "lead": "III"
+ },
+ "ptb7835": {
+  "label": "STEMI-ANT",
+  "lead": "V3"
+ },
+ "ptb12388": {
+  "label": "STEMI-ANT",
+  "lead": "V3"
+ }
+}

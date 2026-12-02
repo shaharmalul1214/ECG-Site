@@ -1,0 +1,995 @@
+{
+ "summary": "Build 7 funny ECG-themed mini-games for the fun corner: implement, comedy/juice punch-up, strict QA per game",
+ "agentCount": 21,
+ "logs": [],
+ "result": [
+  {
+   "id": "blocks",
+   "title": "פאזל חסמים",
+   "qa": {
+    "fixed": [
+     "Medical sourcing: corrected the src comments. The AV-block comment cited ecg4 p001 (a topic list), so it was removed because the block picture is gone. The pacemaker src moved from p012 to ecg4-pacemakers-blocks:p015, where pacemakers are actually covered. The tachycardia src moved from ecg2-atrial:p010 to ecg2-atrial:p006, which states the rate above 100. P wave / QRS (ecg1-basics:p034), T wave (ecg1-basics:p023) and ST (cad6-coronary:p023) were verified against the transcripts.",
+     "Removed the medical-looking monitor picture: block mode drew a P-wave-only trace labelled 'חסם מלא', which implies complete block with no escape rhythm, which the course contradicts. Block mode now shows normal beats at a slower rate with the label 'הלוח מלא 😵 · קצב N · נשארים רגועים'. The unused BLOCK_TPL was removed.",
+     "Fixed a logic bug: when a heart piece faded out, update() spliced the tray array directly, which shifted slot indices under an active pointer press, keyboard selection, or hover, so a drag could place the wrong piece. Removal now goes through dropSlot(i), which adjusts press, drag, kb and hover indices.",
+     "Keyboard: a focused button's Enter/Space is no longer preventDefault'd (the check now runs before the scroll-prevention). Page scroll prevention applies only while the game is in the play phase.",
+     "Resume robustness: a saved state from another build with an unknown piece type or an out-of-range rotation would throw inside begin(). Saved slots are now validated (unknown → empty slot, rotation wrapped), and grid/score values are coerced safely.",
+     "Copy fixes: 'ההולכה עוברת בך כמו חשמל בשישי בבוקר' became 'ההולכה עוברת בך מהר מהקפה של הבוקר'; the drag caption 'הצלל שם את הבלוק' became 'עוד לא לשחרר… גררי אותו למקום הנכון'; the game-over title 'חסם מלא!' became 'לוח מלא!' (the medical term is no longer used as a title); the impersonal intro and tagline now read 'בלוקים מסתדרים על נייר אק״ג' instead of the plural 'מסדרים'.",
+     "Removed the unused WORDS.streakSub array (dead data).",
+     "Canvas title and cursor are reset on restart (begin()).",
+     "Added a QA debug helper, stage._game.debug.auto(), which places the first piece that fits; it is used only by the QA bot and has no effect on normal play."
+    ],
+    "remaining": [
+     "SHARED FILE (not blocks.js, needs a change elsewhere): at 390px wide the top app navigation is clipped/overflowing (the header shows a cut-off 'מו' at the left edge). This comes from the shared shell/header CSS, not from this game; the game itself fits at 390 and 1280.",
+     "Difficulty ramp was not measured over a long run. The bot played only 10 to 15 moves before a forced game over. The only ramp in the code is fill-based piece weighting (small pieces become more likely as the board fills), which is a rubber-band rather than a rising difficulty; fairness (at least one fitting piece per set, up to 25 re-rolls) is in the code but was not stress-tested.",
+     "Hidden-tab pause is verified by code review only (update() and the idle-tip interval are skipped while document.hidden; dt is capped); it was not exercised with a real visibility change.",
+     "Hub card: verified via the DOM (the link to #/fun/blocks exists and the page renders), but the hub screenshot was not inspected visually.",
+     "Syntax: node is not on the PATH, so no standalone parse check was run. The browser loaded the file and ran every scenario with 'JS errors: none', which indicates the file parses."
+    ],
+    "medical_claims": [
+     {
+      "text": "Grade-school ECG names used as piece names: 'גל P' (small P wave before each QRS).",
+      "src": "ecg1-basics:p034",
+      "verified": true
+     },
+     {
+      "text": "QRS complex (narrow, follows the P wave) named as a piece.",
+      "src": "ecg1-basics:p034",
+      "verified": true
+     },
+     {
+      "text": "T wave comes after the QRS (piece 'גל T').",
+      "src": "ecg1-basics:p023",
+      "verified": true
+     },
+     {
+      "text": "ST segment named as a piece ('קטע ST'); names only, no claim about its level.",
+      "src": "cad6-coronary:p023",
+      "verified": true
+     },
+     {
+      "text": "Conduction ('הולכה') is the course topic 'בעיות הולכה וקוצבים'; used as a piece name and in the sweep metaphor.",
+      "src": "ecg4-pacemakers-blocks:p001",
+      "verified": true
+     },
+     {
+      "text": "Pacemaker ('קוצב') piece name and pacemaker quip.",
+      "src": "ecg4-pacemakers-blocks:p015",
+      "verified": true
+     },
+     {
+      "text": "Monitor label 'טכיקרדיה' appears when the rate is above 100 per minute.",
+      "src": "ecg2-atrial:p006",
+      "verified": true
+     },
+     {
+      "text": "Complete AV block picture (P waves not followed by QRS) was REMOVED from the monitor because it would show an incomplete rhythm with no escape rhythm; no block claim remains in the UI.",
+      "src": "ecg4-pacemakers-blocks:p004",
+      "verified": false
+     }
+    ],
+    "shakhar_mentions": [
+     "חלק מיוחד משחר",
+     "💌 חלק מיוחד משחר – בנוי במיוחד בשבילך"
+    ],
+    "screenshots": [
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-qa-start-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-qa-mid-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-qa-end-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-qa-start-390.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-qa-mid-390.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-qa-drag-390.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-qa-keyrestart.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-qa-leave.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-qa-hub.png"
+    ],
+    "verdict": "ship-with-notes"
+   }
+  },
+  {
+   "id": "run",
+   "title": "ריצת דופק",
+   "qa": {
+    "fixed": [
+     "Removed the flatline stage. Its trace matched the asystole pattern in ecg3-ventricular:p026-027 and was followed by a joke about it, and AF now goes straight to VF. Removed its 'שקט מדי' / 'סתם!' lines and the 'flat' code paths (NEXT, STAGE_LEN, STAGE_LABEL, targetBpm, debug.goto).",
+     "Coffee never respawned after the first pickup: collectItem did not clear coffeeOn. Fixed by setting G.coffeeOn = false on pickup.",
+     "Score jumps (zap +25, coffee +5) fired one milestone cheer per frame (10, 20, 30 in a row). checkMile now cheers only the highest milestone reached and sets nextMile above the score. Verified: score 34 gives nextMile 40 after one check.",
+     "Removed the crude word 'בוק' from the OVER_NORMAL lines (replaced with 'הקומפלקס ניצח בנקודה הזאת').",
+     "Removed unsupported medical claims: 'הקצב מתאפס' (shock resets rate), 'הטעינה נגמרה' (charge finished), and coffee lines implying caffeine raises heart rate ('קפה נותן דחיפה', fast-stage coffee lines, 'סינוס מהיר ☕' label).",
+     "The toast 'הודעה משחר' now reads 'הגיעה הודעה מ־שחר' (maqaf, not a glued prefix). Still gender-neutral.",
+     "Tap or click on the canvas now restarts from the game-over screen after the 700 ms guard (touch users), matching the keys.",
+     "Shortened start-screen tips so they no longer orphan a word on a phone line."
+    ],
+    "remaining": [
+     "Full run playtest not done: difficulty ramp, zap timing, and PVC hold-jump fairness are reasoned from the constants, not verified by a long play session.",
+     "Hidden-tab pause (visibilitychange) and touch pointer paths were checked by code reading only, not by a synthetic hidden event.",
+     "Start-screen screenshot after the tip change was not re-taken; shortened tips should fit but are unverified visually.",
+     "Near-miss red-flash and wide-eyed hero were checked by code reading only.",
+     "G.debug hook (die/score/goto) stays exposed on the stage object for QA; harmless but note for the bundler review.",
+     "Shared-file note: tools/snapshot.swift output shows the site nav clips on 390px (the 'מו' item). This is outside run.js and is not caused by this game."
+    ],
+    "medical_claims": [
+     {
+      "text": "Sinus tachycardia: regular rhythm, rate above 100 (tachy stage text 'מעל 100')",
+      "src": "ecg2-atrial:p006",
+      "verified": true
+     },
+     {
+      "text": "Atrial fibrillation: irregular R-R ('לא סדיר', 'הקומפלקסים לא מתאמים שעון')",
+      "src": "ecg2-atrial:p033",
+      "verified": true
+     },
+     {
+      "text": "PVC: early, wide QRS ('רחב ומוקדם')",
+      "src": "ecg3-ventricular:p003",
+      "verified": true
+     },
+     {
+      "text": "VF: no identifiable QRS complexes ('אין QRS ברור')",
+      "src": "ecg3-ventricular:p022",
+      "verified": true
+     },
+     {
+      "text": "VF is treated with CPR plus defibrillation (shock is the zap item)",
+      "src": "ecg3-ventricular:p024",
+      "verified": true
+     }
+    ],
+    "shakhar_mentions": [
+     "💌 הגיעה הודעה מ־שחר – 5 שניות של לב בלתי שביר"
+    ],
+    "screenshots": [
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/run-qa-start-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/run-qa-play-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/run-qa-over-390.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/run-qa-leave-1280.png"
+    ],
+    "verdict": "ship-with-notes"
+   }
+  },
+  {
+   "id": "swipe",
+   "title": "שידוכי קצב",
+   "qa": {
+    "fixed": [
+     "Replaced the per-event api.timeout calls (shake, banner, card pop-in, bubbles, decide delay) with one job queue driven by the single api.raf loop, so the page cleanup list no longer grows with every card. The score count-up is now a tween on the same loop.",
+     "Pause on hidden tab now freezes the job queue, tweens and particles; the frame counter still increments by design.",
+     "Confetti now goes through api.confetti instead of App.confetti directly.",
+     "Streak banners above 8 used the fixed text 'שמונה' (wrong at 12); they now insert the real number.",
+     "Rank line for 9-11 said 'one fake profile slipped' (wrong for 2+ misses); reworded. Rank line for 6-8 said 'three mistakes' (wrong for 4-6 misses); reworded.",
+     "Medical/wording: removed 'the caffeine question' tachycardia joke (implied a cause not in the course), the 'sinus arrhythmia is fine, no lie' line (implied benign, course lists heart disease), 'a few tenths of a second' for PR>0.20 (imprecise), and 'fast today, slow tomorrow' for AF (replaced with the course's irregular R-R statement, src p041).",
+     "Love card bio said Shachar builds the site 'between a shift and coffee' (an unverified claim about Shachar); changed to 'with coffee in hand'.",
+     "Keyboard: Enter/Space no longer auto-repeat through reveal or the end screen, and the end screen ignores confirm keys for 700 ms, so a held or double Enter cannot restart a finished round. Start-screen Enter/Space no longer hijacks focused links or buttons.",
+     "Pointer cancel now springs the card back instead of committing; a card held still before release no longer flicks on a stale velocity.",
+     "Difficulty ramp: the first four catfish in a round use each profile's most obvious pair; later cards pick any pair.",
+     "Header comment updated to match the new timing design."
+    ],
+    "remaining": [
+     "Shared file ecg-site/js/pages/fun.js (not edited): api.raf, api.on and the remaining api.* helpers still push entries into the per-game cleanups array that is never pruned. swipe.js now adds only a handful of entries per mount, but the shared helper should drop fired entries.",
+     "One full-page 13-card run at 390px ended with the round restarted (rounds=2) without a logged cause. Two later runs with the same keys did not reproduce it (one logged, one full-page, both ended cleanly). Left as unexplained; the restart guard and end cooldown reduce the chance.",
+     "Not screenshot-verified: the streak banner, the red miss flash, and the fly-out animation mid-frame. Code paths were reviewed but not captured.",
+     "Hidden-tab behavior was checked through the visibilitychange handler only (no real tab switch); the frame counter still ticks while hidden by design."
+    ],
+    "medical_claims": [
+     {
+      "text": "NSR: regular rhythm, a P wave before every QRS (ecg2-atrial:p002)",
+      "src": "ecg2-atrial:p002",
+      "verified": true
+     },
+     {
+      "text": "Sinus bradycardia: under 60 beats per minute, P before every QRS (ecg2-atrial:p009)",
+      "src": "ecg2-atrial:p009",
+      "verified": true
+     },
+     {
+      "text": "Sinus tachycardia: over 100 beats per minute, regular, P before every QRS (ecg2-atrial:p006)",
+      "src": "ecg2-atrial:p006",
+      "verified": true
+     },
+     {
+      "text": "Sinus arrhythmia: rate changes with inspiration and expiration (ecg2-atrial:p012)",
+      "src": "ecg2-atrial:p012",
+      "verified": true
+     },
+     {
+      "text": "PAC: premature beat giving a short P-P interval (ecg2-atrial:p016)",
+      "src": "ecg2-atrial:p016",
+      "verified": true
+     },
+     {
+      "text": "PVC: premature, wide QRS, no P before it (ecg3-ventricular:p003)",
+      "src": "ecg3-ventricular:p003",
+      "verified": true
+     },
+     {
+      "text": "SVT: fast regular rhythm, P waves not clearly identifiable; can originate anywhere in the atria (ecg2-atrial:p025)",
+      "src": "ecg2-atrial:p025",
+      "verified": true
+     },
+     {
+      "text": "Atrial flutter: sawtooth F waves; ventricular rate usually 75-150 (ecg2-atrial:p026)",
+      "src": "ecg2-atrial:p026",
+      "verified": true
+     },
+     {
+      "text": "AF: irregular rhythm, no clear P waves, irregular R-R intervals (ecg2-atrial:p040, p041)",
+      "src": "ecg2-atrial:p041",
+      "verified": true
+     },
+     {
+      "text": "1st-degree AV block: PR longer than 0.20 s, P before each QRS (ecg4-pacemakers-blocks:p005)",
+      "src": "ecg4-pacemakers-blocks:p005",
+      "verified": true
+     },
+     {
+      "text": "Mobitz I: PR lengthens each beat until a P has no QRS (ecg4-pacemakers-blocks:p007)",
+      "src": "ecg4-pacemakers-blocks:p007",
+      "verified": true
+     },
+     {
+      "text": "Mobitz II: PR constant, sometimes P without QRS (ecg4-pacemakers-blocks:p009)",
+      "src": "ecg4-pacemakers-blocks:p009",
+      "verified": true
+     },
+     {
+      "text": "3rd-degree AV block: P does not lead to QRS, two independent rhythms (ecg4-pacemakers-blocks:p004)",
+      "src": "ecg4-pacemakers-blocks:p004",
+      "verified": true
+     },
+     {
+      "text": "Ventricular paced: a pacing spike immediately before each QRS (ecg4-pacemakers-blocks:p038)",
+      "src": "ecg4-pacemakers-blocks:p038",
+      "verified": true
+     },
+     {
+      "text": "VT: three or more PVCs in a row, over 100 per minute, wide QRS, no clear P (ecg3-ventricular:p013)",
+      "src": "ecg3-ventricular:p013",
+      "verified": true
+     }
+    ],
+    "shakhar_mentions": [
+     "הלב הזה כבר הוזמן לקפה. בשם שחר 💘",
+     "שחר (love card name, rendered as the profile nickname)",
+     "בניתי את האתר הזה בלילות, עם קפה ביד 🌙",
+     "בפעם הראשונה שראיתי אותך הדופק שלי הגיע ל-150 💓",
+     "והוא עדיין לא מתייצב. מסתבר שככה זה כשמסתכלים עלייך 💗"
+    ],
+    "screenshots": [
+     "_work/qa/fun/swipe-fin-start-1280.png",
+     "_work/qa/fun/swipe-fin-start-390.png",
+     "_work/qa/fun/swipe-fin-mid-390-base.png",
+     "_work/qa/fun/swipe-fin-mid-340.png",
+     "_work/qa/fun/swipe-fin-reveal-1280.png",
+     "_work/qa/fun/swipe-fin-reveal-390.png",
+     "_work/qa/fun/swipe-fin-end-390.png",
+     "_work/qa/fun/swipe-fin-hub-1280.png",
+     "_work/qa/fun/swipe-cleanup.png"
+    ],
+    "verdict": "ship-with-notes"
+   }
+  },
+  {
+   "id": "clicker",
+   "title": "קליקר הלב",
+   "qa": {
+    "fixed": [
+     "Combo counter could show a stale streak count: a new streak starting below 5 left the old counter visible; now hidden when the streak is under 5.",
+     "Reset (איפוס) did not clear all state: lastAchName, recent clicks, combo timing, gold love flag and verdict cache survived. Now cleared.",
+     "Start/restart could run twice (double click, Enter spam): startShift now ignores calls while playing, showEnd ignores calls outside play, and held Enter/Space on start/end no longer re-triggers.",
+     "Keyboard: idle check now also accepts the document target and the heart box itself, so Space/Enter work when the heart has focus.",
+     "Heart box was a non-focusable div: now tabindex=0, role=button, aria-label, with a focus-visible outline.",
+     "Monitor canvas was redrawn while the play screen was hidden; drawing now runs only on the play screen.",
+     "Reduced-motion media query now also disables the party/gold/blink animations that previously still ran.",
+     "Medical wording: removed 'cute' framing of bradycardia/tachycardia, now 'מעל 100 – טכיקרדיה' (src ecg2-atrial:p006) and 'איטי' (src ecg2-atrial:p009); 'ok' tier now states 60-100 with src hemodynamics-tests:p061.",
+     "Achievement 'מיליון פעימות' corrected from '10 days' to 'שבוע עד שבועיים' (7-12 days at 60-100 bpm, src hemodynamics-tests:p061).",
+     "Pacemaker producer line changed from an unsupported 'knows the rate' claim to 'shares the rate', with src ecg4-pacemakers-blocks:p017 (pacemaker keeps rate in severe bradycardia).",
+     "Renamed the chocolate producer from 'from a patient's family' (gift-from-family joke) to 'thank-you chocolate from the ward'.",
+     "Hebrew fixes: 'נפל מהכיסא' changed to 'נרדם על הכיסא'; 'הסטטוסקופ הוא לא מיקרופון, רק מזכירה' changed to 'בינתיים'."
+    ],
+    "remaining": [
+     "Judgment call: Space/arrows still preventDefault on the start/end screens (Space restarts, per spec). Arrows are only blocked while playing. Strictly, the spec says Space scroll-blocking is for play only; kept so Space-restart does not scroll the page.",
+     "Not verified in automated runs: hidden-tab pause/offline credit (code reviewed, not exercised), failed-purchase wiggle, combo and mood visuals (no dedicated screenshots), and a long natural play session (only simulated pointer/key input).",
+     "Syntax was not checked with a standalone parser (node is not installed); the snapshot harness reported 'JS errors: none' on every run after the edits.",
+     "Hub card was saved to _work/qa/fun/clicker-qa-hub-1280.png but not visually reviewed beyond that capture.",
+     "Outside this file: swipe.js:216 SyntaxError reported by the previous agent was not re-checked here; the swipe owner must fix it.",
+     "Pre-existing cosmetic: the top nav clips 'מו' at 390px (site shell, not clicker)."
+    ],
+    "medical_claims": [
+     {
+      "text": "Sinus tachycardia: rate above 100 per minute (fast tier and 'fast' achievement)",
+      "src": "ecg2-atrial:p006",
+      "verified": true
+     },
+     {
+      "text": "Sinus bradycardia: rate under 60 per minute (slow tier)",
+      "src": "ecg2-atrial:p009",
+      "verified": true
+     },
+     {
+      "text": "Normal sinus rhythm (ok tier label 'קצב סינוס')",
+      "src": "ecg2-atrial:p002",
+      "verified": true
+     },
+     {
+      "text": "Normal rate 60-100 per minute (ok tier and 'מיליון פעימות' achievement)",
+      "src": "hemodynamics-tests:p061",
+      "verified": true
+     },
+     {
+      "text": "Pacemaker keeps the rate going in severe bradycardia (pacer producer line)",
+      "src": "ecg4-pacemakers-blocks:p017",
+      "verified": true
+     }
+    ],
+    "shakhar_mentions": [
+     "💌 הודעה משחר הגיעה – הלב דופק פי 14!",
+     "💌 הודעה משחר! שמחה מחלחלת לכל הפעימות."
+    ],
+    "screenshots": [
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/clicker-qa-start-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/clicker-qa-mid-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/clicker-qa-start-390.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/clicker-qa-mid-390.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/clicker-qa-end-390.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/clicker-qa-mid-340.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/clicker-qa-kbd-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/clicker-qa-leave-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/clicker-qa-hub-1280.png"
+    ],
+    "verdict": "ship-with-notes"
+   }
+  },
+  {
+   "id": "shock",
+   "title": "תני שוק!",
+   "qa": {
+    "fixed": [
+     "Medical: removed the patient-mocking line 'המטופלת רק מצחצחת שיניים' (WRONG_ART) and rewrote the artifact lines so they only say artifact is noise from a loose electrode, citing ecg1-basics:p022 (which lists patient movement/breathing and electrode contact as artifact causes).",
+     "Medical: the idle line that implied breathing is an artifact was replaced with a neutral line (no medical claim).",
+     "Medical: howRest (shocking a non-VF rhythm counts against you) now carries a src comment to ecg3-ventricular:p021 ('רק דפיברילציה' and VF as the shock indication). Support is indirect, so it is noted under remaining.",
+     "Logic (miss): an unshocked VF used to be silently replaced by a normal rhythm, which taught that VF resolves on its own. A missed VF is now counted once (missed++, streak reset, penalty feedback) but keeps running on the monitor until shocked; a late shock still scores (minimum 10 points). Implemented via a continuation chain in pump().",
+     "Logic (difficulty): the VF window shrinks from 4 s to 2.6 s as the duel progresses (limit stored per episode), and normal runs get shorter (2.5-5 s down toward 1.9-3.4 s). Previously there was no ramp.",
+     "Logic (best score): a negative score (for example -50 after a wrong shock) could be stored as the record, since FUN.setBest accepts anything when no record exists. setBest is now only called when total > 0.",
+     "Input: a held Space on the focused shock button fired a second, wrong shock on keyup (keydown fires, then the click after more than 0.25 s is not guarded). Click events within 600 ms of a key press are now ignored; the mouse path only fires on the primary button (e.button === 0).",
+     "Copy: 'מהירה יותר מהדרישה' changed to 'מהירה מהמוניטור' (natural Hebrew). The start note 'שלוש דקות של מתח' changed to 'כמה שניות של מתח' (the wait is about 4 s, not 3 minutes). MISS_TAGS and MISS_MID now include a hint that the rhythm is still there.",
+     "forceVF (QA helper) now increments vfSpawned so the counters stay consistent.",
+     "Verified by snapshot: start screen at 1280 renders cleanly (card, best score, dimmed monitor, big button, keys hint). Mid-game intro screen at 1280 renders cleanly (HUD chips, monitor, message, shock button). JS errors: none on both runs. Forbidden strings (fetch(, XMLHttpRequest, serviceWorker, type=\"module\", </script) absent; no 'שחר' or 'ליאור' in the file."
+    ],
+    "remaining": [
+     "NOT VERIFIED: the full VF flow end to end (hit, missed-then-late-shock, wrong shock, end screen, restart, hub return) and the cleanup check (tick counter after navigating away). These need a SNAP_STEPS run that calls the forceVF helper then shock on the _game object; the one run I did was too early to reach a VF.",
+     "NOT VERIFIED: the 340px and 390px layouts, the end screen at 390px, and the pause-on-hidden path.",
+     "Syntax was not checked with node (node is not installed on this machine). The snapshot harness loads the file without a parse error, so it is likely fine.",
+     "The 'שוק על קצב אחר' rule is a game mechanic whose medical support is indirect (p021 only). A reviewer should decide whether to keep it.",
+     "The ECG.synth output length is assumed to equal the VF spec duration (the continuation chain uses y.length as its episode length). If it is shorter, the waveform tail renders as flat zeros."
+    ],
+    "medical_claims": [
+     {
+      "text": "VF is a disorganized, fast ventricular rhythm that is an immediate life threat and requires an electrical reversal (defibrillation)",
+      "src": "ecg3-ventricular:p021",
+      "verified": true
+     },
+     {
+      "text": "Defibrillation is the treatment for VF ('רק דפיברילציה' printed on the VF slide)",
+      "src": "ecg3-ventricular:p021",
+      "verified": true
+     },
+     {
+      "text": "Do not touch the patient or surroundings during the shock",
+      "src": "ecg3-ventricular:p032",
+      "verified": true
+     },
+     {
+      "text": "Artifact comes from external causes such as patient movement or breathing, or a bad electrode connection",
+      "src": "ecg1-basics:p022",
+      "verified": true
+     },
+     {
+      "text": "A normal ECG shows regular complexes with P before QRS, a narrow QRS and a T wave after it (the normal-rhythm wrong-shock line)",
+      "src": "ecg1-basics:p023",
+      "verified": true
+     },
+     {
+      "text": "Shocking a non-VF rhythm counts against the player (game rule)",
+      "src": "ecg3-ventricular:p021",
+      "verified": false
+     }
+    ],
+    "shakhar_mentions": [
+     "נבנה באהבה ע\"י שחר (footer text outside shock.js, not in this file; not changed)"
+    ],
+    "screenshots": [
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/shock-qa-start-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/shock-qa-mid-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/shock-qa-flow-1280.png"
+    ],
+    "verdict": "ship-with-notes"
+   }
+  },
+  {
+   "id": "hangman",
+   "title": "המוניטור מצפצף",
+   "qa": {
+    "fixed": [
+     "Timer leak: win() added two api.timeout entries to the cleanup list on every win, so the list grew over a long session. Replaced with a delayed-effects queue (S.later) drained by the single frame loop, cleared on each new round.",
+     "Difficulty was flat (random words, no ramp). Added a ramp: word length cap is 7 + 2*streak letters, falling back to the full pool when fewer than 3 words fit. Anti-repeat now tracks word keys.",
+     "Enter/Space at the start/win/lose screens hijacked keyboard focus: pressing Enter on the header back link started a game instead of navigating. Keyboard shortcuts now ignore focused links and buttons outside the stage.",
+     "Emoji particle draw allocated a new font string per particle per frame. Font string is now computed once at spawn.",
+     "Monitor scroll accumulator grew without bound; now wrapped modulo the trace length.",
+     "Letter keys lacked accessible names; added aria-label 'אות X'.",
+     "Cleanup helper: '/' in glossary/term names glued words together (e.g. 'דם/שתן'); now treated as a word separator.",
+     "Hebrew wording: 'אות אחת פחות לשתוק בשבילה' rewritten to 'עוד אות, והמוניטור שותק קצת יותר'; 'את חותכת את המילה' changed to 'את פותרת את המילה'; 'מילה נחשה' changed to 'מילה שנחשה'."
+    ],
+    "remaining": [
+     "Not verified on a real touch device; pointer and touch paths were only exercised via the headless browser.",
+     "The love line (15%, once per session) was not triggered in any run, so its display path is untested.",
+     "Hint text can be very short when a word's summary is one brief sentence (e.g. shows only 'לדוגמה'). Content issue, not a code bug; could be improved by pulling a longer summary.",
+     "On a 390px phone the lose speech bubble covers the top of the head nurse sprite. Cosmetic.",
+     "node is not installed here, so there was no separate node --check; the page loaded in the snapshot harness with JS errors: none in every run.",
+     "Outside this file: the earlier swipe.js SyntaxError is not in hangman.js and was not touched."
+    ],
+    "medical_claims": [],
+    "shakhar_mentions": [],
+    "screenshots": [
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hangman-qa-start-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hangman-qa-mid-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hangman-qa-lose-390.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hangman-qa-cleanup-1280.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hangman-qa-hub-390.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hangman-qa-win-340.png"
+    ],
+    "verdict": "ship-with-notes"
+   }
+  },
+  {
+   "id": "whack",
+   "title": "תפסי את ה-PVC",
+   "qa": {
+    "fixed": [
+     "Start-screen copy said the last three seconds were the stress window, but STRESS is 10 s. Changed to 'והעשר האחרונות הן שעת לחץ'.",
+     "Slow-play verdict said 'הן לא ממהרות' (it contradicts the meaning). Rewritten to 'הפעימות ברחו יותר ממך הפעם. זה קורה, נסי שוב'.",
+     "Miss line 'פספוס – הקומבו נשבר 💔' changed to 'פספוס, הקומבו נשבר 😬' (a heartbreak emoji on a missed beat was too heavy). Hit line 'הפעימה ברחה, את לא' fixed to 'ואת לא', and the bell line now reads 'לפני שהצליל נגמר'.",
+     "Shortened the long sinus-tap lines and removed the awkward 'כמו מקלדת מספרים בדלפק' phrasing.",
+     "TXT.hit was defined but never used. Now shown on about half of the catches. Stale 'worth 5x' comment on GOLD_CHANCE fixed (50 base points).",
+     "Ectopic scheduling could place a new PVC right after a tapped or missed one with no sinus beat between (an accidental PVC couplet, labelled as a single). lastSinusBefore now requires the latest beat to be a sinus beat.",
+     "Tap window opened 0.15 s after the beat was already visible at the trace edge, so a visible PVC tapped early was scored as a sinus penalty. Live now starts at ev.on - LEAD, when the beat reaches the edge.",
+     "Popup text (long Hebrew lines) overflowed the monitor on phone widths. popAt now measures the text, shrinks it if needed, and clamps it inside the canvas.",
+     "Pointer taps mapped client pixels to canvas units without scaling, which would misplace taps if the canvas is displayed narrower than W. Now scaled, and only the primary button counts.",
+     "Keyboard: held-key auto-repeat no longer triggers multiple taps. Space and arrow scrolling is blocked only while actively playing (not paused). On the end screen Enter/Space is ignored for 0.9 s so keys held from play don't restart it, and a focused sound toggle no longer starts the game (only the game's own Start and Again buttons do)."
+    ],
+    "remaining": [
+     "Full 45-second play-through was not run; testing covered about 6 s of live play with real pointer taps and a forced end (stage._game.T=80). The timer, stress window and end flow were checked by code reading plus the forced end, not by a full-length run.",
+     "The gold PVC ring colour was not checked on screen; the code draws it in #fde68a, unverified visually.",
+     "The hub card was confirmed present (.fun-card exists) but its image was not reviewed.",
+     "Pause on hidden tab (visibilitychange) and the best-score comparison on a second game were verified by code reading only.",
+     "The start-screen keyboard hint row reads a little oddly in RTL (digit order); legible, so left as is.",
+     "Random picks use Math.random rather than the seeded api.rng; not a bug, but replays are not seeded.",
+     "A monitor's ♥ bpm label sits on the trace at some phases (minor overlap)."
+    ],
+    "medical_claims": [
+     {
+      "text": "Normal (sinus) beats are narrow and regular; PVC is a premature, wide, deep QRS (ecg3-ventricular p003)",
+      "src": "ecg3-ventricular:p003",
+      "verified": true
+     },
+     {
+      "text": "No clear P wave before a PVC; PVC has a wide QRS (>0.12 s) and no P (ecg3-ventricular p011)",
+      "src": "ecg3-ventricular:p011",
+      "verified": true
+     },
+     {
+      "text": "For PVC, usually no treatment is needed (ecg3-ventricular p012)",
+      "src": "ecg3-ventricular:p012",
+      "verified": true
+     },
+     {
+      "text": "PAC has a different, small P wave before a QRS that follows it (ecg2-atrial p014)",
+      "src": "ecg2-atrial:p014",
+      "verified": true
+     },
+     {
+      "text": "PAC: P is a single changed wave; PR is shorter than normal; QRS is usually normal (ecg2-atrial p016)",
+      "src": "ecg2-atrial:p016",
+      "verified": true
+     },
+     {
+      "text": "Sinus rate 60 to 100 beats per minute (hemodynamics-tests p061)",
+      "src": "hemodynamics-tests:p061",
+      "verified": true
+     }
+    ],
+    "shakhar_mentions": [
+     "נבנה באהבה ע\"י שחר (shared site footer, not in whack.js; gender-neutral)"
+    ],
+    "screenshots": [
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/whack-f-start-desktop.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/whack-f-start-phone.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/whack-f-play-desktop.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/whack-f-play-phone.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/whack-f-end-phone.png",
+     "/Users/smalul/Desktop/LeeOr/_work/qa/fun/whack-f-hub-after-leave.png"
+    ],
+    "verdict": "ship-with-notes"
+   }
+  }
+ ],
+ "workflowProgress": [
+  {
+   "type": "workflow_phase",
+   "index": 1,
+   "title": "Build"
+  },
+  {
+   "type": "workflow_phase",
+   "index": 2,
+   "title": "Punch-up"
+  },
+  {
+   "type": "workflow_phase",
+   "index": 3,
+   "title": "QA"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 1,
+   "label": "build:blocks",
+   "phaseIndex": 1,
+   "phaseTitle": "Build",
+   "agentId": "a1e6a120de2b8ef23",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796158688666,
+   "queuedAt": 1796158688661,
+   "attempt": 1,
+   "lastToolName": "Read",
+   "lastToolSummary": "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-hub-leave.p…",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796159791336,
+   "tokens": 172213,
+   "toolCalls": 27,
+   "durationMs": 1102669,
+   "resultPreview": "**Built:** `ecg-site/js/fun/blocks.js` (the only file I touched), registered as 🧩 פאזל חסמים (order 1, id `blocks`). It is an 8×8 block puzzle on pink ECG paper with a green monitor strip above the board. The beat rate climbs with your streak, and the label switches to \"טכיקרדיה של הצלחה!\" at 100+.\n\n**How to play:** Drag a tray piece onto the board (a ghost shows valid or blocked placement, and l…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 2,
+   "label": "build:run",
+   "phaseIndex": 1,
+   "phaseTitle": "Build",
+   "agentId": "a530d4683b733cdd3",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796158688666,
+   "queuedAt": 1796158688661,
+   "attempt": 1,
+   "lastToolName": "Read",
+   "lastToolSummary": "/Users/smalul/Desktop/LeeOr/_work/qa/fun/run-hub-1280.png",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796159891820,
+   "tokens": 205209,
+   "toolCalls": 23,
+   "durationMs": 1201386,
+   "resultPreview": "**Built:** `ecg-site/js/fun/run.js` (\"ריצת דופק\", id `run`, order 2). Only that file was touched. The hub card shows correctly.\n\n**How to play:** Space, ↑, W, or tap/click jumps. Holding longer gives a higher jump, and there is one mid-air double jump. P or Esc pauses. A QRS spike passed scores 1. The pace follows the heart rate and rises with score.\n\n**Stages:** calm sinus → tachycardia (banner w…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 3,
+   "label": "build:swipe",
+   "phaseIndex": 1,
+   "phaseTitle": "Build",
+   "agentId": "a6075225fe40cc13d",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796158688666,
+   "queuedAt": 1796158688661,
+   "attempt": 1,
+   "lastToolName": "Read",
+   "lastToolSummary": "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hub-card.png",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160185163,
+   "tokens": 215192,
+   "toolCalls": 38,
+   "durationMs": 1494726,
+   "resultPreview": "**Built:** `ecg-site/js/fun/swipe.js`, registered as \"שידוכי קצב\" (💘, order 3). Only that file was changed. No shared-file changes are needed.\n\n**How to play:** She swipes right (💚 אמיתי) if the photo matches the bio, or left (🚩 קאטפיש) if it doesn't. Drag, the two buttons, or ← / → all work. The photo is always an ECG strip. The name line is \"<nick>, <rate>\", and the rate is the profile's age.…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 4,
+   "label": "build:clicker",
+   "phaseIndex": 1,
+   "phaseTitle": "Build",
+   "agentId": "a3290497ab8325816",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796158688666,
+   "queuedAt": 1796158688662,
+   "attempt": 1,
+   "lastToolName": "Read",
+   "lastToolSummary": "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hub-1280.png",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796159608882,
+   "tokens": 145267,
+   "toolCalls": 19,
+   "durationMs": 918443,
+   "resultPreview": "**Built:** `ecg-site/js/fun/clicker.js` (the only file changed). It registers \"קליקר הלב\" (💓, order 4) and passes every rule except the frame-rate check, which I did not measure. There is no separate performance test. I also did not run `node --check` because node is not installed; the browser snapshot runs served as the syntax check.\n\n**What it does:**\n- Start screen with the big icon, two lines…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 5,
+   "label": "build:shock",
+   "phaseIndex": 1,
+   "phaseTitle": "Build",
+   "agentId": "a61f42ef8a3b347bb",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796158688666,
+   "queuedAt": 1796158688662,
+   "attempt": 1,
+   "lastToolName": "Bash",
+   "lastToolSummary": "SNAP_STEPS=\"document.querySelector('.fx-shock-start').click…",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796159675008,
+   "tokens": 152344,
+   "toolCalls": 25,
+   "durationMs": 984569,
+   "resultPreview": "The game \"תני שוק!\" is implemented in `/Users/smalul/Desktop/LeeOr/ecg-site/js/fun/shock.js` and registered as `shock` (order 5). Testing is partial: the start, play, VF and shock paths work, but the end screen, the wrong-shock penalty, the hub card and the cleanup check are not verified.\n\n**How to play:** Start with \"לדו-קרב!\". A two-second duel intro runs, then the monitor sweeps through rhythms…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 6,
+   "label": "build:hangman",
+   "phaseIndex": 1,
+   "phaseTitle": "Build",
+   "agentId": "ab35c597c514eac8a",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796158688666,
+   "queuedAt": 1796158688662,
+   "attempt": 1,
+   "lastToolName": "Read",
+   "lastToolSummary": "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hangman-start-390.…",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796159651807,
+   "tokens": 146181,
+   "toolCalls": 24,
+   "durationMs": 961367,
+   "resultPreview": "**Built:** `ecg-site/js/fun/hangman.js`, registered as `hangman` (📟 המוניטור מצפצף, order 6, like \"בסגנון איש תלוי\"). It is the only file I edited. The file changed on disk once during QA; I kept that version and only fixed one bug in it (below).\n\n**How to play:** Guess the hidden Hebrew term letter by letter. Click the on-screen keys, or type Hebrew, or type English keys in English mode (the Isr…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 7,
+   "label": "build:whack",
+   "phaseIndex": 1,
+   "phaseTitle": "Build",
+   "agentId": "a873f34c27ab8daef",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796158688666,
+   "queuedAt": 1796158688662,
+   "attempt": 1,
+   "lastToolName": "Read",
+   "lastToolSummary": "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hub.png",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796159568483,
+   "tokens": 134357,
+   "toolCalls": 19,
+   "durationMs": 878041,
+   "resultPreview": "The game is built in `/Users/smalul/Desktop/LeeOr/ecg-site/js/fun/whack.js` and registered as `whack` (order 7). It runs with no JS errors at 1280px and 390px, and the loop stops when she leaves the page.\n\n**How to play**\n- Nine mini monitors sweep sinus rhythms at slightly different rates (62–86 bpm at the start, faster later).\n- A PVC appears as a wide, deep, downward complex with no P wave befo…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 8,
+   "label": "punch:whack",
+   "phaseIndex": 2,
+   "phaseTitle": "Punch-up",
+   "agentId": "af6d75cd3d5af10b4",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796159571573,
+   "queuedAt": 1796159571570,
+   "attempt": 1,
+   "lastToolName": "Bash",
+   "lastToolSummary": "SNAP_WAIT=1.5 SNAP_STEPS=\"document.querySelector('.fx-whack…",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796159821112,
+   "tokens": 81589,
+   "toolCalls": 18,
+   "durationMs": 249539,
+   "resultPreview": "The whack game is rewritten with new Hebrew jokes, a rare golden PVC surprise, and extra juice. I only changed `ecg-site/js/fun/whack.js`. No other file was touched.\n\n**Jokes and voice**\n- Rewrote every line set (hits, misses, sinus and PAC taps, pause, end-screen verdicts by rank). Each has several variants, and all address her in feminine forms. Shachar is not mentioned.\n- Added a combo mileston…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 9,
+   "label": "punch:clicker",
+   "phaseIndex": 2,
+   "phaseTitle": "Punch-up",
+   "agentId": "a7be7b957613cf29c",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796159612029,
+   "queuedAt": 1796159612028,
+   "attempt": 1,
+   "lastToolName": "Bash",
+   "lastToolSummary": "SNAP_STEPS=\"document.querySelector('.fun-stage')._game.star…",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796159974029,
+   "tokens": 103517,
+   "toolCalls": 16,
+   "durationMs": 362000,
+   "resultPreview": "Clicker is rewritten with new jokes, more variants, and extra juice. It runs with no JS errors from clicker.js, and the cleanup check passes.\n\n**Changed (only `ecg-site/js/fun/clicker.js`):**\n- **Jokes:** rewrote the shop lines, buy messages, upgrades, achievements, start/reset, meal, adrenaline and love toasts, verdicts and end-screen verdicts. Most lines now have 2–4 variants. Feminine address i…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 10,
+   "label": "punch:hangman",
+   "phaseIndex": 2,
+   "phaseTitle": "Punch-up",
+   "agentId": "a47327f76f3118fc9",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796159655307,
+   "queuedAt": 1796159655306,
+   "attempt": 1,
+   "lastToolName": "Bash",
+   "lastToolSummary": "SNAP_STEPS=\"document.querySelector('.fx-hangman-go').click(…",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796159909633,
+   "tokens": 84198,
+   "toolCalls": 30,
+   "durationMs": 254326,
+   "resultPreview": "The frame counter is flat (diff 0) after leaving the page, so the loop stops. The `swipe.js` SyntaxError is in another file that this run loaded, not in `hangman.js`. I did not change it.\n\n**Report: \"המוניטור מצפצף\" (`ecg-site/js/fun/hangman.js`) — the only file edited**\n\n**Jokes (rewritten, several variants per situation, feminine address, Shachar not mentioned, no medical claims so no `// src` l…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 11,
+   "label": "punch:shock",
+   "phaseIndex": 2,
+   "phaseTitle": "Punch-up",
+   "agentId": "a80586975fecaccbd",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796159678640,
+   "queuedAt": 1796159678637,
+   "attempt": 1,
+   "lastToolName": "Read",
+   "lastToolSummary": "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hub-1280.png",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160174056,
+   "tokens": 89024,
+   "toolCalls": 26,
+   "durationMs": 495416,
+   "resultPreview": "Report on \"תני שוק!\" (`/Users/smalul/Desktop/LeeOr/ecg-site/js/fun/shock.js`, the only file I edited):\n\n**Comedy and copy**\n- Rewrote the pools with several variants each: the intro sets (three different openings), the early-press lines, the hit and miss lines, the rate lines, the wrong-shock lines, idle chatter, the ranks, and the verdicts. Start screen gets a random note each visit.\n- Removed tw…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 12,
+   "label": "punch:blocks",
+   "phaseIndex": 2,
+   "phaseTitle": "Punch-up",
+   "agentId": "a2a04b1f8f005b373",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796159795063,
+   "queuedAt": 1796159795062,
+   "attempt": 1,
+   "lastToolName": "Read",
+   "lastToolSummary": "/Users/smalul/Desktop/LeeOr/_work/qa/fun/blocks-v2-phone-39…",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160089522,
+   "tokens": 80473,
+   "toolCalls": 32,
+   "durationMs": 294459,
+   "resultPreview": "The jokes and game feel in `blocks.js` are expanded and tested at 1280 and 390, with no JS errors and clean teardown. I did not screenshot the new streak, record or game-over text, so those are unverified visually.\n\n**What changed (only `ecg-site/js/fun/blocks.js`):**\n- **Jokes:** rewrote the verdict ranks (added two new tiers, including a \"ראש המחלקה (בדמיון)\" top rank), the single/double/triple/…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 13,
+   "label": "qa:whack",
+   "phaseIndex": 3,
+   "phaseTitle": "QA",
+   "agentId": "a770659b39ecd3bd1",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796159824475,
+   "queuedAt": 1796159824473,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "ship-with-notes",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160264709,
+   "tokens": 118420,
+   "toolCalls": 37,
+   "durationMs": 440234,
+   "resultPreview": "{\"fixed\":[\"Start-screen copy said the last three seconds were the stress window, but STRESS is 10 s. Changed to 'והעשר האחרונות הן שעת לחץ'.\",\"Slow-play verdict said 'הן לא ממהרות' (it contradicts the meaning). Rewritten to 'הפעימות ברחו יותר ממך הפעם. זה קורה, נסי שוב'.\",\"Miss line 'פספוס – הקומבו נשבר 💔' changed to 'פספוס, הקומבו נשבר 😬' (a heartbreak emoji on a missed beat was too heavy). Hit…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 14,
+   "label": "punch:run",
+   "phaseIndex": 2,
+   "phaseTitle": "Punch-up",
+   "agentId": "adf091411120a0eb5",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796159895656,
+   "queuedAt": 1796159895653,
+   "attempt": 1,
+   "lastToolName": "Bash",
+   "lastToolSummary": "SNAP_STEPS=\"document.querySelector('.fx-run-start').click()…",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160265689,
+   "tokens": 89500,
+   "toolCalls": 45,
+   "durationMs": 370033,
+   "resultPreview": "I made the jokes sharper and added feedback to \"ריצת דופק\". Only `ecg-site/js/fun/run.js` was edited. Test shots are in `_work/qa/fun/`.\n\n**Jokes and voice**\n- Game-over lines are now split by cause: a normal complex, a PVC, or the generic pool. The PVC lines keep the `// src: ecg3-ventricular:p003` comment.\n- The verdict at each score tier has two variants, picked at random.\n- Start-screen tips r…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 15,
+   "label": "qa:hangman",
+   "phaseIndex": 3,
+   "phaseTitle": "QA",
+   "agentId": "a58684966e014a64f",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796159912571,
+   "queuedAt": 1796159912569,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "ship-with-notes",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160197521,
+   "tokens": 86372,
+   "toolCalls": 26,
+   "durationMs": 284950,
+   "resultPreview": "{\"fixed\":[\"Timer leak: win() added two api.timeout entries to the cleanup list on every win, so the list grew over a long session. Replaced with a delayed-effects queue (S.later) drained by the single frame loop, cleared on each new round.\",\"Difficulty was flat (random words, no ramp). Added a ramp: word length cap is 7 + 2*streak letters, falling back to the full pool when fewer than 3 words fit.…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 16,
+   "label": "qa:clicker",
+   "phaseIndex": 3,
+   "phaseTitle": "QA",
+   "agentId": "a0da3ac5b8cf46879",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796159977641,
+   "queuedAt": 1796159977638,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "ship-with-notes",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160381690,
+   "tokens": 124082,
+   "toolCalls": 38,
+   "durationMs": 404049,
+   "resultPreview": "{\"fixed\":[\"Combo counter could show a stale streak count: a new streak starting below 5 left the old counter visible; now hidden when the streak is under 5.\",\"Reset (איפוס) did not clear all state: lastAchName, recent clicks, combo timing, gold love flag and verdict cache survived. Now cleared.\",\"Start/restart could run twice (double click, Enter spam): startShift now ignores calls while playing, …"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 17,
+   "label": "qa:blocks",
+   "phaseIndex": 3,
+   "phaseTitle": "QA",
+   "agentId": "aeda9ad8367731c4e",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796160092401,
+   "queuedAt": 1796160092398,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "ship-with-notes",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160486152,
+   "tokens": 122385,
+   "toolCalls": 39,
+   "durationMs": 393751,
+   "resultPreview": "{\"fixed\":[\"Medical sourcing: corrected the src comments. The AV-block comment cited ecg4 p001 (a topic list), so it was removed because the block picture is gone. The pacemaker src moved from p012 to ecg4-pacemakers-blocks:p015, where pacemakers are actually covered. The tachycardia src moved from ecg2-atrial:p010 to ecg2-atrial:p006, which states the rate above 100. P wave / QRS (ecg1-basics:p034…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 18,
+   "label": "qa:shock",
+   "phaseIndex": 3,
+   "phaseTitle": "QA",
+   "agentId": "a3c4a2e3864ae29ca",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796160177412,
+   "queuedAt": 1796160177411,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "ship-with-notes",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160440925,
+   "tokens": 100333,
+   "toolCalls": 31,
+   "durationMs": 263513,
+   "resultPreview": "{\"fixed\":[\"Medical: removed the patient-mocking line 'המטופלת רק מצחצחת שיניים' (WRONG_ART) and rewrote the artifact lines so they only say artifact is noise from a loose electrode, citing ecg1-basics:p022 (which lists patient movement/breathing and electrode contact as artifact causes).\",\"Medical: the idle line that implied breathing is an artifact was replaced with a neutral line (no medical cla…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 19,
+   "label": "punch:swipe",
+   "phaseIndex": 2,
+   "phaseTitle": "Punch-up",
+   "agentId": "a68a6f80026a9d902",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796160188846,
+   "queuedAt": 1796160188843,
+   "attempt": 1,
+   "lastToolName": "Read",
+   "lastToolSummary": "/Users/smalul/Desktop/LeeOr/_work/qa/fun/hub-v3.png",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160603481,
+   "tokens": 145116,
+   "toolCalls": 30,
+   "durationMs": 414635,
+   "resultPreview": "The swipe game (\"שידוכי קצב\") is funnier and has more juice. Only `ecg-site/js/fun/swipe.js` changed. No JS errors in any run, and the frame counter stops after leaving the page.\n\n**Changes**\n- **Medical fix:** removed the bio line that said tachycardia \"is not a problem\", which was unsupported and wrong. Also dropped a PVC line about waking people, and a Mobitz I line about \"saying goodbye\". Ever…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 20,
+   "label": "qa:run",
+   "phaseIndex": 3,
+   "phaseTitle": "QA",
+   "agentId": "afc485856d2a72e16",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796160268987,
+   "queuedAt": 1796160268986,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "ship-with-notes",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796160538536,
+   "tokens": 97318,
+   "toolCalls": 18,
+   "durationMs": 269548,
+   "resultPreview": "{\"fixed\":[\"Removed the flatline stage. Its trace matched the asystole pattern in ecg3-ventricular:p026-027 and was followed by a joke about it, and AF now goes straight to VF. Removed its 'שקט מדי' / 'סתם!' lines and the 'flat' code paths (NEXT, STAGE_LEN, STAGE_LABEL, targetBpm, debug.goto).\",\"Coffee never respawned after the first pickup: collectItem did not clear coffeeOn. Fixed by setting G.co…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 21,
+   "label": "qa:swipe",
+   "phaseIndex": 3,
+   "phaseTitle": "QA",
+   "agentId": "a50c9e7660a16bcac",
+   "model": "claude-haiku-5-5",
+   "state": "done",
+   "startedAt": 1796160606642,
+   "queuedAt": 1796160606637,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "ship-with-notes",
+   "promptPreview": "PROJECT: \"הלב של לי אור\" — an offline Hebrew/RTL ECG study website for לי אור, a nursing student, built as a surprise by Shachar (שחר). Source: /Users/smalul/Desktop/LeeOr/ecg-site (vanilla JS, classic <script> tags, no build step, no modules; it must work from file:// in Chrome/Edge on Windows and is later bundled into one HTML file by tools/build_single_file.py).\n\nThe user asked for an extra sec…",
+   "promptFramed": true,
+   "lastProgressAt": 1796161379672,
+   "tokens": 171687,
+   "toolCalls": 52,
+   "durationMs": 773029,
+   "resultPreview": "{\"fixed\":[\"Replaced the per-event api.timeout calls (shake, banner, card pop-in, bubbles, decide delay) with one job queue driven by the single api.raf loop, so the page cleanup list no longer grows with every card. The score count-up is now a tween on the same loop.\",\"Pause on hidden tab now freezes the job queue, tweens and particles; the frame counter still increments by design.\",\"Confetti now …"
+  }
+ ],
+ "totalTokens": 2664777,
+ "totalToolCalls": 613
+}

@@ -1,0 +1,221 @@
+{
+ "owners": [
+  {
+   "owner": "basics-1",
+   "file": "content-basics-1.js",
+   "audit": {
+    "entities": 7,
+    "items_checked": 150,
+    "fixed": [
+     "heart-anatomy: removed meta '(מודפס ליד נוסחת ה-MAP)' from the 'הספקת דם' item (ecg/hemodynamics p4 supports the text).",
+     "heart-anatomy: removed the abbreviations '(RCA)' and '(LAD)' from the coronary-artery item; neither abbreviation is printed on hemodynamics p9.",
+     "heart-anatomy: rephrased the 'מבני תמיכה במסתמים' item as 'מבנים המסומנים בשקף' and added hemodynamics-tests:p7 to its src (p7 is the printed question on AV valve support with chordae tendineae and papillary muscles highlighted). Added p7 to the lesson-level src.",
+     "waves: Q item no longer carries the meta '(בשקף כתוב \"מ\"מ\", ראו הערה)'; it now reads 'פחות מ-0.04 מ\"מ ... (ראו הערה על היחידה)'. Source ecg1-basics:p14 unchanged.",
+     "cardiac-cells: second p60 handwriting item ('תעלות נתרן מהירות נפתחות = המתח עולה') now carries the same '(כתב יד, קריאה חלקית)' label as the first p60 item, since the transcript marks both as partly legible.",
+     "paper: grid-exercise answer for item 1 changed from 'בתחתית התיבה הראשונה' to 'בתיבה הראשונה, בין השורה השלישית לרביעית' to match ecg1-basics:p6 transcript position."
+    ],
+    "removed": [
+     "No claims were removed. All statements checked against the cited pages are supported after the edits above; the only reworded statements are the three listed under 'fixed'."
+    ],
+    "discrepancies": [
+     "שימי לב (waves, ecg1-basics:p14, p15, p36): QRS width is '< 0.10 s (2.5 small squares)' on p14-15 but '0.04-0.12 s (1-3 small squares)' on p36. Kept with a notes item citing all three pages.",
+     "שימי לב (paper, ecg1-basics:p5, p6): p5 gives small square = 1 mm / 0.04 s, but the p6 exercise reads '2 mm = 0.04 sec', '3 mm = 0.12 sec', '1 mm = 0.4 sec', '4 mm = 0.24 sec'. Kept with a notes item citing p5 and p6.",
+     "שימי לב (waves, ecg1-basics:p14): the Q amplitude unit is printed as 'מ\"מ' next to a time-like value (0.04). Kept with a notes item citing p14 only; this is a single-page printing inconsistency, not a cross-page contradiction."
+    ],
+    "unclear_handwriting": [
+     "ecg1-basics:p2, p4, p8, p11, p12, p59, p67 uncertain handwriting: left out (the editor had already excluded these; confirmed).",
+     "ecg1-basics:p17 'אשלגן = פוטסיום' (first word marked [?] in transcript, only 'reasonable' reading): kept as 'Hypokalemia (כתב יד: \"אשלגן = פוטסיום\")' because the context (Hypokalemia) makes the meaning unambiguous.",
+     "hemodynamics-tests:p60 items 1 and 2 (Na+/K+ intracellular/extracellular, Na+ channels open -> voltage rises): transcript marks as 'חלקית קריא'; kept with the label '(כתב יד, קריאה חלקית)'.",
+     "ecg1-basics:p7 handwriting '+ 6 צפ' / '6 צפיים' read as chest views in the leads note: kept, but the parenthetical '(לידי החזה)' is an interpretation of the abbreviation.",
+     "hemodynamics-tests:p34-p60 and other unclear chart numbers: none used in this lesson set."
+    ],
+    "valid": true,
+    "doubts": [
+     "Paper grid exercise (ecg1-basics:p6): the slide prints no answer. The mapping (1 peach halo, 2 green, 3 pink, 4 yellow) is read from the highlight colours and halo positions on the slide. It is the editor's reading of the lecturer's intent and should be confirmed by the lecturer or a human reviewer.",
+     "Heart-anatomy coronary items: 'מוצא העורקים הכליליים מסומן ליד Aortic valve' rests on hand-drawn blue circles on hemodynamics-tests:p10. Supported by the slide, but it is a manual marking.",
+     "Heart-anatomy quiz distractors use 'ירוק' and 'צהוב' as alternatives to blue/red for unoxygenated/oxygenated blood. The slide legend only names blue and red, so these are not contradicted explicitly.",
+     "Wiring check (no browser run): index.html loads data/content-basics-1.js before js/app.js; app.js reads CONTENT.basics; basics.js renders text, table, note, exercise and widget blocks, and defines widgets conduction, paper, waves and leads, all used here. So this file is wired correctly. The 'empty tabs' symptom was not reproduced; if tabs still look empty, the cause may be in another file or a JS error, which this audit did not cover.",
+     "Norms left out on purpose: hemodynamics-tests:p5 pressure table and the MAP '60-70 mmHg' (p4) belong to another owner's norms content."
+    ]
+   }
+  },
+  {
+   "owner": "basics-2",
+   "file": "content-basics-2.js",
+   "audit": {
+    "entities": 7,
+    "items_checked": 115,
+    "fixed": [
+     "intervals intro reworded to slide wording and src widened to p14 p15 p36",
+     "intervals PR item now describes the handwritten arrow instead of an outside claim",
+     "artifact intro: removed the phrase about the heart activity which is not on p22",
+     "rate intro now says divide 300 by the number of large boxes; src extended to p31 to p33",
+     "rate: note added for the printed text on p29 which conflicts with the examples",
+     "steps p34 note: quote corrected to the handwriting which reads a uniform pattern along the complex",
+     "steps ecg5 items p10 and p13 now show only the printed titles",
+     "normal-ecg p24 note separates the lecturer handwriting from the printed layout",
+     "practice intro now says p40 has no written answers",
+     "practice exercise 2 now uses the printed question list which matches p39"
+    ],
+    "removed": [
+     "no claim removed outright; only non-slide phrases dropped"
+    ],
+    "discrepancies": [
+     "QRS width on ecg1 p14 p15 versus p36",
+     "rate method on ecg1 p29 printed text versus examples"
+    ],
+    "unclear_handwriting": [
+     "ecg1 p32 strip 4 and p33 strip 6 omitted",
+     "ecg1 p39 artifact word not used",
+     "ecg1 p18 header not used",
+     "ecg1 p41 QRS note not used"
+    ],
+    "valid": true,
+    "doubts": [
+     "p32 strip 2 lecturer wrote 42 which is 300 divided by 7; kept as written",
+     "p39 strip 1 values confirmed on image",
+     "ecg3 p11 PR for PVC is a different context",
+     "content-stub also sets norms with same values",
+     "index.html not updated, tabs empty until update_index runs"
+    ]
+   }
+  },
+  {
+   "owner": "cond-ventricular",
+   "file": "content-cond-ventricular.js",
+   "audit": {
+    "entities": 15,
+    "items_checked": 186,
+    "fixed": [
+     "pvc causes (ecg3 p4): removed '(עישון)'; slide says only ניקוטין",
+     "r-on-t criteria, summary, quiz option and explain (ecg3 p10): removed 'של הפעימה הקודמת' (slide does not say the T belongs to the previous beat); now 'בתוך גל T'",
+     "vf definition (ecg3 p21): '==סכנת חיים מיידית==' changed to bold; slide prints it in red, not highlighted",
+     "vf ECG item (ecg3 p36): removed meta clause 'הכותרת היא ההסבר היחיד בשקף'",
+     "cardiac-arrest summary (hemodynamics-tests p56): 'מטופלים ששרדו דום לב' changed to 'שעברו דום לב' to match the slide wording",
+     "pvc-multifocal summary (ecg3 p6): causal 'ולכן' replaced by a plain statement",
+     "vt teacher note (ecg3 p17/p16): removed the inference 'יש לדעת לשייך כל טיפול למצבו'; kept the 'שימי לב:' exam hint and the arrows",
+     "validation: VALID after edits; 85 warnings are related IDs owned by other files (as before)"
+    ],
+    "removed": [
+     "pvc causes: '(עישון)' (smoking not on slide; only ניקוטין)",
+     "r-on-t: 'של הפעימה הקודמת' in criteria, summary, quiz option and explain (not on slide)"
+    ],
+    "discrepancies": [
+     "שימי לב (vt teacherNotes, ecg5-electrolytes p26 vs ecg3-ventricular p15): the VT strip header prints PR (msec)=360 while the ecg3 VT table says P waves and PR cannot be identified. Kept as a notes item citing both pages.",
+     "שימי לב (pvc-couplets teacherNotes, ecg3-ventricular p9 vs p13): couplet defined as 2 PVCs; VT handwriting says 'couplet 3+'. Kept as a notes item citing both pages."
+    ],
+    "unclear_handwriting": [
+     "ecg3-ventricular p13: 'Short VT' line and the three lower lines (not used)",
+     "ecg3-ventricular p17: middle words of the exam-question note (not used; the arrow targets Amiodarone, Cardioversion, Defibrillator are used)",
+     "ecg3-ventricular p21: 'עד 3 דקות' and the lines beside the rhythm strips (not used)",
+     "ecg3-ventricular p26 and p28: most handwritten lines (not used; only 'אפינפרין' and 'מנסים להפעיל את הלב' are used, both clear)",
+     "ecg3-ventricular p16: 'כמה מורידים אולטופים' (not used)",
+     "ecg3-ventricular p9: handwritten 'moltifocal' [?] read as Multifocal; kept because the meaning is unambiguous from context (couplets Multifocal item)",
+     "ecg3-ventricular p10: 'בפנים/בתוך' word choice in the R on T handwriting; kept (same meaning)",
+     "ecg5-electrolytes p4: 'מקצר - QRS ו-T' (not used)",
+     "ecg5-electrolytes p22: 'אורטופי' line (not used; 'יש דופק' and 'אין דופק, אין כיווץ של חדרים' are clear and used)"
+    ],
+    "valid": true,
+    "doubts": [
+     "Editor's question about empty tabs: confirmed that ecg-site/data has only content-basics-1/2, content-cond-blocks, content-cond-electrolytes, content-cond-ventricular and real-ecgs. There are no treatments, medications or tests files yet, so those tabs are empty for that reason. I did not audit other owners' files.",
+     "The file changed on disk while I was auditing (line count is now 1050). I validated the current state and re-checked the sections I had read, but I did not diff the external change.",
+     "asystole ecg.gen: the variant p-only is omitted (slides say no P waves). Agree with the editor.",
+     "quadrigeminy has no ecg key (no generator variant exists). Agree.",
+     "cardiac-arrest is thin (hemodynamics-tests p48, p56 and CPR ecg3 p30 only). No ECG or criteria.",
+     "VF defibrillation and nursing items cite ecg3 p31-p34, which overlap a likely treatment entry (defibrillation). Check for duplication when that file lands.",
+     "torsades quiz distractors 'Procainamide' and 'Amiodarone' do not appear on the torsades slides at all. They are wrong only by omission for the question 'first item in the treatment list', which the slide does answer (IV Magnesium).",
+     "long-qt criteria.qt is taken from the electrolyte strip (ecg5 p4), not from a torsades-style ECG step. Acceptable, but thin.",
+     "the VT exam-hint note (ecg3 p16/p17) depends on handwritten arrows; the answer set (Amiodarone, Cardioversion, Defibrillator) is clear, but the surrounding words are not."
+    ]
+   }
+  },
+  {
+   "owner": "cond-blocks",
+   "file": "content-cond-blocks.js",
+   "audit": {
+    "entities": 15,
+    "items_checked": 150,
+    "fixed": [
+     "avb1: PR range handwriting 0.12-0.2 moved out of teacherNotes into a notes item citing ecg4 p5 and ecg5 p17",
+     "lbbb: summary no longer expands BBB with outside wording",
+     "undersensing: pause attributed to the handwritten note on ecg4 p34, not printed ECG",
+     "loss-of-pacing: summary no longer relies on handwriting",
+     "phrenic-stimulation: summary no longer claims the pacemaker stimulates the nerve; teacher note quotes the handwriting"
+    ],
+    "removed": [
+     "avb1 teacherNote with 0.12-0.2 range (kept only as a contradiction note)",
+     "lbbb summary outside expansion of BBB",
+     "undersensing summary claim of a printed pause",
+     "phrenic summary claim that the pacemaker stimulates the nerve",
+     "loss-of-pacing summary handwriting-only clause"
+    ],
+    "discrepancies": [
+     "ecg4 p4 vs ecg4 p12: AV-Block II QRS without P vs P without QRS (kept with notes item in av-block)",
+     "ecg4 p5 vs ecg5 p17: printed PR over 0.20 s vs handwritten 0.12-0.2 (notes item in avb1)",
+     "ecg4 p4 Wenkenbach vs ecg4 p6 Wenckebach (notes item in avb2-mobitz1)",
+     "ecg4 p33 printed word for battery is a typo; content uses the correct word without a note (doubt)"
+    ],
+    "unclear_handwriting": [
+     "ecg4 p031 top handwriting and Twiddler lines (left out)",
+     "ecg4 p033 SPIKE and P lines (left out)",
+     "ecg4 p035 three lines under the arc (left out)",
+     "ecg4 p036 first handwriting line (only legible ending used)",
+     "ecg4 p037 follow-up and device-software lines (left out)",
+     "ecg4 p004 and p010 all [?] handwriting (not used)"
+    ],
+    "valid": true,
+    "doubts": [
+     "Empty tabs: ecg-site/index.html loads only content-stub.js; content-cond-blocks.js must be added there (outside this file scope, not edited).",
+     "loss-of-capture causes use the corrected battery word while the printed slide has a typo (ecg4 p33); owner may confirm.",
+     "Some quiz distractors name items not on the slides (Atropine, Epinephrine, Vasopressin; hyperkalemia; open-heart surgery; increasing pacemaker voltage). Not claimed as facts, but outside the slides.",
+     "avb2-mobitz2 variants are 2:1, 3:1, 4:1 per ecg4 p9, not the schema list 3:2|4:3|2:1; the course contradicts 3:2 for Mobitz II, so the current choice is correct.",
+     "pacemaker-complications nursing items overlap with pacemaker-patient-teaching and pacemaker-assessment; reconcile later.",
+     "The heavy-lifting nursing item (ecg4 p37) comes from legible handwriting but is listed as a printed item; could move to teacherNotes.",
+     "lbbb quiz 2 still relies on handwritten V5, V6 (legible in image p014, verified); editor report said it was replaced, but it was not.",
+     "avb3 escape variants stay empty; oversensing has no ecg key.",
+     "Related IDs resolve only in other owners' files; 42 warnings as expected."
+    ]
+   }
+  },
+  {
+   "owner": "cond-electrolytes",
+   "file": "content-cond-electrolytes.js",
+   "audit": {
+    "entities": 8,
+    "items_checked": 120,
+    "fixed": [
+     "hyperk criteria.p: removed 'קטן ב-7.0' (the 7.0 strip text does not describe P); now 'קטן ב-6.5; קטן או כמעט שטוח ב-8.0; קטן ב-9.0'. The editor's report said this was already fixed, but the file still had it.",
+     "hyperk criteria.qrs: 8.0 'רחב וגבוה R נמוך' changed to 'רחב, R נמוך ומחודד' (slide says R נמוך ומחודד, not גבוה).",
+     "hypok quiz 1: removed 'וגדל' from the correct option, now 'גל U בולט' (slide does not say U grows).",
+     "digitalis-effect criteria.st: removed 'קעור כלפי מטה' (not printed or written on the slide; the image shows a dip, not a stated shape).",
+     "digitalis-toxicity: removed the teacherNotes entry, which duplicated the causes item. The editor's report said this was done, but it was still present.",
+     "hypoca summary: 'כגורם נרכש ל-QT מאורך ול-Torsade de Pointes' changed to 'כגורם נרכש ל-QT מאורך בשקף Torsade de Pointes' (slide lists Hypocalcemia under acquired causes of QT prolongation, not as a direct Torsade cause).",
+     "electrolyte-disturbances quiz 2 explain: 'בפינה השקף' corrected to 'בפינת השקף'."
+    ],
+    "removed": [
+     "No claim removed in this pass. Earlier removals by the editor (שינויים חמורים, handwriting-description items, hypomg '(ראו magnesium)') are confirmed absent."
+    ],
+    "discrepancies": [
+     "שימי לב (ecg5 p002 vs p003): the hyperk slide handwriting gives normal K 3.5–5.3, the hypok slide prints 3.5–4.5 mEq. Kept in both files as a notes item citing both pages.",
+     "שימי לב (ecg5 p004): the handwriting beside the right chart says 'התארכות QRS ו-T', but the printed strip shows a narrow QRS. Kept as a notes item in hypoca.",
+     "Editor's report contradicts the wiring: index.html already loads data/content-cond-electrolytes.js (line 57), along with content-basics-1/2, content-cond-blocks and content-cond-ventricular. It does not load content-stub.js. So the stated reason for the empty tabs (only the stub loads until update_index.py runs) is incorrect. The cause is not yet identified."
+    ],
+    "unclear_handwriting": [
+     "ecg5 p005: 'יהיה זמין בדם' (the word after 'יהיה' is ambiguous between זמין and זמנה). Kept in digitalis-effect mechanism and quiz 2, because the meaning 'available in blood' is clear in context. Owner should confirm.",
+     "ecg5 p005: 'לבדוק אם מקבל דיגוקסין?' (the verb could be לבדוק or להביא). Kept as 'לבדוק', since להביא does not make sense in context. Owner should confirm.",
+     "ecg5 p002: 'אין כיווץ ואין הרפיה' under the K>10 image. Checked against the image: legible, kept."
+    ],
+    "valid": true,
+    "doubts": [
+     "Answer to the user's question: the tabs look empty for a reason other than the one the editor gave. index.html already loads content-cond-electrolytes.js, so the file is wired in. The validator reports 8 conditions in this file, and the file itself is valid. The next step is to check how learn.js renders conditions, not index.html.",
+     "hyperk ecg.variants (mild/moderate/severe): these are generator labels, not course terms. The generator maps mild to the 6.5 pattern (narrow QRS, peaked T), moderate to the 8.0 pattern (flat P, wide QRS), and severe to the sine-wave 9.0 pattern. The 7.0 strip has no variant. The generator's moderate also draws a prolonged PR, which the course does not mention. I kept variants because they do not contradict the course, but this mapping is an inference. Owner decision: keep or drop variants.",
+     "ecg3 p004: the cause list (digoxin, hypokalemia, hypomagnesemia) sits on the PVC strip page with an arrow on the PVC, but the printed text never says 'PVC'. The link to PVC is an inference from the page. The text has been kept as is.",
+     "ecg3 p027 (editor's doubt): checked against the image. The slide is numbered 28 and the lists match the cited items (hypo/hyperkalemia, hyperthermia, hypo/hyperglycemia). The transcript's p021–p030 range note is off by one from the printed numbers (p026 carries printed 27), which does not affect this content.",
+     "digitalis-toxicity quiz 1 distractors (בהיפרקלמיה, בהיפרקלצמיה, בהיפומגנזמיה): the slide names only hypokalemia as a risk. The other options are not on the slide, but they are not explicitly ruled out either. They are 'not mentioned' rather than 'clearly wrong'. Kept, flagged for the owner.",
+     "hyperk criteria.p: the 7.0 image shows a small bump before the QRS, similar to 6.5, but the transcript gives no P description for 7.0. The criterion now omits 7.0 rather than assert a value.",
+     "hypomg summary 'מצב של רמת מגנזיום נמוכה' and hyperca/hypoca definitions ('רמת סידן גבוהה/נמוכה') are glosses of the Hypo-/Hyper- prefix, not text printed on the slides. Kept as minor glosses."
+    ]
+   }
+  }
+ ]
+}
