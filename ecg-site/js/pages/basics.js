@@ -54,7 +54,7 @@
     body.appendChild(h('div.row', { style: { margin: '14px 0' } }, App.learnBtn('basics:' + l.id)));
     body.appendChild(h('div.lesson-nav',
       idx > 0 ? h('a.btn.small', { href: '#/basics/' + lessons[idx - 1].id }, '→ ' + lessons[idx - 1].title) : h('span'),
-      idx < lessons.length - 1 ? h('a.btn.small.primary', { href: '#/basics/' + lessons[idx + 1].id }, lessons[idx + 1].title + ' ←') : h('a.btn.small.primary', { href: '#/game/steps' }, 'לתרגול במשחק 🎮')));
+      idx < lessons.length - 1 ? h('a.btn.small.primary', { href: '#/basics/' + lessons[idx + 1].id }, lessons[idx + 1].title + ' ←') : h('a.btn.small.primary', { href: '#/game/steps' }, 'לתרגול 📝')));
     App.render(l.title, App.pageHead((idx + 1) + '. ' + l.title, null, [['יסודות ופענוח', '/basics'], [l.title]]), body);
   };
 
@@ -73,7 +73,7 @@
     const stripHolder = h('div.ecg-scroll', { style: { maxWidth: '100%' } });
     const info = h('div.feedback.ok', { style: { minHeight: '64px' } }, 'לחצי על חלק במערכת ההולכה כדי לראות איזה חלק באק״ג הוא יוצר.');
     const svgNS = 'http://www.w3.org/2000/svg';
-    const wrap = h('div', { style: { display: 'grid', gridTemplateColumns: 'minmax(220px, 340px) 1fr', gap: '14px', alignItems: 'center' } });
+    const wrap = h('div.conduction-wrap');
     const svgHolder = h('div');
     svgHolder.innerHTML =
       '<svg class="conduction-svg" viewBox="0 0 300 300" role="img" aria-label="מערכת ההולכה בלב">' +
@@ -104,7 +104,6 @@
     wrap.appendChild(h('div', stripHolder, info,
       h('div.small.muted', { style: { marginTop: '6px' } }, 'מסלול ההולכה: SA node ← AV node ← Bundle of His ← Bundle Branches ← Purkinje fibers ', App.srcEl(['ecg1-basics:p2']))));
     const box = widgetBox('מערכת ההולכה ↔ גלי האק״ג', wrap);
-    if (window.matchMedia && window.matchMedia('(max-width: 700px)').matches) wrap.style.gridTemplateColumns = '1fr';
     return box;
   };
 

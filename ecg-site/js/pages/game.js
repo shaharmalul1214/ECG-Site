@@ -6,7 +6,7 @@
   const G = (App.game = {});
 
   const MODES = [
-    { id: 'quick', icon: '⚡', title: 'זיהוי מהיר', desc: 'רואים רצועה ובוחרים את האבחנה. 10 סבבים, עם הסבר אחרי כל תשובה.', rounds: 10 },
+    { id: 'quick', icon: '⚡', title: 'זיהוי מהיר', desc: 'רואים רצועה ובוחרים את האבחנה. 10 שאלות, עם הסבר אחרי כל תשובה.', rounds: 10 },
     { id: 'steps', icon: '🪜', title: 'פענוח ב-7 שלבים', desc: 'כמו בבחינה: קיצוב, קצב, P, PR, QRS, ST ו-T, QT – ורק אז אבחנה.', rounds: 5 },
     { id: 'treat', icon: '💉', title: 'מה הטיפול?', desc: 'מזהים את ההפרעה ובוחרים טיפול או תרופה שמופיעים בחומר.', rounds: 8 },
     { id: 'real', icon: '🏥', title: 'אק״ג אמיתי', desc: 'הקלטות אמיתיות של מטופלים ממאגרי מחקר פתוחים. השלב הקשה!', rounds: 8 },
@@ -108,7 +108,7 @@
     const real = window.REAL_ECGS ? realPool().length : 0;
     const mi = conds.filter(e => /^stemi-/.test(e.ecg.gen)).length;
     const treat = conds.filter(e => e.related && ((e.related.treatments || []).length || (e.related.medications || []).length)).length;
-    const head = App.pageHead('🎮 משחק פענוח אק״ג', 'מתרגלים זיהוי ופענוח של רצועות – כל רצועה נוצרת מחדש, אז אין שתי רצועות זהות.');
+    const head = App.pageHead('📝 תרגילי פענוח אק״ג', 'מתרגלים זיהוי ופענוח של רצועות – כל רצועה נוצרת מחדש, אז אין שתי רצועות זהות.');
     const stats = h('div.grid.cols-4', { style: { marginBottom: '18px' } },
       h('div.stat', h('b', null, String(tot.n)), h('span', null, 'רצועות שפוענחו')),
       h('div.stat', h('b', null, tot.n ? Math.round(100 * tot.ok / tot.n) + '%' : '—'), h('span', null, 'דיוק כללי')),
@@ -137,7 +137,7 @@
     const weakCard = weak.length ? h('div.card', { style: { marginTop: '18px' } }, h('h3', null, '📊 איפה כדאי להתחזק'),
       weak.map(e => h('div', { style: { margin: '8px 0' } }, h('div.row', h('a', { href: '#/conditions/' + e.id, html: U.rich(e.nameHe) }), h('span.spacer'), h('span.small.muted', null, st[e.id].ok + '/' + st[e.id].n)),
         h('div.progress', h('i', { style: { width: (100 * st[e.id].ok / st[e.id].n) + '%' } }))))) : null;
-    App.render('משחק', head, stats, cards, settingsCard, weakCard);
+    App.render('תרגילים', head, stats, cards, settingsCard, weakCard);
   };
 
   /* ---------- session framework ---------- */
@@ -149,10 +149,10 @@
   }
   Session.prototype.top = function () {
     return h('div.game-top',
-      h('a.btn.small.ghost', { href: '#/game' }, '→ למשחקים'),
+      h('a.btn.small.ghost', { href: '#/game' }, '→ לתרגילים'),
       h('h2', { style: { margin: 0 } }, this.meta.icon + ' ' + this.meta.title),
       h('span.spacer'),
-      h('span.chip', null, 'סבב ' + Math.min(this.round + 1, this.total) + '/' + this.total),
+      h('span.chip', null, 'שאלה ' + Math.min(this.round + 1, this.total) + '/' + this.total),
       this.streak >= 3 ? h('span.streak', null, '🔥 ' + this.streak + ' ברצף') : null,
       h('span.score', null, '⭐ ' + this.score));
   };
@@ -174,11 +174,11 @@
       best ? h('p', null, '🥇 שיא חדש!') : null,
       this.bestStreak >= 3 ? h('p.muted', null, 'רצף הכי ארוך: ' + this.bestStreak) : null,
       h('div.row', { style: { justifyContent: 'center', marginTop: '14px' } },
-        h('button.btn.primary', { onclick: () => P.game(this.mode) }, '🔁 עוד סבב'), h('a.btn', { href: '#/game' }, 'לכל המשחקים')));
+        h('button.btn.primary', { onclick: () => P.game(this.mode) }, '🔁 עוד תרגול'), h('a.btn', { href: '#/game' }, 'לכל התרגילים')));
     const missed = this.log.filter(l => !l.ok && l.condId).map(l => App.C.get('conditions', l.condId)).filter(Boolean);
     const missedCard = missed.length ? h('div.card', { style: { marginTop: '14px' } }, h('h3', null, 'כדאי לחזור על:'),
       h('div.related', U.uniq(missed).map(e => h('a.chip', { href: '#/conditions/' + e.id }, h('span', { html: U.rich(e.nameHe) }))))) : null;
-    App.render('סיכום משחק', this.top(), body, missedCard);
+    App.render('סיכום התרגול', this.top(), body, missedCard);
     if (perfect) App.confetti(['❤️', '💖', '🎉', '✨', '💗', '🫀'], 60);
   };
 
@@ -238,7 +238,7 @@
   /* ----- quick identification ----- */
   ROUND.quick = function (s, fixed) {
     const pool = genConds();
-    if (pool.length < 4) return App.render('משחק', s.top(), h('div.empty', null, 'צריך לפחות 4 נושאים עם רצועות כדי לשחק. בחרי עוד נושאים בהגדרות.'));
+    if (pool.length < 4) return App.render('תרגילים', s.top(), h('div.empty', null, 'צריך לפחות 4 נושאים עם רצועות כדי להתאמן. בחרי עוד נושאים בהגדרות.'));
     let e = fixed ? fixed.e : (s.focus && s.round === 0 ? App.C.get('conditions', s.focus) : null) || weightedPick(s.rng, pool);
     const seed = fixed ? fixed.seed : U.newSeed();
     const spec = fixed ? makeSpec(e, seed, fixed.variant) : makeSpec(e, seed);
@@ -309,7 +309,7 @@
   }
   ROUND.steps = function (s) {
     const pool = genConds({ noTwelve: true });
-    if (pool.length < 4) return App.render('משחק', s.top(), h('div.empty', null, 'צריך לפחות 4 נושאים עם רצועות. בחרי עוד נושאים בהגדרות.'));
+    if (pool.length < 4) return App.render('תרגילים', s.top(), h('div.empty', null, 'צריך לפחות 4 נושאים עם רצועות. בחרי עוד נושאים בהגדרות.'));
     const e = (s.focus && s.round === 0 ? App.C.get('conditions', s.focus) : null) || weightedPick(s.rng, pool);
     const seed = U.newSeed();
     const spec = makeSpec(e, seed);
@@ -362,7 +362,7 @@
   /* ----- treatment ----- */
   ROUND.treat = function (s) {
     const pool = genConds().filter(e => e.related && ((e.related.treatments || []).length || (e.related.medications || []).length));
-    if (pool.length < 3) return App.render('משחק', s.top(), h('div.empty', null, 'אין מספיק נושאים עם טיפולים מקושרים.'));
+    if (pool.length < 3) return App.render('תרגילים', s.top(), h('div.empty', null, 'אין מספיק נושאים עם טיפולים מקושרים.'));
     const e = weightedPick(s.rng, pool);
     const seed = U.newSeed();
     const spec = makeSpec(e, seed);
@@ -408,7 +408,7 @@
   }
   ROUND.real = function (s) {
     const pool = realPool();
-    if (pool.length < 4) return App.render('משחק', s.top(), h('div.empty', null, 'אין מספיק הקלטות אמיתיות.'));
+    if (pool.length < 4) return App.render('תרגילים', s.top(), h('div.empty', null, 'אין מספיק הקלטות אמיתיות.'));
     const item = s.rng.pick(pool);
     const e = item.e;
     const spec = window.ECG_REAL.spec(item.r);
@@ -429,7 +429,7 @@
   /* ----- MI location (12-lead) ----- */
   ROUND.mi = function (s) {
     const pool = genConds({ ignoreCats: true }).filter(e => /^stemi-/.test(e.ecg.gen));
-    if (pool.length < 2) return App.render('משחק', s.top(), h('div.empty', null, 'אין מספיק תכני אוטם.'));
+    if (pool.length < 2) return App.render('תרגילים', s.top(), h('div.empty', null, 'אין מספיק תכני אוטם.'));
     const e = s.rng.pick(pool);
     const seed = U.newSeed();
     const spec = makeSpec(e, seed);

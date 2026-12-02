@@ -22,9 +22,9 @@
     })();
     const hero = h('div.hero',
       h('h1', null, greeting() + ', לי אור 👋'),
-      h('p', { style: { fontSize: '1.08rem', margin: 0 } }, 'כל מה שצריך לאק״ג – הסברים מתוך מצגות הקורס, רצועות אינטראקטיביות ומשחק פענוח.'),
+      h('p', { style: { fontSize: '1.08rem', margin: 0 } }, 'כל מה שצריך לאק״ג – הסברים מתוך מצגות הקורס, רצועות אינטראקטיביות ותרגילי פענוח.'),
       h('div.row', { style: { marginTop: '14px' } },
-        h('a.btn.primary', { href: '#/game/quick' }, '⚡ משחק זיהוי מהיר'),
+        h('a.btn.primary', { href: '#/game/quick' }, '⚡ תרגיל זיהוי מהיר'),
         h('a.btn', { href: '#/basics' }, '📚 מתחילים מהיסודות')),
       heroStrip ? h('div.ecg-scroll', { style: { marginTop: '16px' } }, heroStrip) : null);
 
@@ -73,8 +73,8 @@
 
     const stats = h('div.grid.cols-4', { style: { marginTop: '18px' } },
       h('div.stat', h('b', null, String(Store.learnedCount())), h('span', null, 'נושאים שסימנת כנלמדו')),
-      h('div.stat', h('b', null, String(tot.n)), h('span', null, 'רצועות שפוענחו במשחק')),
-      h('div.stat', h('b', null, tot.n ? Math.round(100 * tot.ok / tot.n) + '%' : '—'), h('span', null, 'דיוק במשחק')),
+      h('div.stat', h('b', null, String(tot.n)), h('span', null, 'רצועות שפוענחו בתרגול')),
+      h('div.stat', h('b', null, tot.n ? Math.round(100 * tot.ok / tot.n) + '%' : '—'), h('span', null, 'דיוק בתרגול')),
       h('a.stat', { href: '#/flashcards', style: { color: 'inherit', textDecoration: 'none' } }, h('b', null, '🃏'), h('span', null, 'כרטיסיות לחזרה מהירה')));
 
     const funCard = window.FUN && FUN.games.length ? h('a.card.link.fun-home', { href: '#/fun', style: { marginTop: '18px', display: 'flex' } },
@@ -206,7 +206,7 @@
         h('ul', Object.keys(App.LECT).map(k => h('li', null, App.LECT[k].title))),
         h('p.small.muted', null, 'האתר הוא כלי עזר ללמידה. במקרה של ספק – המצגות והמרצה הם המקור הקובע.')),
       h('div.card', { style: { marginTop: '14px' } }, h('h3', null, '📈 רצועות האק״ג'),
-        h('p', null, 'הרצועות ב"דוגמה ממוחשבת" ובמשחק נוצרות על ידי מנוע שנכתב במיוחד לאתר: הוא מצייר גלי P, QRS ו-T על נייר אק״ג סטנדרטי (25 מ״מ/שנייה, 10 מ״מ/mV), כך שכל רצועה שונה מהקודמת.'),
+        h('p', null, 'הרצועות ב"דוגמה ממוחשבת" ובתרגילים נוצרות על ידי מנוע שנכתב במיוחד לאתר: הוא מצייר גלי P, QRS ו-T על נייר אק״ג סטנדרטי (25 מ״מ/שנייה, 10 מ״מ/mV), כך שכל רצועה שונה מהקודמת.'),
         real.length ? h('p', null, 'ההקלטות האמיתיות (' + real.length + ') נלקחו ממאגרי מחקר פתוחים של PhysioNet:') : null,
         real.length ? h('ul.small', null,
           h('li', null, 'PTB-XL: Wagner P, Strodthoff N, et al. PTB-XL, a large publicly available electrocardiography dataset. Scientific Data (2020). רישיון CC BY 4.0.'),
@@ -214,9 +214,9 @@
           h('li', null, 'Goldberger AL, et al. PhysioBank, PhysioToolkit, and PhysioNet. Circulation 101(23):e215–e220 (2000).')) : null,
         real.length ? h('p.small.muted', null, 'שינויים שנעשו בהקלטות: נבחרו רק הקלטות שנבדקו חזותית, הוסרה תזוזת קו הבסיס, והאות הומר ל-250 דגימות בשנייה לצורך הצגה. תוויות האבחנה מבוססות על תיוג המאגרים.') : null),
       h('div.card', { style: { marginTop: '14px' } }, h('h3', null, '🔒 פרטיות'),
-        h('p', { style: { margin: 0 } }, 'האתר עובד במלואו בלי אינטרנט. ההתקדמות (נושאים שנלמדו, ציונים במשחק הפענוח, כרטיסיות, שיאים ומשחקים שמורים בפינת כיף) נשמרת רק במחשב שלך.'),
+        h('p', { style: { margin: 0 } }, 'האתר עובד במלואו בלי אינטרנט. ההתקדמות (נושאים שנלמדו, ציונים בתרגילי הפענוח, כרטיסיות, שיאים ומשחקים שמורים בפינת כיף) נשמרת רק במחשב שלך.'),
         h('div.row', { style: { marginTop: '10px' } }, h('button.btn.small', { onclick: () => {
-          if (!confirm('לאפס הכול? יימחקו הנושאים שסומנו כנלמדו, הציונים והטעויות במשחק הפענוח, הכרטיסיות, תוצאות החידונים, ההגדרות וכל השיאים והמשחקים השמורים בפינת כיף. אי אפשר לבטל.')) return;
+          if (!confirm('לאפס הכול? יימחקו הנושאים שסומנו כנלמדו, הציונים והטעויות בתרגילי הפענוח, הכרטיסיות, תוצאות החידונים, ההגדרות וכל השיאים והמשחקים השמורים בפינת כיף. אי אפשר לבטל.')) return;
           Store.resetAll();
           App.toast('הכול אופס – מתחילים מחדש ✨');
           Router.go('/');

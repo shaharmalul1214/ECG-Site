@@ -5,8 +5,8 @@
   const h = U.h;
   const N = 8;
   const IMP_DUR = 0.5;            // conduction sweep duration (s)
-  const MON_H = 60;               // monitor strip height (css px)
-  const PAL = ['#8b5cf6', '#ef4444', '#f97316', '#c026d3', '#2563eb', '#be123c', '#0d9488', '#ec4899'];
+  const MON_H = 76;               // score bar height (css px); the live ECG trace runs behind the numbers
+  const PAL = ['#8b5cf6', '#f43f5e', '#fb923c', '#d946ef', '#3b82f6', '#10b981', '#06b6d4', '#f472b6'];
   const TPL_N = 256;
   const TPL = new Float32Array(TPL_N);        // one P-QRS-T beat, unit amplitude
   (function () {
@@ -166,46 +166,65 @@
 
   FUN.css('blocks', `
 .fx-blocks{max-width:560px;margin:0 auto;color:var(--ink)}
-.fx-blocks-intro{text-align:center;padding:14px 10px 6px}
-.fx-blocks-big{font-size:76px;line-height:1.05;display:inline-block;animation:fx-blocks-bob 2.6s ease-in-out infinite}
-@keyframes fx-blocks-bob{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-8px) rotate(5deg)}}
-.fx-blocks-intro h3{font-size:1.9rem;margin:6px 0 2px}
-.fx-blocks-sub{color:var(--ink-2);margin:0 0 10px;font-size:1.05rem}
-.fx-blocks-how{color:var(--ink-2);font-size:.98rem;line-height:1.75;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;max-width:470px;margin:0 auto 14px}
-.fx-blocks-bestline{color:var(--ink-2);margin-bottom:14px;font-weight:600}
-.fx-blocks-start{font-size:1.25rem;padding:14px 36px;border-radius:18px;box-shadow:0 8px 22px rgba(225,29,72,.28);animation:fx-blocks-pulse 1.8s ease-in-out infinite}
-@keyframes fx-blocks-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
-.fx-blocks-resume{margin-top:10px;display:block;margin-inline:auto}
-.fx-blocks-hud{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin:4px 0 8px;font-size:.9rem;color:var(--ink-2)}
-.fx-blocks-hud span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:3px 11px;white-space:nowrap}
-.fx-blocks-hud b{color:var(--ink);font-variant-numeric:tabular-nums}
-.fx-blocks-hud .fx-blocks-hot{background:var(--amber-soft);border-color:#f5d08a;color:var(--amber)}
-.fx-blocks-area{direction:ltr;max-width:560px;margin:0 auto}
-.fx-blocks-mon{position:relative;background:#06130e;border-radius:14px 14px 4px 4px;overflow:hidden;box-shadow:inset 0 0 0 2px #17352a,0 6px 16px rgba(16,24,40,.18);margin-bottom:6px}
-.fx-blocks-monc{display:block}
-.fx-blocks-mon-label{position:absolute;top:5px;left:10px;font:700 12px/1.3 ui-monospace,Menlo,Consolas,monospace;color:#86efac;text-shadow:0 0 6px #22c55e;pointer-events:none;white-space:nowrap;text-align:left}
+@keyframes fx-blocks-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.fx-blocks-intro,.fx-blocks-area{background:linear-gradient(165deg,#272d5c 0%,#161a3a 55%,#101330 100%);border-radius:24px;box-shadow:0 14px 34px rgba(16,19,48,.28),inset 0 1px 0 rgba(255,255,255,.08)}
+.fx-blocks-intro{text-align:center;padding:22px 18px 20px;color:#e8eaff}
+.fx-blocks-hero{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;width:174px;margin:0 auto 16px;direction:ltr;padding:8px;border-radius:16px;background:#0c0f24;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.fx-blocks-hero i{display:block;aspect-ratio:1;border-radius:24%;background-image:linear-gradient(180deg,rgba(255,255,255,.34),rgba(255,255,255,0) 55%,rgba(0,0,0,.14));box-shadow:inset 0 -2px 0 rgba(0,0,0,.2),inset 0 0 0 1px rgba(255,255,255,.2)}
+.fx-blocks-hero i.e{background:#1c2148;box-shadow:none}
+.fx-blocks-hero i.sweep{animation:fx-blocks-sweep 2.6s ease-in-out infinite}
+@keyframes fx-blocks-sweep{0%,62%,100%{filter:none;transform:none}74%{filter:brightness(1.7) saturate(1.2);transform:scale(1.1)}}
+.fx-blocks-intro h3{font-size:1.85rem;margin:0 0 4px;color:#fff;letter-spacing:.2px}
+.fx-blocks-sub{color:#b7bde6;margin:0 0 16px;font-size:1rem}
+.fx-blocks-how{list-style:none;margin:0 auto 16px;padding:0;max-width:380px;display:grid;gap:8px;text-align:start}
+.fx-blocks-how li{display:flex;gap:11px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:9px 12px;font-size:.97rem;line-height:1.45;color:#dfe3ff}
+.fx-blocks-how li b{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:1.2rem;background:rgba(255,255,255,.09)}
+.fx-blocks-keys{color:#8f96c9;font-size:.84rem;margin:-6px 0 14px}
+@media (hover:none){.fx-blocks-keys{display:none}}
+.fx-blocks-bestline{color:#c9cef2;margin-bottom:14px;font-weight:700}
+.fx-blocks-start{font-size:1.2rem;padding:13px 40px;border-radius:16px;box-shadow:0 8px 22px rgba(244,63,94,.38);animation:fx-blocks-pulse 1.9s ease-in-out infinite}
+@keyframes fx-blocks-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+.fx-blocks-resume{margin-top:10px;display:block;margin-inline:auto;background:rgba(255,255,255,.08);color:#e8eaff;border-color:rgba(255,255,255,.14)}
+.fx-blocks-resume:hover{background:rgba(255,255,255,.14)}
+.fx-blocks-area{direction:ltr;max-width:560px;margin:0 auto;padding:10px}
+.fx-blocks-hud{position:relative;height:76px;border-radius:16px;overflow:hidden;margin-bottom:8px;display:flex;align-items:flex-start;justify-content:space-between;padding:9px 16px 0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07);color:#fff}
+.fx-blocks-monc{position:absolute;left:0;top:0;display:block}
+.fx-blocks-hs,.fx-blocks-hb{position:relative;display:flex;flex-direction:column;line-height:1.05;direction:rtl}
+.fx-blocks-hs{align-items:flex-end}
+.fx-blocks-hb{align-items:flex-start}
+.fx-blocks-hl{font-size:.74rem;font-weight:700;color:#a9b0e0;letter-spacing:.3px;margin-bottom:3px}
+.fx-blocks-num{font-size:2rem;font-weight:800;font-variant-numeric:tabular-nums;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.45);display:inline-block}
+.fx-blocks-hb .fx-blocks-num{font-size:1.35rem;color:#fcd34d;margin-top:4px}
+.fx-blocks-num.bump{animation:fx-blocks-bump .32s ease-out}
+@keyframes fx-blocks-bump{0%{transform:scale(1)}40%{transform:scale(1.22);color:#bbf7d0}100%{transform:scale(1)}}
+.fx-blocks-streak{position:absolute;left:50%;top:10px;transform:translateX(-50%) scale(.85);opacity:0;transition:opacity .2s,transform .2s;background:linear-gradient(180deg,#fdba74,#f97316);color:#431407;font-weight:800;font-size:.95rem;border-radius:99px;padding:3px 12px;box-shadow:0 4px 14px rgba(249,115,22,.5);white-space:nowrap;direction:ltr}
+.fx-blocks-streak.on{opacity:1;transform:translateX(-50%) scale(1)}
+.fx-blocks-mon-label{position:absolute;left:12px;bottom:6px;font:700 10.5px/1.2 ui-monospace,Menlo,Consolas,monospace;color:#86efac;opacity:.85;text-shadow:0 0 6px #22c55e;pointer-events:none;white-space:nowrap;text-align:left;direction:rtl}
 .fx-blocks-mon-label.hot{color:#fde68a;text-shadow:0 0 8px #f59e0b}
-.fx-blocks-wrap{position:relative;border-radius:4px 4px 14px 14px;overflow:hidden;box-shadow:0 6px 18px rgba(16,24,40,.12);background:#fff5f7}
+.fx-blocks-wrap{position:relative;border-radius:16px;overflow:hidden}
 .fx-blocks-cv{display:block;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:pointer}
-.fx-blocks-msg{position:absolute;left:0;right:0;top:26%;text-align:center;pointer-events:none;direction:rtl;opacity:0;padding:0 10px}
+.fx-blocks-msg{position:absolute;left:0;right:0;top:22%;text-align:center;pointer-events:none;direction:rtl;opacity:0;padding:0 10px}
 .fx-blocks-msg.show{animation:fx-blocks-msgin .5s cubic-bezier(.2,1.5,.4,1) forwards}
-.fx-blocks-msg-t{font-size:2.1rem;font-weight:800;color:#be123c;text-shadow:0 2px 0 #fff,0 0 14px rgba(255,255,255,.9)}
-.fx-blocks-msg-s{font-size:1.02rem;font-weight:700;color:var(--ink);background:rgba(255,255,255,.9);display:inline-block;border-radius:12px;padding:4px 12px;margin-top:6px}
+.fx-blocks-msg-t{font-size:2rem;font-weight:800;color:#fde047;text-shadow:0 2px 0 rgba(8,10,28,.75),0 0 20px rgba(253,224,71,.35)}
+.fx-blocks-msg-s{font-size:.98rem;font-weight:700;color:#e8eaff;background:rgba(8,10,28,.78);display:inline-block;border-radius:12px;padding:5px 13px;margin-top:8px}
 @keyframes fx-blocks-msgin{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
-.fx-blocks-cap{min-height:46px;text-align:center;color:var(--ink-2);margin-top:8px;font-size:.98rem;line-height:1.5;padding:0 6px}
-.fx-blocks-end{display:none;text-align:center;margin:14px auto 4px;max-width:470px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:18px 16px}
-.fx-blocks-end.show{display:block;animation:fx-blocks-pop .45s cubic-bezier(.2,1.5,.4,1)}
-@keyframes fx-blocks-pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
-.fx-blocks-end-t{font-size:1.2rem;font-weight:700;color:var(--ink-2)}
-.fx-blocks-end-score{font-size:2rem;font-weight:800;margin:4px 0;font-variant-numeric:tabular-nums}
-.fx-blocks-end-new{color:var(--amber);font-weight:800;font-size:1.2rem;animation:fx-blocks-bob 1.6s ease-in-out infinite}
-.fx-blocks-end-best{color:var(--muted);font-weight:600}
-.fx-blocks-end-rank{margin-top:10px;display:inline-block;background:var(--primary-soft);color:var(--primary-2);font-weight:800;border-radius:99px;padding:5px 14px}
-.fx-blocks-end-line{margin:8px 0 4px;color:var(--ink-2);font-size:1.02rem}
-.fx-blocks-end-stats{color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.fx-blocks-cap{min-height:44px;text-align:center;color:var(--ink-2);margin-top:10px;font-size:.95rem;line-height:1.5;padding:0 6px}
+.fx-blocks-end{display:none;position:absolute;inset:0;align-items:center;justify-content:center;padding:14px;background:rgba(8,10,28,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.fx-blocks-end.show{display:flex;animation:fx-blocks-fade .3s ease-out}
+@keyframes fx-blocks-fade{from{opacity:0}to{opacity:1}}
+.fx-blocks-end-card{width:100%;max-width:330px;text-align:center;direction:rtl;background:linear-gradient(170deg,#2b3270,#191d45);color:#fff;border:1px solid rgba(255,255,255,.14);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.45);padding:18px 16px 16px;animation:fx-blocks-pop .45s cubic-bezier(.2,1.5,.4,1)}
+@keyframes fx-blocks-pop{from{opacity:0;transform:translateY(16px) scale(.94)}to{opacity:1;transform:none}}
+.fx-blocks-end-t{font-size:1.05rem;font-weight:700;color:#b7bde6}
+.fx-blocks-end-score{font-size:2.7rem;font-weight:800;margin:2px 0;font-variant-numeric:tabular-nums;line-height:1.1}
+.fx-blocks-end-new{color:#fcd34d;font-weight:800;font-size:1.1rem;animation:fx-blocks-bob 1.6s ease-in-out infinite}
+.fx-blocks-end-best{color:#a9b0e0;font-weight:700}
+.fx-blocks-end-rank{margin-top:10px;display:inline-block;background:rgba(244,63,94,.18);color:#fda4af;font-weight:800;border-radius:99px;padding:5px 14px;border:1px solid rgba(244,63,94,.35)}
+.fx-blocks-end-line{margin:9px 0 4px;color:#dfe3ff;font-size:.98rem;line-height:1.45}
+.fx-blocks-end-stats{color:#9aa1d2;font-size:.85rem;margin-bottom:13px}
 .fx-blocks-end-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.fx-blocks-again{font-size:1.1rem;padding:11px 26px}
-@media (max-width:380px){.fx-blocks-big{font-size:60px}.fx-blocks-msg-t{font-size:1.7rem}.fx-blocks-hud{font-size:.82rem}}
+.fx-blocks-again{font-size:1.05rem;padding:10px 26px}
+.fx-blocks-end-btns .btn.ghost{color:#dfe3ff;border-color:rgba(255,255,255,.18)}
+@media (max-width:380px){.fx-blocks-intro{padding:18px 12px 16px}.fx-blocks-msg-t{font-size:1.6rem}.fx-blocks-num{font-size:1.7rem}.fx-blocks-end-score{font-size:2.3rem}}
 `);
 
   FUN.register({
@@ -221,35 +240,45 @@
     const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
     let DPR = Math.min(3, window.devicePixelRatio || 1);
     const best0 = api.best();
+    // a short buzz on phones when a block lands or a line clears (follows the sound switch)
+    function buzz(p) { try { if (api.sound.on && navigator.vibrate) navigator.vibrate(p); } catch (e) { /* ignore */ } }
 
     /* ---------- DOM ---------- */
     const intro = h('div.fx-blocks-intro');
-    const hudEl = h('div.fx-blocks-hud', { style: { display: 'none' } });
-    const hS = h('b', null, '0'), hB = h('b', null, '0'), hR = h('b', null, '×0'), hL = h('b', null, '0');
-    hudEl.append(h('span', null, 'ניקוד ', hS), h('span', null, 'שיא ', hB), h('span', null, 'רצף ', hR), h('span', null, 'שורות ', hL));
+    const hS = h('b.fx-blocks-num', null, '0'), hB = h('b.fx-blocks-num', null, '0'), hR = h('b', null, '×0');
     const mon = h('canvas.fx-blocks-monc', { 'aria-hidden': 'true' });
     const monLabel = h('div.fx-blocks-mon-label', { 'aria-hidden': 'true' }, '');
-    const monWrap = h('div.fx-blocks-mon', mon, monLabel);
+    const streakEl = h('div.fx-blocks-streak', { 'aria-hidden': 'true' }, '🔥 ', hR);
+    const hudEl = h('div.fx-blocks-hud', mon,
+      h('div.fx-blocks-hb', h('span.fx-blocks-hl', null, '🏆 שיא'), hB),
+      streakEl,
+      h('div.fx-blocks-hs', h('span.fx-blocks-hl', null, 'ניקוד'), hS),
+      monLabel);
     const cv = h('canvas.fx-blocks-cv', { role: 'img', 'aria-label': 'לוח פאזל חסמים' });
     const msg = h('div.fx-blocks-msg');
-    const wrap = h('div.fx-blocks-wrap', cv, msg);
-    const area = h('div.fx-blocks-area', { style: { display: 'none' } }, monWrap, wrap);
-    const capEl = h('div.fx-blocks-cap', { 'aria-live': 'polite' });
     const endCard = h('div.fx-blocks-end', { style: { display: 'none' } });
-    const root = h('div.fx-blocks', intro, hudEl, area, capEl, endCard);
+    const wrap = h('div.fx-blocks-wrap', cv, msg, endCard);
+    const area = h('div.fx-blocks-area', { style: { display: 'none' } }, hudEl, wrap);
+    const capEl = h('div.fx-blocks-cap', { 'aria-live': 'polite' });
+    const root = h('div.fx-blocks', intro, area, capEl);
     stage.appendChild(root);
     const FONT = getComputedStyle(root).fontFamily || 'sans-serif';
 
     // intro card
     const saved0 = api.load(null);
+    // a tiny sample board: the top row is full, so it lights up in a sweep (what a cleared row looks like)
+    const HERO = [[0, 1, 2, 3, 4, 5], [6, 2, 4, -1, -1, -1], [3, 0, -1, -1, 1, -1]];
+    const hero = h('div.fx-blocks-hero', { 'aria-hidden': 'true' }, HERO.map((row, ri) => row.map((c, ci) =>
+      c < 0 ? h('i.e') : h('i' + (ri === 0 ? '.sweep' : ''), { style: { backgroundColor: PAL[c], animationDelay: (ci * 0.09) + 's' } }))));
     U.append(intro, [
-      h('div.fx-blocks-big', { 'aria-hidden': 'true' }, '🧩'),
+      hero,
       h('h3', null, 'פאזל חסמים'),
       h('p.fx-blocks-sub', null, pick(INTRO_SUBS)),
-      h('div.fx-blocks-how', null,
-        'גררי בלוק אל הלוח (או לחצי עליו כדי לסובב אותו). שורה או עמודה מלאה נמחקת בהולכה, ואת מקבלת בונוס 💥',
-        h('br'),
-        'מקלדת: 1–4 לבחירה · חצים להזזה · Enter להנחה · R לסיבוב'),
+      h('ul.fx-blocks-how', null,
+        h('li', null, h('b', null, '👆'), h('span', null, 'גוררים בלוק אל הלוח')),
+        h('li', null, h('b', null, '⚡'), h('span', null, 'שורה או עמודה מלאה נמחקת בהולכה. רצף שורות נותן בונוס')),
+        h('li', null, h('b', null, '🔄'), h('span', null, 'לחיצה על בלוק מסובבת אותו'))),
+      h('div.fx-blocks-keys', null, 'מקלדת: 1–4 לבחירה · חצים להזזה · Enter להנחה · R לסיבוב'),
       h('div.fx-blocks-bestline', null, '🏆 שיא: ', h('bdi', null, api.num(best0))),
       h('button.btn.primary.fx-blocks-start', { onclick: () => begin(false) }, 'בואי נשחק! ▶'),
       saved0 ? h('button.btn.fx-blocks-resume', { onclick: () => begin(true) }, 'להמשיך מאיפה שהפסקת? ↩') : null,
@@ -323,14 +352,14 @@
 
     /* ---------- layout ---------- */
     function layout() {
-      const W = Math.max(200, Math.floor(area.clientWidth || stage.clientWidth || 320));
-      const pad = 8;
-      const cs = clamp(Math.floor((W - pad * 2) / N), 20, 64);
+      const W = Math.max(200, Math.floor(wrap.clientWidth || area.clientWidth || stage.clientWidth || 320));
+      const pad = 6;                                   // room for the board plate's rim
+      const cs = clamp(Math.floor((W - pad * 2) / N), 20, 62);
       const bp = cs * N;
       const bx = Math.round((W - bp) / 2), by = pad;
-      const trayY = by + bp + 16;
-      const slotH = Math.round(cs * 2.3);
-      L = { W: W, pad: pad, cs: cs, bp: bp, bx: bx, by: by, trayY: trayY, slotH: slotH, H: trayY + slotH + 4 };
+      const trayY = by + bp + pad + 10;
+      const slotH = Math.round(cs * 2.4);
+      L = { W: W, pad: pad, cs: cs, bp: bp, bx: bx, by: by, trayY: trayY, slotH: slotH, H: trayY + slotH + pad };
       ctx = api.fit(cv, W, L.H);
       mctx = api.fit(mon, W, MON_H);
       sprites.clear();
@@ -340,11 +369,10 @@
       const sw = (L.W - L.pad * 2) / n;
       return { x: L.pad + sw * i, w: sw, cx: L.pad + sw * (i + 0.5), cy: L.trayY + L.slotH / 2, h: L.slotH, y: L.trayY };
     }
-    function trayScale() {
-      let mw = 1, mh = 1;
-      for (const s of S.slots) if (s) { const r = ALL[s.t].rots[s.r]; mw = Math.max(mw, r.w); mh = Math.max(mh, r.h); }
+    // each tray piece is scaled to fit its own slot (small pieces stay big and easy to grab)
+    function trayScale(rot) {
       const sw = (L.W - L.pad * 2) / (S.slots.length || 3);
-      return Math.max(6, Math.min(L.cs * 0.7, (sw - 14) / mw, (L.slotH - 14) / mh));
+      return Math.max(6, Math.min(L.cs * 0.72, (sw - 20) / (rot ? rot.w : 3), (L.slotH - 20) / (rot ? rot.h : 3)));
     }
     function slotAt(x, y) {
       if (!L || !S || y < L.trayY - 6 || y > L.trayY + L.slotH + 6) return -1;
@@ -376,16 +404,19 @@
       const g = sp.getContext('2d');
       g.setTransform(d / 100, 0, 0, d / 100, 0, 0);
       const base = PAL[col];
-      rr(g, 3, 3, 94, 94, 24);
-      const lg = g.createLinearGradient(0, 0, 0, 100);
-      lg.addColorStop(0, mixTo(base, 255, 0.38));
-      lg.addColorStop(0.5, base);
-      lg.addColorStop(1, mixTo(base, 0, 0.22));
+      // a flat tile with a darker lower edge (depth), a soft top light and a thin inner rim
+      rr(g, 4, 6, 92, 90, 24);
+      g.fillStyle = mixTo(base, 0, 0.38); g.fill();
+      rr(g, 4, 4, 92, 86, 24);
+      const lg = g.createLinearGradient(0, 4, 0, 90);
+      lg.addColorStop(0, mixTo(base, 255, 0.3));
+      lg.addColorStop(0.55, base);
+      lg.addColorStop(1, mixTo(base, 0, 0.12));
       g.fillStyle = lg; g.fill();
-      rr(g, 12, 9, 70, 26, 13);
-      g.fillStyle = 'rgba(255,255,255,.45)'; g.fill();
-      rr(g, 3, 3, 94, 94, 24);
-      g.lineWidth = 4; g.strokeStyle = mixTo(base, 0, 0.4); g.stroke();
+      rr(g, 13, 10, 50, 17, 8.5);
+      g.fillStyle = 'rgba(255,255,255,.3)'; g.fill();
+      rr(g, 5.5, 5.5, 89, 83, 22.5);
+      g.lineWidth = 2; g.strokeStyle = 'rgba(255,255,255,.26)'; g.stroke();
       sprites.set(key, sp);
       return sp;
     }
@@ -409,8 +440,8 @@
     }
     function say(pair, big) {
       const cx = L.bx + L.bp / 2, cy = L.by + L.bp * 0.42;
-      addFloat(pair[0], cx, cy, big ? 26 : 20, '#be123c', 1.7);
-      if (pair[1]) addFloat(pair[1], cx, cy + 30, 15, '#334155', 1.9);
+      addFloat(pair[0], cx, cy, big ? 26 : 20, '#fde047', 1.7);
+      if (pair[1]) addFloat(pair[1], cx, cy + 30, 15, '#e2e8f0', 1.9);
     }
     function updPop(p, dt) {
       if (p.delay > 0) { p.delay -= dt; return true; }
@@ -469,7 +500,7 @@
         const k = si;
         S.slots.splice(k, 1);
         for (let i = 0; i < 26; i++) burst(L.bx + L.bp / 2, L.by + L.bp / 2, 7, 1, 'heart');
-        addFloat(pick(['💗 הלב נבנה! +200', '💗 הלב נבנה, והמחלקה כולה מסתכלת 😄 +200']), L.bx + L.bp / 2, L.by + L.bp * 0.5, 20, '#db2777', 1.6);
+        addFloat(pick(['💗 הלב נבנה! +200', '💗 הלב נבנה, והמחלקה כולה מסתכלת 😄 +200']), L.bx + L.bp / 2, L.by + L.bp * 0.5, 20, '#f9a8d4', 1.6);
         api.sound.seq([[660, 110], [880, 160], [1100, 200]], { type: 'sine', vol: 0.08 });
       } else {
         S.slots[si] = null;
@@ -479,6 +510,7 @@
       }
       if (!type.special) quip(type.name);
       const n = clearLines();
+      buzz(n ? (n >= 2 ? [18, 40, 18] : 16) : 8);
       drag = null; press = null; kb.slot = -1;
       S.phase = 'resolve';
       S.lock = n ? IMP_DUR + 0.1 : 0.16;
@@ -512,7 +544,7 @@
       S.score += pts;
       if (!S.beat && api.best() > 0 && S.score > api.best()) {
         S.beat = true;   // first time this game passes the old record
-        addFloat('🏆 עברת את השיא!', L.bx + L.bp / 2, L.by + L.bp * 0.3, 24, '#b45309', 2.2);
+        addFloat('🏆 עברת את השיא!', L.bx + L.bp / 2, L.by + L.bp * 0.3, 24, '#fcd34d', 2.2);
         api.confetti(null, 26);
         api.toast('🏆 שיא חדש בדרך! הלב פועם חזק');
         api.sound.seq([[784, 90], [988, 90], [1175, 180]], { type: 'triangle', vol: 0.07 });
@@ -527,12 +559,12 @@
         say(pick(WORDS.full), true);
         api.confetti(['🫀', '💗', '⚡', '✨'], 34);
       }
-      if (S.streak >= 2) addFloat('רצף הולכה ×' + S.streak + ' 🚀', L.bx + L.bp / 2, L.by + L.bp * 0.78, 17, '#c2410c', 1.5);
+      if (S.streak >= 2) addFloat('רצף הולכה ×' + S.streak + ' 🚀', L.bx + L.bp / 2, L.by + L.bp * 0.78, 17, '#fdba74', 1.5);
       if (WORDS.streakMile[S.streak]) {
-        addFloat(WORDS.streakMile[S.streak], L.bx + L.bp / 2, L.by + L.bp * 0.9, 15, '#7c2d12', 2.2);
+        addFloat(WORDS.streakMile[S.streak], L.bx + L.bp / 2, L.by + L.bp * 0.9, 15, '#fed7aa', 2.2);
         api.sound.seq([[523, 80], [659, 80], [784, 80], [1047, 160]], { type: 'triangle', vol: 0.06 });
       }
-      addFloat('+' + pts, L.bx + L.bp / 2, L.by + L.bp * 0.1, 22, '#15803d', 1.3);
+      addFloat('+' + pts, L.bx + L.bp / 2, L.by + L.bp * 0.1, 22, '#86efac', 1.3);
       shake = Math.max(shake, nL >= 3 ? 10 : 6);
       M.flash = 1;
       api.sound.beep(980, 70, { type: 'sine', vol: 0.08 });
@@ -576,7 +608,7 @@
       if (S.score > 0) api.setBest(S.score);
       const rk = RANKS.slice().reverse().find(r => S.score >= r.min);
       endCard.textContent = '';
-      endCard.append(
+      endCard.append(h('div.fx-blocks-end-card', null,
         h('div.fx-blocks-end-t', null, 'הלוח נסגר 🏁'),
         h('div.fx-blocks-end-score', null, h('bdi', null, api.num(S.score))),
         isNew ? h('div.fx-blocks-end-new', null, '🏆 שיא חדש!') : h('div.fx-blocks-end-best', null, 'שיא: ', h('bdi', null, api.num(Math.max(prev, S.score)))),
@@ -585,9 +617,9 @@
         h('div.fx-blocks-end-stats', null, '🧱 ' + S.placed + ' בלוקים · ⚡ ' + S.lines + ' שורות · רצף מקסימלי ×' + S.bestStreak),
         h('div.fx-blocks-end-btns', null,
           h('button.btn.primary.fx-blocks-again', { onclick: () => begin(false) }, 'שוב 🔁'),
-          h('a.btn.ghost', { href: '#/fun' }, '← לפינת כיף')),
-      );
+          h('a.btn.ghost', { href: '#/fun' }, '← לפינת כיף'))));
       endCard.dataset.isNew = isNew ? '1' : '';
+      buzz(70);
       api.sound.seq([[392, 150, { type: 'square' }], [330, 150, { type: 'square' }], [262, 320, { type: 'triangle' }]], { vol: 0.07 });
       shake = 8;
       msg.textContent = '';
@@ -608,11 +640,14 @@
     /* ---------- HUD, caption, monitor label ---------- */
     function hud() {
       if (!S) return;
-      hS.textContent = api.num(S.score);
+      const sc = api.num(S.score);
+      if (hS.textContent !== sc) {
+        hS.textContent = sc;
+        if (S.score > 0) { hS.classList.remove('bump'); void hS.offsetWidth; hS.classList.add('bump'); }
+      }
       hB.textContent = api.num(Math.max(api.best(), S.score));
       hR.textContent = '×' + S.streak;
-      hL.textContent = String(S.lines);
-      hudEl.querySelectorAll('span')[2].classList.toggle('fx-blocks-hot', S.streak >= 2);
+      streakEl.classList.toggle('on', S.streak >= 2);
     }
     function cap(text) { if (capEl.textContent !== text) capEl.textContent = text; }
     function quip(name) {
@@ -650,8 +685,8 @@
       if (!sl) return;
       const type = ALL[sl.t];
       const rect = slotRect(press.slot);
-      const lift = press.touch ? -L.cs * 1.1 : 0;   // on touch the piece floats above the finger
-      drag = { slot: press.slot, type: type, rot: type.rots[sl.r], lift: lift, tx: p.x, ty: p.y + lift, cx: rect.cx, cy: rect.cy, s: trayScale(), returning: false };
+      const lift = press.touch ? -(type.rots[sl.r].h * L.cs / 2 + L.cs * 0.8) : 0;   // on touch the piece floats clear above the finger
+      drag = { slot: press.slot, type: type, rot: type.rots[sl.r], lift: lift, tx: p.x, ty: p.y + lift, cx: rect.cx, cy: rect.cy, s: trayScale(type.rots[sl.r]), returning: false };
       cv.style.cursor = 'grabbing';
       api.sound.beep(520, 50, { type: 'triangle', vol: 0.05 });
       quipUntil = 0;
@@ -659,7 +694,7 @@
     }
     function cancelDrag() {
       press = null;
-      if (drag) { drag.returning = true; const r = slotRect(drag.slot); drag.tx = r.cx; drag.ty = r.cy; drag.s = trayScale(); }
+      if (drag) { drag.returning = true; const r = slotRect(drag.slot); drag.tx = r.cx; drag.ty = r.cy; drag.s = trayScale(drag.rot); }
       cv.style.cursor = '';
     }
     function endPress(e, cancel) {
@@ -678,7 +713,7 @@
         }
         drag.returning = true;
         const r = slotRect(drag.slot);
-        drag.tx = r.cx; drag.ty = r.cy; drag.s = trayScale();
+        drag.tx = r.cx; drag.ty = r.cy; drag.s = trayScale(drag.rot);
       } else if (!cancel) {
         rotateSlot(p0.slot);
       }
@@ -804,15 +839,15 @@
           endShown = true;
           endCard.style.display = '';
           endCard.classList.add('show');
+          msg.classList.remove('show');   // the card carries the verdict now
           if (endCard.dataset.isNew) { api.confetti(null, 46); api.toast('🏆 שיא חדש! הלב שלך פועם חזק'); }
-          try { endCard.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) { /* ignore */ }
         }
       }
       if (drag) {
         const k = 1 - Math.exp(-dt * 22);
         drag.cx += (drag.tx - drag.cx) * k;
         drag.cy += (drag.ty - drag.cy) * k;
-        const target = drag.returning ? trayScale() : L.cs;
+        const target = drag.returning ? trayScale(drag.rot) : L.cs;
         drag.s += (target - drag.s) * (1 - Math.exp(-dt * 16));
         if (drag.returning && Math.abs(drag.cx - drag.tx) < 0.8 && Math.abs(drag.cy - drag.ty) < 0.8) {
           drag = null;
@@ -839,14 +874,16 @@
     /* ---------- draw ---------- */
     function drawMon() {
       const c = mctx, W = L.W, H = MON_H;
-      c.fillStyle = '#06130e'; c.fillRect(0, 0, W, H);
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#1d2250'); bg.addColorStop(1, '#0d1130');
+      c.fillStyle = bg; c.fillRect(0, 0, W, H);
       c.beginPath();
-      for (let x = 0; x <= W; x += 16) { c.moveTo(x + 0.5, 0); c.lineTo(x + 0.5, H); }
-      for (let y = 0; y <= H; y += 16) { c.moveTo(0, y + 0.5); c.lineTo(W, y + 0.5); }
-      c.strokeStyle = 'rgba(74,222,128,.09)'; c.lineWidth = 1; c.stroke();
+      for (let x = 0; x <= W; x += 14) { c.moveTo(x + 0.5, 0); c.lineTo(x + 0.5, H); }
+      for (let y = 0; y <= H; y += 14) { c.moveTo(0, y + 0.5); c.lineTo(W, y + 0.5); }
+      c.strokeStyle = 'rgba(134,239,172,.06)'; c.lineWidth = 1; c.stroke();
       const period = 60 / M.bpm * 110;
       const tpl = TPL;
-      const base = H * 0.7, amp = H * 0.4;
+      const base = H * 0.86, amp = H * 0.5;
       c.beginPath();
       for (let x = 0; x <= W; x += 2) {
         let p = ((x + M.phase) % period) / period;
@@ -855,7 +892,7 @@
         if (x === 0) c.moveTo(x, y); else c.lineTo(x, y);
       }
       c.lineWidth = 2;
-      c.strokeStyle = M.flash > 0.2 ? '#d1fae5' : '#4ade80';
+      c.strokeStyle = M.flash > 0.2 ? '#d1fae5' : 'rgba(74,222,128,.9)';
       c.shadowColor = '#22c55e'; c.shadowBlur = 8;
       c.stroke();
       c.shadowBlur = 0;
@@ -882,23 +919,19 @@
       c.fillStyle = '#eafff3'; c.shadowColor = '#39ff88'; c.shadowBlur = 12; c.fill(); c.shadowBlur = 0;
     }
     function drawPaper(c) {
-      const bx = L.bx, by = L.by, bp = L.bp, cs = L.cs, sm = cs / 5;
-      c.fillStyle = '#fff5f7'; c.fillRect(bx, by, bp, bp);
-      c.beginPath();
-      for (let i = 0; i <= N * 5; i++) {
-        const x = Math.round(bx + i * sm) + 0.5, y = Math.round(by + i * sm) + 0.5;
-        c.moveTo(x, by); c.lineTo(x, by + bp);
-        c.moveTo(bx, y); c.lineTo(bx + bp, y);
+      const bx = L.bx, by = L.by, bp = L.bp, cs = L.cs, rim = 5;
+      rr(c, bx - rim, by - rim, bp + rim * 2, bp + rim * 2, cs * 0.36);
+      c.fillStyle = '#0b0e22'; c.fill();
+      c.lineWidth = 1; c.strokeStyle = 'rgba(255,255,255,.08)'; c.stroke();
+      // empty cells; the four 4x4 quarters get slightly different tones so positions are easy to read
+      const g = Math.max(1.2, cs * 0.05), rad = cs * 0.2;
+      for (let r = 0; r < N; r++) {
+        for (let k = 0; k < N; k++) {
+          rr(c, bx + k * cs + g, by + r * cs + g, cs - g * 2, cs - g * 2, rad);
+          c.fillStyle = (((r >> 2) + (k >> 2)) & 1) ? '#232a58' : '#1b2149';
+          c.fill();
+        }
       }
-      c.strokeStyle = 'rgba(232,130,150,.2)'; c.lineWidth = 1; c.stroke();
-      c.beginPath();
-      for (let i = 0; i <= N; i++) {
-        const x = bx + i * cs, y = by + i * cs;
-        c.moveTo(x, by); c.lineTo(x, by + bp);
-        c.moveTo(bx, y); c.lineTo(bx + bp, y);
-      }
-      c.strokeStyle = '#e0788c'; c.lineWidth = 1.5; c.stroke();
-      c.strokeStyle = '#d9465f'; c.lineWidth = 2; c.strokeRect(bx + 1, by + 1, bp - 2, bp - 2);
     }
     function drawGhostCells(c) {
       const cs = L.cs, bx = L.bx, by = L.by, g = ghost;
@@ -909,8 +942,8 @@
         c.globalAlpha = g.valid ? 0.5 : 0.4;
         blk(c, g.type.col, x, y, cs);
         c.globalAlpha = 1;
-        if (g.valid) { c.fillStyle = 'rgba(34,197,94,.2)'; rr(c, x + 3, y + 3, cs - 6, cs - 6, 10); c.fill(); }
-        else if (occupied) { c.fillStyle = 'rgba(239,68,68,.5)'; rr(c, x + 3, y + 3, cs - 6, cs - 6, 10); c.fill(); }
+        if (g.valid) { c.fillStyle = 'rgba(255,255,255,.2)'; rr(c, x + 3, y + 3, cs - 6, cs - 6, cs * 0.2); c.fill(); }
+        else if (occupied) { c.fillStyle = 'rgba(244,63,94,.55)'; rr(c, x + 3, y + 3, cs - 6, cs - 6, cs * 0.2); c.fill(); }
       }
     }
     function drawBoard(c, now) {
@@ -919,9 +952,9 @@
       // lines that would clear with the ghost are highlighted in advance
       if (ghost.on && ghost.valid) {
         const pulse = 0.5 + 0.5 * Math.sin(now / 120);
-        c.fillStyle = 'rgba(250,204,21,' + (0.22 + 0.2 * pulse).toFixed(3) + ')';
-        for (let r = 0; r < N; r++) if (ghost.pr[r]) c.fillRect(bx, by + r * cs, bp, cs);
-        for (let k = 0; k < N; k++) if (ghost.pc[k]) c.fillRect(bx + k * cs, by, cs, bp);
+        c.fillStyle = 'rgba(253,224,71,' + (0.16 + 0.16 * pulse).toFixed(3) + ')';
+        for (let r = 0; r < N; r++) if (ghost.pr[r]) { rr(c, bx, by + r * cs, bp, cs, cs * 0.24); c.fill(); }
+        for (let k = 0; k < N; k++) if (ghost.pc[k]) { rr(c, bx + k * cs, by, cs, bp, cs * 0.24); c.fill(); }
       }
       for (let i = 0; i < 64; i++) {
         const v = S.grid[i];
@@ -942,27 +975,30 @@
       }
       for (const im of imps) drawImpulse(c, im);
       if (S.phase === 'over') {
+        // the board locks row by row: a dark veil, clipped to the rounded plate
+        c.save();
+        rr(c, bx - 5, by - 5, bp + 10, bp + 10, cs * 0.36);
+        c.clip();
         for (let r = 0; r < N; r++) {
           const gr = clamp((overT - 0.15 - r * 0.12) / 0.3, 0, 1);
-          if (gr > 0) { c.fillStyle = 'rgba(110,110,125,' + (0.62 * gr).toFixed(3) + ')'; c.fillRect(bx, by + r * cs, bp, cs); }
+          if (gr > 0) { c.fillStyle = 'rgba(8,10,28,' + (0.55 * gr).toFixed(3) + ')'; c.fillRect(bx - 5, by + r * cs, bp + 10, cs); }
         }
+        c.restore();
       }
-      c.strokeStyle = '#d9465f'; c.lineWidth = 2; c.strokeRect(bx + 1, by + 1, bp - 2, bp - 2);
     }
     function drawTray(c, now) {
-      const tcs = trayScale();
       for (let i = 0; i < S.slots.length; i++) {
         const r = slotRect(i), sl = S.slots[i];
-        rr(c, r.x + 5, r.y + 4, r.w - 10, r.h - 8, 18);
-        c.fillStyle = hoverSlot === i ? 'rgba(255,255,255,.85)' : 'rgba(255,255,255,.55)';
+        rr(c, r.x + 4, r.y + 3, r.w - 8, r.h - 6, 18);
+        c.fillStyle = hoverSlot === i ? 'rgba(255,255,255,.14)' : 'rgba(255,255,255,.065)';
         c.fill();
-        c.strokeStyle = kb.slot === i ? '#f59e0b' : 'rgba(224,120,140,.35)';
+        c.strokeStyle = kb.slot === i ? '#fbbf24' : 'rgba(255,255,255,.1)';
         c.lineWidth = kb.slot === i ? 2.5 : 1;
         c.stroke();
         if (!sl || sl.inT <= 0) continue;
         if (drag && drag.slot === i) continue;   // the lifted piece is drawn on top instead
         const type = ALL[sl.t];
-        let s = tcs * easeOutBack(clamp(sl.inT, 0, 1)) * (1 + 0.14 * sl.pop);
+        let s = trayScale(type.rots[sl.r]) * easeOutBack(clamp(sl.inT, 0, 1)) * (1 + 0.14 * sl.pop);
         if (sl.heart) s *= 1 + 0.06 * Math.sin(now / 180);
         c.globalAlpha = sl.fade >= 0 ? clamp(1 - sl.fade / 0.6, 0, 1) : 1;
         drawPieceAt(c, type, type.rots[sl.r], r.cx, r.cy, s);
@@ -980,7 +1016,7 @@
       if (shake > 0) c.translate((R() - 0.5) * shake * 0.5, 0);
       drawTray(c, now);
       if (drag) {
-        c.shadowColor = 'rgba(15,23,42,.28)'; c.shadowBlur = 14; c.shadowOffsetY = 6;
+        c.shadowColor = 'rgba(0,0,0,.5)'; c.shadowBlur = 16; c.shadowOffsetY = 8;
         drawPieceAt(c, drag.type, drag.rot, drag.cx, drag.cy, drag.s);
         c.shadowColor = 'transparent'; c.shadowBlur = 0; c.shadowOffsetY = 0;
       }
@@ -996,7 +1032,7 @@
         const q = clamp(f.t / f.dur, 0, 1);
         c.globalAlpha = 1 - q * q;
         c.font = '800 ' + f.size + 'px ' + FONT;
-        c.lineWidth = 4; c.strokeStyle = 'rgba(255,255,255,.92)'; c.lineJoin = 'round';
+        c.lineWidth = 4; c.strokeStyle = 'rgba(8,10,28,.88)'; c.lineJoin = 'round';
         const y = f.y - 42 * q;
         c.strokeText(f.text, f.x, y);
         c.fillStyle = f.col; c.fillText(f.text, f.x, y);

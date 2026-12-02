@@ -1,6 +1,6 @@
 # ECG-Site
 
-Offline Hebrew (RTL) ECG study site for a nursing course: conditions, treatments, medications and tests, an ECG-interpretation game, flashcards and a small fun corner. Plain HTML/CSS/JS, no dependencies, works from `file://`.
+Offline Hebrew (RTL) ECG study site for a nursing course: conditions, treatments, medications and tests, ECG-interpretation exercises, flashcards and a small fun corner. Plain HTML/CSS/JS, no dependencies, works from `file://`.
 
 ## Run
 

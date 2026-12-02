@@ -99,7 +99,7 @@
     side.appendChild(toc);
     const rel = App.relatedEl(e.related);
     if (rel) side.appendChild(rel);
-    if (col === 'conditions' && e.ecg && e.ecg.gen) side.appendChild(h('a.card.link', { href: '#/game/quick?focus=' + e.id }, h('h3', null, '🎮 תרגול במשחק'), h('div.small.muted', null, 'זיהוי רצועות – כולל ' + e.nameHe)));
+    if (col === 'conditions' && e.ecg && e.ecg.gen) side.appendChild(h('a.card.link', { href: '#/game/quick?focus=' + e.id }, h('h3', null, '📝 תרגול זיהוי'), h('div.small.muted', null, 'זיהוי רצועות – כולל ' + e.nameHe)));
     const sameCat = App.C.all(col).filter(x => x.category === e.category);
     const idx = sameCat.indexOf(e);
     const nav = h('div.lesson-nav',
