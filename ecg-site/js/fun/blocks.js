@@ -199,7 +199,8 @@
 @keyframes fx-blocks-bump{0%{transform:scale(1)}40%{transform:scale(1.22);color:#bbf7d0}100%{transform:scale(1)}}
 .fx-blocks-streak{position:absolute;left:50%;top:10px;transform:translateX(-50%) scale(.85);opacity:0;transition:opacity .2s,transform .2s;background:linear-gradient(180deg,#fdba74,#f97316);color:#431407;font-weight:800;font-size:.95rem;border-radius:99px;padding:3px 12px;box-shadow:0 4px 14px rgba(249,115,22,.5);white-space:nowrap;direction:ltr}
 .fx-blocks-streak.on{opacity:1;transform:translateX(-50%) scale(1)}
-.fx-blocks-mon-label{position:absolute;left:12px;bottom:6px;font:700 10.5px/1.2 ui-monospace,Menlo,Consolas,monospace;color:#86efac;opacity:.85;text-shadow:0 0 6px #22c55e;pointer-events:none;white-space:nowrap;text-align:left;direction:rtl}
+.fx-blocks-mon-label{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);max-width:92%;overflow:hidden;text-overflow:ellipsis;background:rgba(8,10,28,.74);padding:2px 9px;border-radius:99px;font:700 10.5px/1.25 ui-monospace,Menlo,Consolas,monospace;color:#86efac;pointer-events:none;white-space:nowrap;text-align:center;direction:rtl}
+.fx-blocks-mon-label:empty{display:none}
 .fx-blocks-mon-label.hot{color:#fde68a;text-shadow:0 0 8px #f59e0b}
 .fx-blocks-wrap{position:relative;border-radius:16px;overflow:hidden}
 .fx-blocks-cv{display:block;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:pointer}
@@ -1057,6 +1058,9 @@
       draw(performance.now());
       drawMon();
     });
+
+    // leaving mid-game keeps the score as a record (the board itself is saved for resuming)
+    api.onLeave(function () { if (S && S.phase !== 'over' && S.score > 0) api.setBest(S.score); });
 
     // QA hook: the live state plus a few debug helpers (no effect on normal play)
     stage._game = {

@@ -621,6 +621,9 @@
         draw();
       });
 
+      // leaving mid-shift keeps the points already earned as a record
+      api.onLeave(function () { if (G.state === 'play' && G.score > 0) api.setBest(G.score); });
+
       // QA helpers
       G.tap = tapCell;
       G.forceEvent = function (i, kind, gold) { if (G.state === 'play' && !mons[i].ev) return scheduleEctopic(mons[i], kind, gold); return false; };

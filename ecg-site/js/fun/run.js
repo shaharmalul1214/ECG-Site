@@ -745,6 +745,8 @@
         jump: pressJump, release: releaseJump,
         love: function () { G.invulUntil = G.t + 5; },
       };
+      // leaving mid-run keeps the distance already covered as a record
+      api.onLeave(function () { if ((G.state === 'play' || G.state === 'pause') && G.score > 0) api.setBest(G.score); });
       resetWorld();
       genBeats();
       buildPanel();

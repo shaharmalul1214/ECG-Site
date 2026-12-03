@@ -642,6 +642,9 @@
       UI.bezel.classList.add('fx-shock-dim');
       UI.bestLine.textContent = bestText();
 
+      // leaving mid-duel keeps the points already earned as a record
+      api.onLeave(function () { if ((G.phase === 'intro' || G.phase === 'play' || G.phase === 'wrap') && G.score > 0) api.setBest(G.score); });
+
       stage._game = {
         state: G,
         forceVF: function () {

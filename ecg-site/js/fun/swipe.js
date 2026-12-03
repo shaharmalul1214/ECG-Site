@@ -363,6 +363,8 @@
         fxCtx.globalAlpha = 1;
         dirty = true;
       });
+      // leaving mid-round keeps the matches already made as a record
+      api.onLeave(function () { if (game.phase !== 'start' && game.phase !== 'end' && game.score > 0) api.setBest(game.score); });
       api.on(window, 'resize', fitFx);
       api.on(document, 'visibilitychange', function () {
         paused = document.hidden;

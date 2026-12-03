@@ -134,6 +134,18 @@
       get alive() { return alive; },
       reducedMotion: !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches),
       onCleanup: fn => { cleanups.add(fn); },
+      // runs when the game stops, when the page is closed and when the tab goes to the background:
+      // a place to save progress (a record reached mid-round) without any ceremony
+      onLeave: function (fn) {
+        const hid = function () { if (document.hidden) fn(); };
+        window.addEventListener('pagehide', fn);
+        document.addEventListener('visibilitychange', hid);
+        cleanups.add(function () {
+          window.removeEventListener('pagehide', fn);
+          document.removeEventListener('visibilitychange', hid);
+          fn();
+        });
+      },
       timeout: function (fn, ms) {
         const t = setTimeout(function () { cleanups.delete(cancel); if (alive) fn(); }, ms);
         const cancel = () => clearTimeout(t);
@@ -208,7 +220,7 @@
       h('div.fun-ico', null, g.icon),
       h('h3', null, g.title),
       h('div.sum', null, g.tagline),
-      h('div.fun-meta', g.like ? h('span.fun-like', null, '🎮 ' + g.like) : null, FUN.best(g.id) ? h('span.fun-best', null, '🏆 ' + FUN.num(FUN.best(g.id))) : null))));
+      h('div.fun-meta', g.like ? h('span.fun-like', null, '🎮 ' + g.like) : null, FUN.best(g.id) ? h('span.fun-best', null, '🏆 שיא ', h('bdi', null, FUN.num(FUN.best(g.id)))) : null))));
     App.render('פינת כיף', head, FUN.games.length ? cards : h('div.empty', null, 'עוד רגע יהיו פה משחקים 🙂'));
   };
 

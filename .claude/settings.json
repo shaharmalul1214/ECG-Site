@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/tmp/run_sweep.sh 375)",
+      "Bash(/tmp/run_sweep.sh 320)"
+    ]
+  }
+}
